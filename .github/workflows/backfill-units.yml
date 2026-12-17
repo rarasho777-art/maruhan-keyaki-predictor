@@ -1,0 +1,120 @@
+name: Backfill Historical Unit Data
+
+on:
+  workflow_dispatch:
+    inputs:
+      date_from:
+        description: "Start date (YYYY-MM-DD)"
+        required: false
+        default: "2025-12-01"
+      date_to:
+        description: "End date (YYYY-MM-DD)"
+        required: false
+        default: "2026-12-31"
+      max_days:
+        description: "Max missing operating days to backfill in this run"
+        required: false
+        default: "100"
+      delay_ms:
+        description: "Base polite delay in ms between requests"
+        required: false
+        default: "2500"
+      time_budget_min:
+        description: "Max minutes to spend fetching before checkpointing & pushing"
+        required: false
+        default: "22"
+      rebuild_after:
+        description: "Set to 1 to rebuild predictions and web/ after backfill"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maruhan-keyaki-daily-predict
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TZ: Asia/Tokyo
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
+      RUBYOPT: "-EUTF-8:UTF-8"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install sqlite3 & ruby
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y sqlite3 ruby
+
+      - name: Install Playwright package into /tmp/pw
+        id: pw-pkg
+        run: |
+          mkdir -p /tmp/pw
+          npm --prefix /tmp/pw install --no-audit --no-fund playwright
+          PW_VER=$(node -p "require('/tmp/pw/node_modules/playwright/package.json').version")
+          echo "version=${PW_VER}" >> "$GITHUB_OUTPUT"
+
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-${{ steps.pw-pkg.outputs.version }}
+
+      - name: Ensure Playwright Chromium browser & deps
+        run: |
+          /tmp/pw/node_modules/.bin/playwright install chromium
+          sudo /tmp/pw/node_modules/.bin/playwright install-deps chromium
+
+      - name: Run resumable historical backfill
+        env:
+          DATE_FROM: ${{ github.event.inputs.date_from || '2025-12-01' }}
+          DATE_TO: ${{ github.event.inputs.date_to || '2026-12-31' }}
+          MAX_DAYS_PER_RUN: ${{ github.event.inputs.max_days || '100' }}
+          FETCH_DELAY_MS: ${{ github.event.inputs.delay_ms || '2500' }}
+          TIME_BUDGET_MIN: ${{ github.event.inputs.time_budget_min || '22' }}
+          PLAYWRIGHT_MODULE: /tmp/pw/node_modules/playwright
+        run: |
+          node scripts/backfill_units.mjs
+
+      - name: Optional full analysis, walk-forward learning & web rebuild
+        if: ${{ github.event.inputs.rebuild_after == '1' }}
+        run: |
+          TARGET_DATE=$(date +%Y-%m-%d)
+          echo "Rebuilding predictions & web assets for JST ${TARGET_DATE}..."
+          ruby scripts/import_line.rb data/line_history.txt
+          ruby scripts/analyze_predict.rb "${TARGET_DATE}"
+          ruby scripts/day_expectation.rb "${TARGET_DATE}"
+          ruby scripts/unit_learn_predict.rb "${TARGET_DATE}"
+          ruby scripts/build_dashboard.rb
+          ruby scripts/build_history_page.rb
+          ruby scripts/prepare_sheets_batch.rb
+
+      - name: Commit & push backfilled SQLite (and rebuilt web assets if enabled)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in data/history.sqlite3 data/latest_analysis.json data/latest_day_expectation.json data/latest_unit_analysis.json data/history_archive.json web/index.html web/history.html web/ai_context.json; do
+            if [ -f "$f" ]; then
+              git add "$f"
+            fi
+          done
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(backfill): update unit_daily_results ($(date '+%Y-%m-%d %H:%M JST'))"
+            git push
+          fi

@@ -1345,8 +1345,10 @@ focus_machines.each do |machine|
   last30 = eval_records.last(30)
   last7_picks = last7.sum { |e| [e[:top3_units].size, 1].max }
   last30_picks = last30.sum { |e| [e[:top3_units].size, 1].max }
+  recent_unit_dates_set = m_rows_by_date.keys.sort.last(60).each_with_object({}) { |dk, h| h[dk] = true }
   units_by_date_map = {}
   m_rows_by_date.each do |d_k, d_rs|
+    next unless recent_unit_dates_set[d_k]
     units_by_date_map[d_k] = d_rs.sort_by { |r| r["unit_no"].to_i }.map do |r|
       b = row_prob_bundle(r)
       {
@@ -1390,7 +1392,7 @@ focus_machines.each do |machine|
     },
     cum_edge_curve: curve,
     units_by_date: units_by_date_map,
-    days: archive_days.reverse
+    days: archive_days.reverse.first(120)
   }
 end
 
