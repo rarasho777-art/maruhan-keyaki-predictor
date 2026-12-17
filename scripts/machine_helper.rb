@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "json"
+require "date"
 
 # Shared machine matching, normalization, koyaku-model resolution, and display helpers
 # used consistently across all Ruby scripts in maruhan-keyaki-predictor.
@@ -183,7 +184,18 @@ module MachineHelper
       unit_counts_latest[mn] = (unit_counts_latest[mn] || 0) + 1
     end
 
-    names = latest_date_by_m.keys
+    overall_latest = latest_date_by_m.values.max
+    cutoff_active = begin
+      overall_latest ? (Date.parse(overall_latest) - 14).strftime("%Y-%m-%d") : nil
+    rescue StandardError
+      nil
+    end
+
+    names = if cutoff_active
+              latest_date_by_m.select { |_mn, d| d >= cutoff_active }.keys
+            else
+              latest_date_by_m.keys
+            end
     if names.empty?
       pick_rows.each do |p|
         next if p["is_matsu"].to_i == 1

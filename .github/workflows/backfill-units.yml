@@ -14,15 +14,15 @@ on:
       max_days:
         description: "Max missing operating days to backfill in this run"
         required: false
-        default: "100"
+        default: "65"
       delay_ms:
         description: "Base polite delay in ms between requests"
         required: false
-        default: "2500"
+        default: "2000"
       time_budget_min:
         description: "Max minutes to spend fetching before checkpointing & pushing"
         required: false
-        default: "22"
+        default: "28"
       rebuild_after:
         description: "Set to 1 to rebuild predictions and web/ after backfill"
         required: false
@@ -38,7 +38,7 @@ concurrency:
 jobs:
   backfill:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 50
     env:
       TZ: Asia/Tokyo
       LANG: C.UTF-8
@@ -83,9 +83,9 @@ jobs:
         env:
           DATE_FROM: ${{ github.event.inputs.date_from || '2025-12-01' }}
           DATE_TO: ${{ github.event.inputs.date_to || '2026-12-31' }}
-          MAX_DAYS_PER_RUN: ${{ github.event.inputs.max_days || '100' }}
-          FETCH_DELAY_MS: ${{ github.event.inputs.delay_ms || '2500' }}
-          TIME_BUDGET_MIN: ${{ github.event.inputs.time_budget_min || '22' }}
+          MAX_DAYS_PER_RUN: ${{ github.event.inputs.max_days || '65' }}
+          FETCH_DELAY_MS: ${{ github.event.inputs.delay_ms || '2000' }}
+          TIME_BUDGET_MIN: ${{ github.event.inputs.time_budget_min || '28' }}
           PLAYWRIGHT_MODULE: /tmp/pw/node_modules/playwright
         run: |
           node scripts/backfill_units.mjs
@@ -104,6 +104,7 @@ jobs:
           ruby scripts/prepare_sheets_batch.rb
 
       - name: Commit & push backfilled SQLite (and rebuilt web assets if enabled)
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

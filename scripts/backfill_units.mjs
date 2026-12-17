@@ -282,8 +282,8 @@ async function main() {
   const maxDays = Math.max(1, Number(process.env.MAX_DAYS_PER_RUN || 90));
   const delayMs = Math.max(1500, Number(process.env.FETCH_DELAY_MS || 2500));
   const checkpointEvery = Math.max(1, Number(process.env.CHECKPOINT_DAYS || 5));
-  const timeBudgetMin = Math.max(3, Number(process.env.TIME_BUDGET_MIN || 22));
-  const forcePerMachine = process.env.FORCE_PER_MACHINE === "1";
+  const timeBudgetMin = Math.max(3, Number(process.env.TIME_BUDGET_MIN || 28));
+  const forcePerMachine = process.env.PROBE_ALL_UNITS !== "1";
   const deadlineMs = Date.now() + timeBudgetMin * 60 * 1000;
 
   // Ensure unit_daily_results table exists
@@ -309,7 +309,6 @@ async function main() {
 
   const missingDays = allDays.filter((d) => {
     const ex = existingByDate.get(d.date);
-    // Treat date as done if it already has >= 2 focus machines and >= 30 unit rows (or any row if FORCE_RECHECK != 1)
     return !ex || ex.u_cnt < 10;
   });
 
@@ -332,6 +331,7 @@ async function main() {
   const browser = await chromium.launch(launchOpts);
 
   const collected = [];
+  let allUnitsSuffix = null;
   let daysCompletedThisRun = 0;
   let daysFailedThisRun = 0;
   let stoppedReason = "completed";
@@ -354,8 +354,7 @@ async function main() {
       return route.continue();
     });
 
-    // Step 1: Probe all-units single-page URL pattern on the first target day!
-    let allUnitsSuffix = null; // e.g., "?kishu=all" if supported with BB/RB columns
+    // Step 1: Optional probe of all-units single-page URL pattern (skipped by default since ?kishu=all lacks BB/RB)
     if (!forcePerMachine && targetDays.length > 0) {
       const probeDay = targetDays[0];
       console.log(`[backfill:probe] Inspecting report page ${probeDay.report_url} for single-page all-units link...`);
