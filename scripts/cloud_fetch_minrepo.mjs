@@ -565,7 +565,12 @@ async function safeGoto(page, url, referer = undefined) {
         return { status, blocked: true, title };
       }
       if (status === 200) {
-        return { status: 200, blocked: false, title };
+        if (bodyText.trim().length < 100 && attempt === 1) {
+          console.warn(`[cloud_fetch] Empty/short HTTP 200 (body=${bodyText.trim().length} chars) on ${url}; waiting 8s for 1 gentle retry...`);
+          await sleep(8000);
+          continue;
+        }
+        return { status: 200, blocked: false, title, bodyLen: bodyText.trim().length };
       }
       if ([500, 502, 503, 504, 429].includes(status) && attempt === 1) {
         console.warn(`[cloud_fetch] HTTP ${status} on ${url}; waiting 10s for 1 gentle retry...`);
