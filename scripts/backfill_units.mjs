@@ -24,6 +24,9 @@ const DATA_DIR = path.join(ROOT, "data");
 const DB_PATH = path.join(DATA_DIR, "history.sqlite3");
 const CONFIG = JSON.parse(fs.readFileSync(path.join(ROOT, "config.json"), "utf8"));
 
+const MINREPO_TAG_URL =
+  CONFIG.minrepo_tag_url ||
+  "https://min-repo.com/tag/%E3%83%9E%E3%83%AB%E3%83%8F%E3%83%B3%E6%B0%B4%E6%88%B8%E3%81%91%E3%82%84%E3%81%8D%E5%8F%B0%E5%BA%97/";
 const FOCUS_PATTERNS =
   Array.isArray(CONFIG.focus_machine_patterns) && CONFIG.focus_machine_patterns.length > 0
     ? CONFIG.focus_machine_patterns
@@ -129,13 +132,29 @@ async function safeGoto(page, url, referer = undefined) {
         return { status, blocked: true, title };
       }
       if (status === 200) {
-        if (bodyText.trim().length < 100 && attempt < 3) {
-          const waitSec = attempt * 8;
-          console.warn(`[backfill] Empty/short HTTP 200 (${bodyText.trim().length} chars) on ${url}; waiting ${waitSec}s (retry ${attempt}/2)...`);
-          await sleep(waitSec * 1000);
-          continue;
+        const bodyLen = bodyText.trim().length;
+        if (bodyLen < 100) {
+          if (attempt === 1) {
+            const hdrs = resp ? resp.headers() : {};
+            const diag = {
+              server: hdrs["server"] || "",
+              "content-length": hdrs["content-length"] || "",
+              "content-type": hdrs["content-type"] || "",
+              "x-cache": hdrs["x-cache"] || "",
+              "cf-ray": hdrs["cf-ray"] || "",
+            };
+            console.warn(`[backfill] Empty/short HTTP 200 (${bodyLen} chars) on ${url} headers=${JSON.stringify(diag)}; waiting 8s (retry 1/2)...`);
+          } else if (attempt < 3) {
+            const waitSec = attempt * 8;
+            console.warn(`[backfill] Empty/short HTTP 200 (${bodyLen} chars) on ${url}; waiting ${waitSec}s (retry ${attempt}/2)...`);
+          }
+          if (attempt < 3) {
+            await sleep(attempt * 8 * 1000);
+            continue;
+          }
+          return { status: 200, blocked: false, empty200: true, title, bodyLen };
         }
-        return { status: 200, blocked: false, title, bodyLen: bodyText.trim().length };
+        return { status: 200, blocked: false, empty200: false, title, bodyLen };
       }
       if ([500, 502, 503, 504, 429].includes(status) && attempt < 3) {
         const waitSec = status === 429 ? attempt * 20 : attempt * 10;
@@ -143,18 +162,18 @@ async function safeGoto(page, url, referer = undefined) {
         await sleep(waitSec * 1000);
         continue;
       }
-      return { status, blocked: false, title };
+      return { status, blocked: false, empty200: false, title };
     } catch (err) {
       if (attempt < 3) {
         const waitSec = attempt * 8;
         console.warn(`[backfill] Nav error on ${url}: ${err.message}; waiting ${waitSec}s (retry ${attempt}/2)...`);
         await sleep(waitSec * 1000);
       } else {
-        return { status: 0, blocked: false, error: err.message };
+        return { status: 0, blocked: false, empty200: false, error: err.message };
       }
     }
   }
-  return { status: 0, blocked: false };
+  return { status: 0, blocked: false, empty200: false };
 }
 
 async function extractUnitRowsForMachine(page, dateStr, machineName) {
@@ -354,16 +373,32 @@ async function main() {
       return route.continue();
     });
 
+    // Warmup visit on hall tag page (matches normal browsing & cloud_fetch_minrepo.mjs)
+    let consecutiveEmpty200 = 0;
+    console.log(`[backfill] Warmup visiting hall tag page: ${MINREPO_TAG_URL}`);
+    const warmRes = await safeGoto(page, MINREPO_TAG_URL);
+    if (warmRes.blocked) {
+      stoppedReason = `blocked_warmup_http_${warmRes.status}`;
+      console.warn(`[backfill] BLOCKED/CAPTCHA on warmup tag page (HTTP ${warmRes.status}); stopping cleanly.`);
+      return;
+    }
+    if (warmRes.empty200) {
+      consecutiveEmpty200 += 1;
+      console.warn(`[backfill] Warmup tag page returned empty HTTP 200 (consecutiveEmpty200=${consecutiveEmpty200}).`);
+    } else if (warmRes.status === 200) {
+      console.log(`[backfill] Warmup OK (bodyLen=${warmRes.bodyLen}, title=${warmRes.title.slice(0, 60)})`);
+    }
+
     // Step 1: Optional probe of all-units single-page URL pattern (skipped by default since ?kishu=all lacks BB/RB)
     if (!forcePerMachine && targetDays.length > 0) {
       const probeDay = targetDays[0];
       console.log(`[backfill:probe] Inspecting report page ${probeDay.report_url} for single-page all-units link...`);
-      const pRes = await safeGoto(page, probeDay.report_url);
+      const pRes = await safeGoto(page, probeDay.report_url, MINREPO_TAG_URL);
       if (pRes.blocked) {
         console.warn(`[backfill:probe] BLOCKED on probe page (HTTP ${pRes.status}); stopping cleanly.`);
         return;
       }
-      if (pRes.status === 200) {
+      if (pRes.status === 200 && !pRes.empty200) {
         const navLinks = await page.evaluate(() => {
           return Array.from(document.querySelectorAll("a[href]"))
             .map((a) => ({ text: (a.innerText || "").replace(/\s+/g, " ").trim(), href: a.href }))
@@ -380,7 +415,7 @@ async function main() {
           await politeDelay(delayMs);
           console.log(`[backfill:probe] Testing candidate all-units URL: ${cand.href}`);
           const aRes = await safeGoto(page, cand.href, probeDay.report_url);
-          if (aRes.status === 200 && !aRes.blocked) {
+          if (aRes.status === 200 && !aRes.blocked && !aRes.empty200) {
             const parsed = await extractAllUnitsTable(page, probeDay.date);
             console.log(
               `[backfill:probe] All-units table check: ok=${parsed.ok}, total_rows=${parsed.rows.length}, headers=${JSON.stringify(parsed.headers)}`
@@ -428,11 +463,22 @@ async function main() {
           console.warn(`[backfill] BLOCKED/CAPTCHA on ${day.date} (${url}); stopping cleanly.`);
           break;
         }
+        if (res.empty200) {
+          consecutiveEmpty200 += 1;
+          daysFailedThisRun += 1;
+          if (consecutiveEmpty200 >= 3) {
+            stoppedReason = "consecutive_empty_200";
+            console.warn(`[backfill] 3 consecutive empty HTTP 200 responses; stopping cleanly to avoid wasting runner time.`);
+            break;
+          }
+          continue;
+        }
         if (res.status !== 200) {
           daysFailedThisRun += 1;
           console.warn(`[backfill] HTTP ${res.status} on ${day.date} (${url}); skipping.`);
           continue;
         }
+        consecutiveEmpty200 = 0;
         const parsed = await extractAllUnitsTable(page, day.date);
         if (!parsed.ok) {
           daysFailedThisRun += 1;
@@ -456,7 +502,7 @@ async function main() {
         }
       }
     } else {
-      // FALLBACK: PER-MACHINE ?kishu= MODE
+      // PER-MACHINE ?kishu= MODE (includes full BB/RB/合算 columns)
       console.log(`[backfill] Running in PER-MACHINE mode (${targetDays.length} day(s) queued this run)...`);
       for (let i = 0; i < targetDays.length; i++) {
         if (Date.now() >= deadlineMs) {
@@ -467,17 +513,29 @@ async function main() {
         const day = targetDays[i];
         await politeDelay(delayMs);
         console.log(`[backfill] [${i + 1}/${targetDays.length}] Visiting report page ${day.date}: ${day.report_url}`);
-        const repRes = await safeGoto(page, day.report_url);
+        const repRes = await safeGoto(page, day.report_url, MINREPO_TAG_URL);
         if (repRes.blocked) {
           stoppedReason = `blocked_http_${repRes.status}`;
           console.warn(`[backfill] BLOCKED/CAPTCHA on report ${day.date}; stopping cleanly.`);
           break;
+        }
+        if (repRes.empty200) {
+          consecutiveEmpty200 += 1;
+          daysFailedThisRun += 1;
+          console.warn(`[backfill] Report ${day.date} returned empty HTTP 200 (consecutiveEmpty200=${consecutiveEmpty200}).`);
+          if (consecutiveEmpty200 >= 3) {
+            stoppedReason = "consecutive_empty_200";
+            console.warn(`[backfill] 3 consecutive empty HTTP 200 responses; stopping cleanly (likely runner IP or temporary throttle).`);
+            break;
+          }
+          continue;
         }
         if (repRes.status !== 200) {
           daysFailedThisRun += 1;
           console.warn(`[backfill] Report ${day.date} returned HTTP ${repRes.status}; skipping.`);
           continue;
         }
+        consecutiveEmpty200 = 0;
 
         const rawLinks = await page.evaluate(() => {
           return Array.from(document.querySelectorAll('a[href*="kishu="]')).map((a) => ({
@@ -518,19 +576,38 @@ async function main() {
             console.warn(`[backfill] BLOCKED/CAPTCHA on ${day.date} / ${fm.normName}; stopping cleanly.`);
             break;
           }
+          if (mRes.empty200) {
+            consecutiveEmpty200 += 1;
+            console.warn(`[backfill] Empty HTTP 200 on ${day.date} / ${fm.normName} (consecutiveEmpty200=${consecutiveEmpty200}).`);
+            if (consecutiveEmpty200 >= 3) {
+              stoppedReason = "consecutive_empty_200";
+              stoppedMidDay = true;
+              console.warn(`[backfill] 3 consecutive empty HTTP 200 responses mid-day; stopping cleanly & committing prior days.`);
+              break;
+            }
+            continue;
+          }
           if (mRes.status !== 200) {
             console.warn(`[backfill] HTTP ${mRes.status} on ${day.date} / ${fm.normName}; skipping machine.`);
             continue;
           }
+          consecutiveEmpty200 = 0;
           const rows = await extractUnitRowsForMachine(page, day.date, fm.normName);
           if (rows.length > 0) {
             collected.push(...rows);
             dayRowCount += rows.length;
           }
         }
-        if (dayRowCount > 0) {
+        if (dayRowCount > 0 && !stoppedMidDay) {
           daysCompletedThisRun += 1;
           console.log(`[backfill] ${day.date}: collected ${dayRowCount} unit rows.`);
+        } else if (stoppedMidDay) {
+          // Do not commit a partial day's rows if aborted mid-day, so next run retries the whole day cleanly
+          const beforeLen = collected.length;
+          for (let k = collected.length - 1; k >= 0; k--) {
+            if (collected[k].date === day.date) collected.splice(k, 1);
+          }
+          console.log(`[backfill] Rolled back ${beforeLen - collected.length} partial rows for ${day.date} so next run completes it cleanly.`);
         }
         if (stoppedMidDay) break;
 
