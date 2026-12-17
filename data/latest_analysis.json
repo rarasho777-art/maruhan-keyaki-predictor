@@ -45,19 +45,58 @@
     "ハナハナ",
     "ジャグラー"
   ],
-  "generated_at": "2026-12-17 02:45:05",
+  "generated_at": "2026-12-17 12:38:12",
   "target_date": "2026-12-17",
   "target_dow": "木",
   "target_day_ending": 7,
   "target_is_old_event": true,
   "target_is_zorome": false,
   "focus_machine_names": [
+    "キングハナハナ-30",
+    "ニューキングハナハナV-30",
+    "ドラゴンハナハナ～閃光～-30",
     "スターハナハナ-30",
+    "ハッピージャグラーVIII",
+    "ファンキージャグラー2KT",
+    "マイジャグラーVI",
     "ゴーゴージャグラー3",
-    "ジャグラーガールズSS",
-    "マイジャグラーV"
+    "マイジャグラーV",
+    "ジャグラーガールズSS"
   ],
   "machine_meta": {
+    "キングハナハナ-30": {
+      "short_name": "キンハナ",
+      "category": "ハナハナ",
+      "koyaku_model_key": "king_hanahana",
+      "koyaku_model_label": "キングハナハナ-30（9枚ベル）",
+      "koyaku_label": "推計ベル",
+      "koyaku_payout": 9.0,
+      "koyaku_good_th": 6.98,
+      "rb_good_th": 360.0,
+      "is_fallback": false
+    },
+    "ニューキングハナハナV-30": {
+      "short_name": "ニューキンV",
+      "category": "ハナハナ",
+      "koyaku_model_key": "new_king_hanahana_v",
+      "koyaku_model_label": "ニューキングハナハナV系（8枚ベル）",
+      "koyaku_label": "推計ベル",
+      "koyaku_payout": 8.0,
+      "koyaku_good_th": 7.32,
+      "rb_good_th": 360.0,
+      "is_fallback": false
+    },
+    "ドラゴンハナハナ～閃光～-30": {
+      "short_name": "ドラハナ閃光",
+      "category": "ハナハナ",
+      "koyaku_model_key": "dragon_hanahana_senkou",
+      "koyaku_model_label": "ドラゴンハナハナ〜閃光〜系（9枚ベル・BIG偏重）",
+      "koyaku_label": "推計ベル",
+      "koyaku_payout": 9.0,
+      "koyaku_good_th": 7.01,
+      "rb_good_th": 442.0,
+      "is_fallback": false
+    },
     "スターハナハナ-30": {
       "short_name": "スタハナ",
       "category": "ハナハナ",
@@ -67,6 +106,39 @@
       "koyaku_payout": 8.0,
       "koyaku_good_th": 6.25,
       "rb_good_th": 267.0,
+      "is_fallback": false
+    },
+    "ハッピージャグラーVIII": {
+      "short_name": "ハッピーVIII",
+      "category": "ジャグラー",
+      "koyaku_model_key": "happy_juggler",
+      "koyaku_model_label": "ハッピージャグラーVIII（8枚ブドウ・4枚チェリー補正）",
+      "koyaku_label": "推計ブドウ",
+      "koyaku_payout": 8.0,
+      "koyaku_good_th": 5.86,
+      "rb_good_th": 275.0,
+      "is_fallback": false
+    },
+    "ファンキージャグラー2KT": {
+      "short_name": "ファンキー2",
+      "category": "ジャグラー",
+      "koyaku_model_key": "funky_juggler",
+      "koyaku_model_label": "ファンキージャグラー2KT（8枚ブドウ）",
+      "koyaku_label": "推計ブドウ",
+      "koyaku_payout": 8.0,
+      "koyaku_good_th": 5.82,
+      "rb_good_th": 300.0,
+      "is_fallback": false
+    },
+    "マイジャグラーVI": {
+      "short_name": "マイジャグVI",
+      "category": "ジャグラー",
+      "koyaku_model_key": "my_juggler",
+      "koyaku_model_label": "マイジャグラーV / VI（8枚ブドウ）",
+      "koyaku_label": "推計ブドウ",
+      "koyaku_payout": 8.0,
+      "koyaku_good_th": 5.75,
+      "rb_good_th": 270.0,
       "is_fallback": false
     },
     "ゴーゴージャグラー3": {
@@ -80,17 +152,6 @@
       "rb_good_th": 250.0,
       "is_fallback": false
     },
-    "ジャグラーガールズSS": {
-      "short_name": "ガールズSS",
-      "category": "ジャグラー",
-      "koyaku_model_key": "juggler_girls",
-      "koyaku_model_label": "ジャグラーガールズSS（8枚ブドウ）",
-      "koyaku_label": "推計ブドウ",
-      "koyaku_payout": 8.0,
-      "koyaku_good_th": 5.93,
-      "rb_good_th": 272.0,
-      "is_fallback": false
-    },
     "マイジャグラーV": {
       "short_name": "マイジャグV",
       "category": "ジャグラー",
@@ -100,6 +161,17 @@
       "koyaku_payout": 8.0,
       "koyaku_good_th": 5.75,
       "rb_good_th": 270.0,
+      "is_fallback": false
+    },
+    "ジャグラーガールズSS": {
+      "short_name": "ガールズSS",
+      "category": "ジャグラー",
+      "koyaku_model_key": "juggler_girls",
+      "koyaku_model_label": "ジャグラーガールズSS（8枚ブドウ）",
+      "koyaku_label": "推計ブドウ",
+      "koyaku_payout": 8.0,
+      "koyaku_good_th": 5.93,
+      "rb_good_th": 272.0,
       "is_fallback": false
     }
   },
@@ -901,7 +973,7 @@
           "tier": "◯",
           "total_diff": 59300,
           "avg_games": 2933,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3357985/"
         }
       ],
       "x_matched": true,
@@ -947,7 +1019,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2865,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3448403/"
         },
         {
           "date": "2026-11-01",
@@ -955,7 +1027,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 4106,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3446582/"
         },
         {
           "date": "2026-10-10",
@@ -963,7 +1035,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 3377,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3401466/"
         },
         {
           "date": "2026-09-07",
@@ -971,7 +1043,7 @@
           "tier": "◯",
           "total_diff": 10400,
           "avg_games": 5156,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3338147/"
         },
         {
           "date": "2026-09-03",
@@ -979,7 +1051,7 @@
           "tier": "◯",
           "total_diff": 4200,
           "avg_games": 2076,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3330172/"
         }
       ],
       "x_matched": true,
@@ -1025,7 +1097,7 @@
           "tier": "◯",
           "total_diff": 32200,
           "avg_games": 3957,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3458300/"
         },
         {
           "date": "2026-10-04",
@@ -1033,7 +1105,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2506,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3391758/"
         }
       ],
       "x_matched": true,
@@ -1078,7 +1150,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2375,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3499436/"
         }
       ],
       "x_matched": true,
@@ -1086,6 +1158,216 @@
         "【考察X示唆】キーワード一致（マイジャグⅤ・マイⅤ・Ⅴ/Ⅵ・マイジャグ）",
         "直近30日で1回選出（☆◎0/◯1/▲0）",
         "前回選出(11/28)から19日経過でローテ頃合い"
+      ]
+    },
+    {
+      "machine_name": "キングハナハナ-30",
+      "category": "ハナハナ",
+      "score": 32.0,
+      "rank": "C",
+      "components": {
+        "recent": 0.0,
+        "ending": 0.0,
+        "dow": 0.0,
+        "cycle": 4.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 0,
+        "hits_30d": 0,
+        "hits_90d": 0,
+        "star": 0,
+        "circle": 0,
+        "triangle": 0,
+        "same_ending_hits": 0,
+        "event_hits": 0,
+        "same_dow_hits": 0,
+        "last_hit_date": "-",
+        "days_since_last": null,
+        "avg_interval_days": null
+      },
+      "recent_dates": [
+
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【店長X示唆】キーワード一致（キンハナ・ハナハナ・🌺・ハナ）",
+        "みんレポ選出待ち（台番データ蓄積中）"
+      ]
+    },
+    {
+      "machine_name": "ニューキングハナハナV-30",
+      "category": "ハナハナ",
+      "score": 32.0,
+      "rank": "C",
+      "components": {
+        "recent": 0.0,
+        "ending": 0.0,
+        "dow": 0.0,
+        "cycle": 4.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 0,
+        "hits_30d": 0,
+        "hits_90d": 0,
+        "star": 0,
+        "circle": 0,
+        "triangle": 0,
+        "same_ending_hits": 0,
+        "event_hits": 0,
+        "same_dow_hits": 0,
+        "last_hit_date": "-",
+        "days_since_last": null,
+        "avg_interval_days": null
+      },
+      "recent_dates": [
+
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【店長X示唆】キーワード一致（ニューキン・ニューキングハナハナ・ニューキング・ハナハナ）",
+        "みんレポ選出待ち（台番データ蓄積中）"
+      ]
+    },
+    {
+      "machine_name": "ドラゴンハナハナ～閃光～-30",
+      "category": "ハナハナ",
+      "score": 32.0,
+      "rank": "C",
+      "components": {
+        "recent": 0.0,
+        "ending": 0.0,
+        "dow": 0.0,
+        "cycle": 4.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 0,
+        "hits_30d": 0,
+        "hits_90d": 0,
+        "star": 0,
+        "circle": 0,
+        "triangle": 0,
+        "same_ending_hits": 0,
+        "event_hits": 0,
+        "same_dow_hits": 0,
+        "last_hit_date": "-",
+        "days_since_last": null,
+        "avg_interval_days": null
+      },
+      "recent_dates": [
+
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【店長X示唆】キーワード一致（ドラハナ・ハナハナ・🌺・ハナ）",
+        "みんレポ選出待ち（台番データ蓄積中）"
+      ]
+    },
+    {
+      "machine_name": "ハッピージャグラーVIII",
+      "category": "ジャグラー",
+      "score": 32.0,
+      "rank": "C",
+      "components": {
+        "recent": 0.0,
+        "ending": 0.0,
+        "dow": 0.0,
+        "cycle": 4.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 0,
+        "hits_30d": 0,
+        "hits_90d": 0,
+        "star": 0,
+        "circle": 0,
+        "triangle": 0,
+        "same_ending_hits": 0,
+        "event_hits": 0,
+        "same_dow_hits": 0,
+        "last_hit_date": "-",
+        "days_since_last": null,
+        "avg_interval_days": null
+      },
+      "recent_dates": [
+
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【考察X示唆】キーワード一致（ハッピー・ジャグ・🤡）",
+        "みんレポ選出待ち（台番データ蓄積中）"
+      ]
+    },
+    {
+      "machine_name": "ファンキージャグラー2KT",
+      "category": "ジャグラー",
+      "score": 32.0,
+      "rank": "C",
+      "components": {
+        "recent": 0.0,
+        "ending": 0.0,
+        "dow": 0.0,
+        "cycle": 4.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 0,
+        "hits_30d": 0,
+        "hits_90d": 0,
+        "star": 0,
+        "circle": 0,
+        "triangle": 0,
+        "same_ending_hits": 0,
+        "event_hits": 0,
+        "same_dow_hits": 0,
+        "last_hit_date": "-",
+        "days_since_last": null,
+        "avg_interval_days": null
+      },
+      "recent_dates": [
+
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【考察X示唆】キーワード一致（ファンキー・ジャグ・🤡）",
+        "みんレポ選出待ち（台番データ蓄積中）"
+      ]
+    },
+    {
+      "machine_name": "マイジャグラーVI",
+      "category": "ジャグラー",
+      "score": 32.0,
+      "rank": "C",
+      "components": {
+        "recent": 0.0,
+        "ending": 0.0,
+        "dow": 0.0,
+        "cycle": 4.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 0,
+        "hits_30d": 0,
+        "hits_90d": 0,
+        "star": 0,
+        "circle": 0,
+        "triangle": 0,
+        "same_ending_hits": 0,
+        "event_hits": 0,
+        "same_dow_hits": 0,
+        "last_hit_date": "-",
+        "days_since_last": null,
+        "avg_interval_days": null
+      },
+      "recent_dates": [
+
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【考察X示唆】キーワード一致（マイジャグⅥ・Ⅴ/Ⅵ・マイジャグ・ジャグ）",
+        "みんレポ選出待ち（台番データ蓄積中）"
       ]
     }
   ],
@@ -1131,7 +1413,7 @@
           "tier": "◯",
           "total_diff": 59300,
           "avg_games": 2933,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3357985/"
         }
       ],
       "x_matched": true,
@@ -1177,7 +1459,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2865,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3448403/"
         },
         {
           "date": "2026-11-01",
@@ -1185,7 +1467,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 4106,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3446582/"
         },
         {
           "date": "2026-10-10",
@@ -1193,7 +1475,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 3377,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3401466/"
         },
         {
           "date": "2026-09-07",
@@ -1201,7 +1483,7 @@
           "tier": "◯",
           "total_diff": 10400,
           "avg_games": 5156,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3338147/"
         },
         {
           "date": "2026-09-03",
@@ -1209,7 +1491,7 @@
           "tier": "◯",
           "total_diff": 4200,
           "avg_games": 2076,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3330172/"
         }
       ],
       "x_matched": true,
@@ -1263,7 +1545,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2618,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3487587/"
         },
         {
           "date": "2026-11-14",
@@ -1271,7 +1553,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2558,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3472108/"
         },
         {
           "date": "2026-10-25",
@@ -1279,7 +1561,7 @@
           "tier": "▲",
           "total_diff": 46700,
           "avg_games": 2815,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3432733/"
         },
         {
           "date": "2026-10-21",
@@ -1287,7 +1569,7 @@
           "tier": "▲",
           "total_diff": 10000,
           "avg_games": 2509,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3424572/"
         },
         {
           "date": "2026-09-26",
@@ -1295,7 +1577,7 @@
           "tier": "▲",
           "total_diff": 26200,
           "avg_games": 2533,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3375845/"
         },
         {
           "date": "2026-09-12",
@@ -1303,7 +1585,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2672,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3347983/"
         },
         {
           "date": "2026-09-07",
@@ -1311,7 +1593,7 @@
           "tier": "▲",
           "total_diff": 10400,
           "avg_games": 5156,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3338147/"
         }
       ],
       "x_matched": true,
@@ -1356,7 +1638,7 @@
           "tier": "☆",
           "total_diff": 12300,
           "avg_games": 2177,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3514834/"
         },
         {
           "date": "2026-12-04",
@@ -1364,7 +1646,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 1511,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3510855/"
         },
         {
           "date": "2026-11-27",
@@ -1372,7 +1654,7 @@
           "tier": "☆",
           "total_diff": 41700,
           "avg_games": 2302,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3497179/"
         },
         {
           "date": "2026-11-19",
@@ -1380,7 +1662,7 @@
           "tier": "◯",
           "total_diff": 22400,
           "avg_games": 1270,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3481559/"
         },
         {
           "date": "2026-11-16",
@@ -1388,7 +1670,7 @@
           "tier": "☆",
           "total_diff": 16600,
           "avg_games": 2670,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3475822/"
         },
         {
           "date": "2026-11-03",
@@ -1396,7 +1678,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2796,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3450307/"
         },
         {
           "date": "2026-11-02",
@@ -1404,7 +1686,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2865,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3448403/"
         },
         {
           "date": "2026-11-01",
@@ -1412,7 +1694,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 4106,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3446582/"
         }
       ],
       "x_matched": false,
@@ -1465,7 +1747,7 @@
           "tier": "◎",
           "total_diff": 41700,
           "avg_games": 2302,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3497179/"
         },
         {
           "date": "2026-11-11",
@@ -1473,7 +1755,7 @@
           "tier": "▲",
           "total_diff": 84400,
           "avg_games": 3409,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3466162/"
         },
         {
           "date": "2026-11-02",
@@ -1481,7 +1763,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 2865,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3448403/"
         },
         {
           "date": "2026-10-26",
@@ -1489,7 +1771,7 @@
           "tier": "◎",
           "total_diff": 29200,
           "avg_games": 2199,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3434723/"
         },
         {
           "date": "2026-10-11",
@@ -1497,7 +1779,7 @@
           "tier": "▲",
           "total_diff": 32600,
           "avg_games": 3719,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3403530/"
         },
         {
           "date": "2026-09-17",
@@ -1505,7 +1787,7 @@
           "tier": "▲",
           "total_diff": 59300,
           "avg_games": 2933,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3357985/"
         },
         {
           "date": "2026-09-11",
@@ -1513,7 +1795,7 @@
           "tier": "▲",
           "total_diff": 45800,
           "avg_games": 2982,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3345823/"
         }
       ],
       "x_matched": true,
@@ -1559,7 +1841,7 @@
           "tier": "☆",
           "total_diff": 23500,
           "avg_games": 2672,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3489322/"
         },
         {
           "date": "2026-09-07",
@@ -1567,7 +1849,7 @@
           "tier": "▲",
           "total_diff": 10400,
           "avg_games": 5156,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3338147/"
         }
       ],
       "x_matched": true,
@@ -1612,7 +1894,7 @@
           "tier": "◯",
           "total_diff": 32200,
           "avg_games": 3957,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3458300/"
         },
         {
           "date": "2026-10-04",
@@ -1620,7 +1902,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2506,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3391758/"
         }
       ],
       "x_matched": true,
@@ -1665,7 +1947,7 @@
           "tier": "☆",
           "total_diff": 22400,
           "avg_games": 1270,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3481559/"
         },
         {
           "date": "2026-11-18",
@@ -1673,7 +1955,7 @@
           "tier": "◯",
           "total_diff": 9300,
           "avg_games": 1514,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3479527/"
         },
         {
           "date": "2026-10-31",
@@ -1681,7 +1963,7 @@
           "tier": "☆",
           "total_diff": 68900,
           "avg_games": 3442,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3444505/"
         },
         {
           "date": "2026-10-25",
@@ -1689,7 +1971,7 @@
           "tier": "▲",
           "total_diff": 46700,
           "avg_games": 2815,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3432733/"
         },
         {
           "date": "2026-10-01",
@@ -1697,7 +1979,7 @@
           "tier": "☆",
           "total_diff": 13900,
           "avg_games": 2481,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3385806/"
         },
         {
           "date": "2026-09-21",
@@ -1705,7 +1987,7 @@
           "tier": "▲",
           "total_diff": 65200,
           "avg_games": 3381,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3365803/"
         },
         {
           "date": "2026-09-16",
@@ -1713,7 +1995,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 1480,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3355854/"
         },
         {
           "date": "2026-09-05",
@@ -1721,7 +2003,7 @@
           "tier": "☆",
           "total_diff": 66800,
           "avg_games": 2671,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3334160/"
         }
       ],
       "x_matched": false,
@@ -1773,7 +2055,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 2375,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3499436/"
         },
         {
           "date": "2026-11-16",
@@ -1781,7 +2063,7 @@
           "tier": "▲",
           "total_diff": 16600,
           "avg_games": 2670,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3475822/"
         }
       ],
       "x_matched": true,
@@ -1826,7 +2108,7 @@
           "tier": "◯",
           "total_diff": 50700,
           "avg_games": 2501,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3512699/"
         },
         {
           "date": "2026-11-22",
@@ -1834,7 +2116,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2618,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3487587/"
         },
         {
           "date": "2026-11-16",
@@ -1842,7 +2124,7 @@
           "tier": "☆",
           "total_diff": 16600,
           "avg_games": 2670,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3475822/"
         },
         {
           "date": "2026-10-17",
@@ -1850,7 +2132,7 @@
           "tier": "☆",
           "total_diff": 89400,
           "avg_games": 3896,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3416798/"
         },
         {
           "date": "2026-09-28",
@@ -1858,7 +2140,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 1777,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3379800/"
         },
         {
           "date": "2026-09-27",
@@ -1866,7 +2148,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 4195,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3377810/"
         },
         {
           "date": "2026-09-08",
@@ -1874,7 +2156,7 @@
           "tier": "◯",
           "total_diff": 82400,
           "avg_games": 2173,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3340005/"
         }
       ],
       "x_matched": false,
@@ -1918,7 +2200,7 @@
           "tier": "☆",
           "total_diff": 12300,
           "avg_games": 2177,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3514834/"
         },
         {
           "date": "2026-11-29",
@@ -1926,7 +2208,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 2370,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3501442/"
         },
         {
           "date": "2026-11-11",
@@ -1934,7 +2216,7 @@
           "tier": "☆",
           "total_diff": 84400,
           "avg_games": 3409,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3466162/"
         },
         {
           "date": "2026-11-07",
@@ -1942,7 +2224,7 @@
           "tier": "☆",
           "total_diff": 32200,
           "avg_games": 3957,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3458300/"
         },
         {
           "date": "2026-10-17",
@@ -1950,7 +2232,7 @@
           "tier": "☆",
           "total_diff": 89400,
           "avg_games": 3896,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3416798/"
         }
       ],
       "x_matched": false,
@@ -1994,7 +2276,7 @@
           "tier": "▲",
           "total_diff": 12300,
           "avg_games": 2177,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3514834/"
         },
         {
           "date": "2026-11-29",
@@ -2002,7 +2284,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2370,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3501442/"
         },
         {
           "date": "2026-11-11",
@@ -2010,7 +2292,7 @@
           "tier": "☆",
           "total_diff": 84400,
           "avg_games": 3409,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3466162/"
         },
         {
           "date": "2026-11-07",
@@ -2018,7 +2300,7 @@
           "tier": "▲",
           "total_diff": 32200,
           "avg_games": 3957,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3458300/"
         },
         {
           "date": "2026-10-17",
@@ -2026,7 +2308,7 @@
           "tier": "▲",
           "total_diff": 89400,
           "avg_games": 3896,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3416798/"
         }
       ],
       "x_matched": false,
@@ -2078,7 +2360,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 4106,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3446582/"
         },
         {
           "date": "2026-10-25",
@@ -2086,7 +2368,7 @@
           "tier": "▲",
           "total_diff": 46700,
           "avg_games": 2815,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3432733/"
         },
         {
           "date": "2026-09-27",
@@ -2094,7 +2376,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 4195,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3377810/"
         },
         {
           "date": "2026-09-07",
@@ -2102,7 +2384,7 @@
           "tier": "▲",
           "total_diff": 10400,
           "avg_games": 5156,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3338147/"
         }
       ],
       "x_matched": false,
@@ -2146,7 +2428,7 @@
           "tier": "☆",
           "total_diff": 12300,
           "avg_games": 2177,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3514834/"
         },
         {
           "date": "2026-11-30",
@@ -2154,7 +2436,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 1854,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3503125/"
         },
         {
           "date": "2026-11-11",
@@ -2162,7 +2444,7 @@
           "tier": "▲",
           "total_diff": 84400,
           "avg_games": 3409,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3466162/"
         },
         {
           "date": "2026-11-02",
@@ -2170,7 +2452,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 2865,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3448403/"
         },
         {
           "date": "2026-10-24",
@@ -2178,7 +2460,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2793,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3430874/"
         },
         {
           "date": "2026-10-10",
@@ -2186,7 +2468,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 3377,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3401466/"
         },
         {
           "date": "2026-10-05",
@@ -2194,7 +2476,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 3117,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3393631/"
         },
         {
           "date": "2026-09-26",
@@ -2202,7 +2484,7 @@
           "tier": "◎",
           "total_diff": 26200,
           "avg_games": 2533,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3375845/"
         }
       ],
       "x_matched": true,
@@ -2247,7 +2529,7 @@
           "tier": "◯",
           "total_diff": 32200,
           "avg_games": 3957,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3458300/"
         },
         {
           "date": "2026-10-11",
@@ -2255,7 +2537,7 @@
           "tier": "☆",
           "total_diff": 32600,
           "avg_games": 3719,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3403530/"
         },
         {
           "date": "2026-10-05",
@@ -2263,7 +2545,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 3117,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3393631/"
         },
         {
           "date": "2026-10-04",
@@ -2271,7 +2553,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2506,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3391758/"
         },
         {
           "date": "2026-09-27",
@@ -2279,7 +2561,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 4195,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3377810/"
         },
         {
           "date": "2026-09-21",
@@ -2287,7 +2569,7 @@
           "tier": "☆",
           "total_diff": 65200,
           "avg_games": 3381,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3365803/"
         },
         {
           "date": "2026-09-06",
@@ -2295,7 +2577,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 2494,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3336158/"
         },
         {
           "date": "2026-09-05",
@@ -2303,7 +2585,7 @@
           "tier": "☆",
           "total_diff": 66800,
           "avg_games": 2671,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3334160/"
         }
       ],
       "x_matched": false,
@@ -2347,7 +2629,7 @@
           "tier": "☆",
           "total_diff": 32200,
           "avg_games": 3957,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3458300/"
         },
         {
           "date": "2026-11-01",
@@ -2355,7 +2637,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 4106,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3446582/"
         },
         {
           "date": "2026-10-12",
@@ -2363,7 +2645,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2135,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3406489/"
         },
         {
           "date": "2026-09-30",
@@ -2371,7 +2653,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 1760,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3383841/"
         },
         {
           "date": "2026-09-20",
@@ -2379,7 +2661,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 2462,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3363810/"
         },
         {
           "date": "2026-09-12",
@@ -2387,7 +2669,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2672,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3347983/"
         },
         {
           "date": "2026-09-09",
@@ -2395,7 +2677,7 @@
           "tier": "◯",
           "total_diff": 93300,
           "avg_games": 2910,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3341919/"
         },
         {
           "date": "2026-09-07",
@@ -2403,7 +2685,7 @@
           "tier": "▲",
           "total_diff": 10400,
           "avg_games": 5156,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3338147/"
         }
       ],
       "x_matched": false,
@@ -2455,7 +2737,7 @@
           "tier": "☆",
           "total_diff": 13900,
           "avg_games": 2481,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3385806/"
         },
         {
           "date": "2026-09-14",
@@ -2463,7 +2745,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2716,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3351936/"
         }
       ],
       "x_matched": false,
@@ -2524,7 +2806,7 @@
           "tier": "◯",
           "total_diff": 3600,
           "avg_games": 1144,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3483447/"
         },
         {
           "date": "2026-11-17",
@@ -2540,7 +2822,7 @@
           "tier": "☆",
           "total_diff": 46700,
           "avg_games": 2815,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3432733/"
         },
         {
           "date": "2026-09-16",
@@ -2548,7 +2830,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 1480,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3355854/"
         },
         {
           "date": "2026-09-13",
@@ -2556,7 +2838,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2687,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3349921/"
         },
         {
           "date": "2026-09-12",
@@ -2564,7 +2846,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 2672,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3347983/"
         }
       ],
       "x_matched": false,
@@ -2616,7 +2898,7 @@
           "tier": "▲",
           "total_diff": 16600,
           "avg_games": 2670,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3475822/"
         },
         {
           "date": "2026-11-08",
@@ -2624,7 +2906,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2306,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3460358/"
         },
         {
           "date": "2026-10-11",
@@ -2632,7 +2914,7 @@
           "tier": "▲",
           "total_diff": 32600,
           "avg_games": 3719,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3403530/"
         },
         {
           "date": "2026-10-04",
@@ -2640,7 +2922,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2506,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3391758/"
         },
         {
           "date": "2026-09-23",
@@ -2648,7 +2930,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2466,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3369783/"
         },
         {
           "date": "2026-09-21",
@@ -2656,7 +2938,7 @@
           "tier": "▲",
           "total_diff": 65200,
           "avg_games": 3381,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3365803/"
         },
         {
           "date": "2026-09-07",
@@ -2664,7 +2946,7 @@
           "tier": "☆",
           "total_diff": 10400,
           "avg_games": 5156,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3338147/"
         }
       ],
       "x_matched": false,
@@ -2716,7 +2998,7 @@
           "tier": "▲",
           "total_diff": 50700,
           "avg_games": 2501,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3512699/"
         },
         {
           "date": "2026-11-01",
@@ -2724,7 +3006,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 4106,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3446582/"
         },
         {
           "date": "2026-10-30",
@@ -2732,7 +3014,7 @@
           "tier": "▲",
           "total_diff": 23400,
           "avg_games": 1455,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3442210/"
         },
         {
           "date": "2026-10-17",
@@ -2740,7 +3022,7 @@
           "tier": "▲",
           "total_diff": 89400,
           "avg_games": 3896,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3416798/"
         },
         {
           "date": "2026-10-13",
@@ -2748,7 +3030,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 1546,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3408847/"
         },
         {
           "date": "2026-10-07",
@@ -2756,7 +3038,7 @@
           "tier": "▲",
           "total_diff": 80500,
           "avg_games": 2956,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3396878/"
         }
       ],
       "x_matched": false,
@@ -2800,7 +3082,7 @@
           "tier": "▲",
           "total_diff": 65200,
           "avg_games": 3381,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3365803/"
         },
         {
           "date": "2026-09-17",
@@ -2808,7 +3090,7 @@
           "tier": "▲",
           "total_diff": 59300,
           "avg_games": 2933,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3357985/"
         }
       ],
       "x_matched": true,
@@ -2862,7 +3144,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 1836,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3353882/"
         },
         {
           "date": "2026-09-07",
@@ -2870,7 +3152,7 @@
           "tier": "◯",
           "total_diff": 10400,
           "avg_games": 5156,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3338147/"
         }
       ],
       "x_matched": false,
@@ -2914,7 +3196,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 1142,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3495290/"
         },
         {
           "date": "2026-10-26",
@@ -2922,7 +3204,7 @@
           "tier": "☆",
           "total_diff": 29200,
           "avg_games": 2199,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3434723/"
         }
       ],
       "x_matched": false,
@@ -2965,7 +3247,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 2375,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3499436/"
         }
       ],
       "x_matched": true,
@@ -3008,7 +3290,7 @@
           "tier": "▲",
           "total_diff": 68900,
           "avg_games": 3442,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3444505/"
         },
         {
           "date": "2026-10-11",
@@ -3016,7 +3298,7 @@
           "tier": "▲",
           "total_diff": 32600,
           "avg_games": 3719,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3403530/"
         },
         {
           "date": "2026-10-02",
@@ -3024,7 +3306,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 1474,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3387847/"
         },
         {
           "date": "2026-09-17",
@@ -3032,7 +3314,7 @@
           "tier": "▲",
           "total_diff": 59300,
           "avg_games": 2933,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3357985/"
         },
         {
           "date": "2026-09-11",
@@ -3040,7 +3322,7 @@
           "tier": "▲",
           "total_diff": 45800,
           "avg_games": 2982,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3345823/"
         },
         {
           "date": "2026-09-10",
@@ -3048,7 +3330,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 1664,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3343954/"
         },
         {
           "date": "2026-09-09",
@@ -3056,7 +3338,7 @@
           "tier": "▲",
           "total_diff": 93300,
           "avg_games": 2910,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3341919/"
         }
       ],
       "x_matched": false,
@@ -3101,7 +3383,7 @@
           "tier": "▲",
           "total_diff": 23500,
           "avg_games": 2672,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3489322/"
         },
         {
           "date": "2026-09-26",
@@ -3109,7 +3391,7 @@
           "tier": "▲",
           "total_diff": 26200,
           "avg_games": 2533,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3375845/"
         }
       ],
       "x_matched": true,
@@ -3160,7 +3442,7 @@
           "tier": "▲",
           "total_diff": 84400,
           "avg_games": 3409,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3466162/"
         },
         {
           "date": "2026-11-07",
@@ -3168,7 +3450,7 @@
           "tier": "▲",
           "total_diff": 32200,
           "avg_games": 3957,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3458300/"
         },
         {
           "date": "2026-11-01",
@@ -3176,7 +3458,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 4106,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3446582/"
         },
         {
           "date": "2026-10-31",
@@ -3184,7 +3466,7 @@
           "tier": "▲",
           "total_diff": 68900,
           "avg_games": 3442,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3444505/"
         },
         {
           "date": "2026-09-09",
@@ -3192,7 +3474,7 @@
           "tier": "▲",
           "total_diff": 93300,
           "avg_games": 2910,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3341919/"
         },
         {
           "date": "2026-09-06",
@@ -3200,7 +3482,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2494,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3336158/"
         }
       ],
       "x_matched": false,
@@ -3252,7 +3534,7 @@
           "tier": "▲",
           "total_diff": 59300,
           "avg_games": 2933,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3357985/"
         }
       ],
       "x_matched": false,
@@ -3297,7 +3579,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2387,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3473580/"
         },
         {
           "date": "2026-10-31",
@@ -3305,7 +3587,7 @@
           "tier": "☆",
           "total_diff": 68900,
           "avg_games": 3442,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3444505/"
         },
         {
           "date": "2026-09-21",
@@ -3313,7 +3595,7 @@
           "tier": "▲",
           "total_diff": 65200,
           "avg_games": 3381,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3365803/"
         }
       ],
       "x_matched": false,
@@ -3364,7 +3646,7 @@
           "tier": "▲",
           "total_diff": 50700,
           "avg_games": 2501,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3512699/"
         },
         {
           "date": "2026-11-10",
@@ -3372,7 +3654,7 @@
           "tier": "▲",
           "total_diff": 45100,
           "avg_games": 1226,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3464227/"
         },
         {
           "date": "2026-11-07",
@@ -3380,7 +3662,7 @@
           "tier": "▲",
           "total_diff": 32200,
           "avg_games": 3957,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3458300/"
         }
       ],
       "x_matched": false,
@@ -3424,7 +3706,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 1511,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3510855/"
         },
         {
           "date": "2026-10-30",
@@ -3432,7 +3714,7 @@
           "tier": "☆",
           "total_diff": 23400,
           "avg_games": 1455,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3442210/"
         },
         {
           "date": "2026-10-13",
@@ -3440,7 +3722,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 1546,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3408847/"
         }
       ],
       "x_matched": false,
@@ -3482,7 +3764,7 @@
           "tier": "☆",
           "total_diff": 12300,
           "avg_games": 2177,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3514834/"
         },
         {
           "date": "2026-09-26",
@@ -3490,7 +3772,7 @@
           "tier": "◯",
           "total_diff": 26200,
           "avg_games": 2533,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3375845/"
         }
       ],
       "x_matched": false,
@@ -3532,7 +3814,7 @@
           "tier": "◎",
           "total_diff": 89400,
           "avg_games": 3896,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3416798/"
         }
       ],
       "x_matched": false,
@@ -3584,7 +3866,7 @@
           "tier": "▲",
           "total_diff": 10400,
           "avg_games": 5156,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3338147/"
         }
       ],
       "x_matched": false,
@@ -3628,7 +3910,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2423,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3504984/"
         },
         {
           "date": "2026-11-20",
@@ -3636,7 +3918,7 @@
           "tier": "▲",
           "total_diff": 3600,
           "avg_games": 1144,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3483447/"
         },
         {
           "date": "2026-11-13",
@@ -3644,7 +3926,7 @@
           "tier": "▲",
           "total_diff": 8800,
           "avg_games": 1837,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3470070/"
         }
       ],
       "x_matched": false,
@@ -3687,7 +3969,7 @@
           "tier": "◯",
           "total_diff": null,
           "avg_games": 1858,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3420785/"
         },
         {
           "date": "2026-09-26",
@@ -3695,7 +3977,7 @@
           "tier": "☆",
           "total_diff": 26200,
           "avg_games": 2533,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3375845/"
         },
         {
           "date": "2026-09-23",
@@ -3703,7 +3985,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2466,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3369783/"
         },
         {
           "date": "2026-09-21",
@@ -3711,7 +3993,7 @@
           "tier": "▲",
           "total_diff": 65200,
           "avg_games": 3381,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3365803/"
         }
       ],
       "x_matched": false,
@@ -3754,7 +4036,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 1738,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3454426/"
         },
         {
           "date": "2026-11-03",
@@ -3762,7 +4044,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2796,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3450307/"
         }
       ],
       "x_matched": false,
@@ -3805,7 +4087,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 1738,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3508857/"
         },
         {
           "date": "2026-10-26",
@@ -3813,7 +4095,7 @@
           "tier": "☆",
           "total_diff": 29200,
           "avg_games": 2199,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3434723/"
         }
       ],
       "x_matched": false,
@@ -3856,7 +4138,7 @@
           "tier": "▲",
           "total_diff": 16600,
           "avg_games": 2670,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3475822/"
         },
         {
           "date": "2026-09-27",
@@ -3864,7 +4146,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 4195,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3377810/"
         }
       ],
       "x_matched": false,
@@ -3908,7 +4190,7 @@
           "tier": "▲",
           "total_diff": 89400,
           "avg_games": 3896,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3416798/"
         },
         {
           "date": "2026-10-06",
@@ -3916,7 +4198,7 @@
           "tier": "▲",
           "total_diff": 46600,
           "avg_games": 1381,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3395363/"
         },
         {
           "date": "2026-09-06",
@@ -3924,7 +4206,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 2494,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3336158/"
         },
         {
           "date": "2026-09-05",
@@ -3932,7 +4214,7 @@
           "tier": "▲",
           "total_diff": 66800,
           "avg_games": 2671,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3334160/"
         }
       ],
       "x_matched": false,
@@ -3944,7 +4226,7 @@
       ]
     },
     {
-      "machine_name": "スロットVivy-Fluorite Eye's Song-",
+      "machine_name": "スロットVivy-Fluorite Eye’s Song-",
       "category": "AT・その他",
       "score": 30.2,
       "rank": "C",
@@ -3976,7 +4258,7 @@
           "tier": "☆",
           "total_diff": 45100,
           "avg_games": 1226,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3464227/"
         },
         {
           "date": "2026-11-04",
@@ -3984,7 +4266,7 @@
           "tier": "☆",
           "total_diff": null,
           "avg_games": 1790,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3452213/"
         }
       ],
       "x_matched": false,
@@ -4026,7 +4308,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2506,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3391758/"
         },
         {
           "date": "2026-09-07",
@@ -4034,7 +4316,7 @@
           "tier": "▲",
           "total_diff": 10400,
           "avg_games": 5156,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3338147/"
         },
         {
           "date": "2026-09-03",
@@ -4042,7 +4324,7 @@
           "tier": "▲",
           "total_diff": 4200,
           "avg_games": 2076,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3330172/"
         }
       ],
       "x_matched": false,
@@ -4087,7 +4369,7 @@
           "tier": "▲",
           "total_diff": 68900,
           "avg_games": 3442,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3444505/"
         }
       ],
       "x_matched": true,
@@ -4131,7 +4413,7 @@
           "tier": "▲",
           "total_diff": 89400,
           "avg_games": 3896,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3416798/"
         },
         {
           "date": "2026-09-13",
@@ -4139,7 +4421,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2687,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3349921/"
         }
       ],
       "x_matched": false,
@@ -4183,7 +4465,7 @@
           "tier": "☆",
           "total_diff": 46700,
           "avg_games": 2815,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3432733/"
         },
         {
           "date": "2026-10-23",
@@ -4191,7 +4473,7 @@
           "tier": "▲",
           "total_diff": 71200,
           "avg_games": 1791,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3428305/"
         },
         {
           "date": "2026-10-18",
@@ -4199,7 +4481,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2243,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3418770/"
         }
       ],
       "x_matched": false,
@@ -4241,7 +4523,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2462,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3363810/"
         }
       ],
       "x_matched": true,
@@ -4284,7 +4566,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 4106,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3446582/"
         },
         {
           "date": "2026-10-11",
@@ -4292,7 +4574,7 @@
           "tier": "▲",
           "total_diff": 32600,
           "avg_games": 3719,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3403530/"
         },
         {
           "date": "2026-09-08",
@@ -4300,7 +4582,7 @@
           "tier": "▲",
           "total_diff": 82400,
           "avg_games": 2173,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3340005/"
         }
       ],
       "x_matched": false,
@@ -4386,7 +4668,7 @@
           "tier": "▲",
           "total_diff": 32600,
           "avg_games": 3719,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3403530/"
         },
         {
           "date": "2026-10-04",
@@ -4394,7 +4676,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 2506,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3391758/"
         },
         {
           "date": "2026-09-11",
@@ -4402,7 +4684,7 @@
           "tier": "▲",
           "total_diff": 45800,
           "avg_games": 2982,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3345823/"
         }
       ],
       "x_matched": false,
@@ -4445,7 +4727,7 @@
           "tier": "◯",
           "total_diff": 68900,
           "avg_games": 3442,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3444505/"
         }
       ],
       "x_matched": false,
@@ -4488,7 +4770,7 @@
           "tier": "☆",
           "total_diff": 45800,
           "avg_games": 2982,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3345823/"
         }
       ],
       "x_matched": false,
@@ -4531,7 +4813,7 @@
           "tier": "▲",
           "total_diff": 84400,
           "avg_games": 3409,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3466162/"
         }
       ],
       "x_matched": false,
@@ -4574,7 +4856,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 4106,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3446582/"
         }
       ],
       "x_matched": false,
@@ -4617,7 +4899,7 @@
           "tier": "▲",
           "total_diff": 65200,
           "avg_games": 3381,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3365803/"
         }
       ],
       "x_matched": false,
@@ -4660,7 +4942,7 @@
           "tier": "▲",
           "total_diff": 65200,
           "avg_games": 3381,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3365803/"
         }
       ],
       "x_matched": false,
@@ -4703,7 +4985,7 @@
           "tier": "▲",
           "total_diff": null,
           "avg_games": 1624,
-          "report_url": ""
+          "report_url": "https://min-repo.com/3332115/"
         }
       ],
       "x_matched": false,
@@ -5136,7 +5418,7 @@
       "total_diff": null,
       "avg_diff": null,
       "avg_games": 2662,
-      "raw_picks": "☆スロット ワールドダイスター▲チバリヨ2",
+      "raw_picks": "☆スロット ワールドダイスター ▲チバリヨ2",
       "report_url": "https://min-repo.com/3527937/",
       "has_focus_hit": false
     },
@@ -5156,7 +5438,7 @@
       "total_diff": 93100,
       "avg_diff": 208,
       "avg_games": 2540,
-      "raw_picks": "▲スマスロ獣王▲Lパチスロ ゴジラ対エヴァンゲリオン2",
+      "raw_picks": "▲スマスロ獣王 ▲Lパチスロ ゴジラ対エヴァンゲリオン2",
       "report_url": "https://min-repo.com/3524033/",
       "has_focus_hit": false
     },
@@ -5177,7 +5459,7 @@
       "avg_diff": null,
       "avg_games": 1879,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3520514/",
       "has_focus_hit": false
     },
     {
@@ -5196,7 +5478,7 @@
       "total_diff": 29200,
       "avg_diff": 65,
       "avg_games": 4675,
-      "raw_picks": "☆Lアズールレーン THE ANIMATION ☆SHAKE BONUS TRIGGER ◯ジャグラーガールズSS ▲真打 吉宗▲Lパチスロ かぐや様は告らせたい▲Lパチスロ革命機ヴァルヴレイヴ2 ▲Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+      "raw_picks": "☆Lアズールレーン THE ANIMATION ☆SHAKE BONUS TRIGGER ◯ジャグラーガールズSS ▲真打 吉宗 ▲Lパチスロ かぐや様は告らせたい ▲Lパチスロ革命機ヴァルヴレイヴ2 ▲Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
       "report_url": "https://min-repo.com/3516730/",
       "has_focus_hit": true
     },
@@ -5206,8 +5488,8 @@
       "total_diff": 12300,
       "avg_diff": 27,
       "avg_games": 2177,
-      "raw_picks": "☆スロット ソードアート・オンラインⅡ ☆スマスロケロット5BT ☆パチスロ ディスクアップ２ ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
-      "report_url": "",
+      "raw_picks": "☆スロット ソードアート・オンラインⅡ ☆スマスロケロット5BT ☆パチスロ　ディスクアップ２ ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
+      "report_url": "https://min-repo.com/3514834/",
       "has_focus_hit": false
     },
     {
@@ -5216,8 +5498,8 @@
       "total_diff": 50700,
       "avg_diff": 113,
       "avg_games": 2501,
-      "raw_picks": "◯新ハナビ▲スマスロ獣王▲Lパチスロ ゴジラ対エヴァンゲリオン2 ▲末尾8",
-      "report_url": "",
+      "raw_picks": "◯新ハナビ ▲スマスロ獣王 ▲Lパチスロ ゴジラ対エヴァンゲリオン2 ▲末尾8",
+      "report_url": "https://min-repo.com/3512699/",
       "has_focus_hit": false
     },
     {
@@ -5226,8 +5508,8 @@
       "total_diff": null,
       "avg_diff": null,
       "avg_games": 1511,
-      "raw_picks": "◯LBパチスロ ヱヴァンゲリヲン～約束の扉～ ◯パチスロ ディスクアップ２",
-      "report_url": "",
+      "raw_picks": "◯LBパチスロ ヱヴァンゲリヲン～約束の扉～ ◯パチスロ　ディスクアップ２",
+      "report_url": "https://min-repo.com/3510855/",
       "has_focus_hit": false
     },
     {
@@ -5237,7 +5519,7 @@
       "avg_diff": null,
       "avg_games": 1738,
       "raw_picks": "▲バーサスリヴァイズ",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3508857/",
       "has_focus_hit": false
     },
     {
@@ -5247,7 +5529,7 @@
       "avg_diff": null,
       "avg_games": 2423,
       "raw_picks": "▲L聖闘士星矢 黄金十二宮",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3504984/",
       "has_focus_hit": false
     },
     {
@@ -5257,7 +5539,7 @@
       "avg_diff": null,
       "avg_games": 1854,
       "raw_picks": "▲スロット ソードアート・オンラインⅡ",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3503125/",
       "has_focus_hit": false
     },
     {
@@ -5267,7 +5549,7 @@
       "avg_diff": null,
       "avg_games": 2370,
       "raw_picks": "◯スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3501442/",
       "has_focus_hit": false
     },
     {
@@ -5276,8 +5558,8 @@
       "total_diff": null,
       "avg_diff": null,
       "avg_games": 2375,
-      "raw_picks": "☆Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン◯マイジャグラーV",
-      "report_url": "",
+      "raw_picks": "☆Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン ◯マイジャグラーV",
+      "report_url": "https://min-repo.com/3499436/",
       "has_focus_hit": true
     },
     {
@@ -5286,8 +5568,8 @@
       "total_diff": 41700,
       "avg_diff": 93,
       "avg_games": 2302,
-      "raw_picks": "☆パチスロ ディスクアップ２ ◎Lパチスロ炎炎ノ消防隊2",
-      "report_url": "",
+      "raw_picks": "☆パチスロ　ディスクアップ２ ◎Lパチスロ炎炎ノ消防隊2",
+      "report_url": "https://min-repo.com/3497179/",
       "has_focus_hit": false
     },
     {
@@ -5297,7 +5579,7 @@
       "avg_diff": null,
       "avg_games": 1142,
       "raw_picks": "☆スマスロ スーパーブラックジャック",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3495290/",
       "has_focus_hit": false
     },
     {
@@ -5307,7 +5589,7 @@
       "avg_diff": null,
       "avg_games": 1613,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3493273/",
       "has_focus_hit": false
     },
     {
@@ -5317,7 +5599,7 @@
       "avg_diff": 2,
       "avg_games": 1458,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3491351/",
       "has_focus_hit": false
     },
     {
@@ -5326,8 +5608,8 @@
       "total_diff": 23500,
       "avg_diff": 52,
       "avg_games": 2672,
-      "raw_picks": "☆L戦国乙女４ 戦乱に閃く炯眼の軍師▲L戦国乙女5 業火を穿つ宿焔の双刃",
-      "report_url": "",
+      "raw_picks": "☆L戦国乙女４　戦乱に閃く炯眼の軍師 ▲L戦国乙女5 業火を穿つ宿焔の双刃",
+      "report_url": "https://min-repo.com/3489322/",
       "has_focus_hit": false
     },
     {
@@ -5336,8 +5618,8 @@
       "total_diff": null,
       "avg_diff": null,
       "avg_games": 2618,
-      "raw_picks": "◯新ハナビ▲真打 吉宗",
-      "report_url": "",
+      "raw_picks": "◯新ハナビ ▲真打 吉宗",
+      "report_url": "https://min-repo.com/3487587/",
       "has_focus_hit": false
     },
     {
@@ -5347,7 +5629,7 @@
       "avg_diff": null,
       "avg_games": 2615,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3485427/",
       "has_focus_hit": false
     },
     {
@@ -5357,7 +5639,7 @@
       "avg_diff": 8,
       "avg_games": 1144,
       "raw_picks": "◯SHAKE BONUS TRIGGER ▲L聖闘士星矢 黄金十二宮",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3483447/",
       "has_focus_hit": false
     },
     {
@@ -5366,8 +5648,8 @@
       "total_diff": 22400,
       "avg_diff": 50,
       "avg_games": 1270,
-      "raw_picks": "☆アレックス ブライト◯パチスロ ディスクアップ２",
-      "report_url": "",
+      "raw_picks": "☆アレックス ブライト ◯パチスロ　ディスクアップ２",
+      "report_url": "https://min-repo.com/3481559/",
       "has_focus_hit": false
     },
     {
@@ -5377,7 +5659,7 @@
       "avg_diff": 21,
       "avg_games": 1514,
       "raw_picks": "◯アレックス ブライト",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3479527/",
       "has_focus_hit": false
     },
     {
@@ -5396,8 +5678,8 @@
       "total_diff": 16600,
       "avg_diff": 37,
       "avg_games": 2670,
-      "raw_picks": "☆新ハナビ☆パチスロ ディスクアップ２ ▲チバリヨ2 ▲Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン▲スマスロ化物語",
-      "report_url": "",
+      "raw_picks": "☆新ハナビ ☆パチスロ　ディスクアップ２ ▲チバリヨ2 ▲Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン ▲スマスロ化物語",
+      "report_url": "https://min-repo.com/3475822/",
       "has_focus_hit": false
     },
     {
@@ -5407,7 +5689,7 @@
       "avg_diff": null,
       "avg_games": 2387,
       "raw_picks": "▲クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver.",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3473580/",
       "has_focus_hit": false
     },
     {
@@ -5417,7 +5699,7 @@
       "avg_diff": null,
       "avg_games": 2558,
       "raw_picks": "▲真打 吉宗",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3472108/",
       "has_focus_hit": false
     },
     {
@@ -5427,7 +5709,7 @@
       "avg_diff": 20,
       "avg_games": 1837,
       "raw_picks": "▲L聖闘士星矢 黄金十二宮",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3470070/",
       "has_focus_hit": false
     },
     {
@@ -5437,7 +5719,7 @@
       "avg_diff": 86,
       "avg_games": 1320,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3468178/",
       "has_focus_hit": false
     },
     {
@@ -5446,8 +5728,8 @@
       "total_diff": 84400,
       "avg_diff": 188,
       "avg_games": 3409,
-      "raw_picks": "☆スマスロ マギアレコード 魔法少女まどか☆マギカ外伝▲スマスロ北斗の拳 転生の章2 ▲Lパチスロ炎炎ノ消防隊2 ▲スロット ソードアート・オンラインⅡ ▲いざ！番長▲末尾6",
-      "report_url": "",
+      "raw_picks": "☆スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 ▲スマスロ北斗の拳 転生の章2 ▲Lパチスロ炎炎ノ消防隊2 ▲スロット ソードアート・オンラインⅡ ▲いざ！番長 ▲末尾6",
+      "report_url": "https://min-repo.com/3466162/",
       "has_focus_hit": false
     },
     {
@@ -5456,8 +5738,8 @@
       "total_diff": 45100,
       "avg_diff": 101,
       "avg_games": 1226,
-      "raw_picks": "☆スロットVivy‐Fluorite Eye's Song‐ ▲Lパチスロ ゴジラ対エヴァンゲリオン2",
-      "report_url": "",
+      "raw_picks": "☆スロットVivy‐Fluorite Eye’s Song‐ ▲Lパチスロ ゴジラ対エヴァンゲリオン2",
+      "report_url": "https://min-repo.com/3464227/",
       "has_focus_hit": false
     },
     {
@@ -5467,7 +5749,7 @@
       "avg_diff": null,
       "avg_games": 2306,
       "raw_picks": "▲チバリヨ2",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3460358/",
       "has_focus_hit": false
     },
     {
@@ -5476,8 +5758,8 @@
       "total_diff": 32200,
       "avg_diff": 72,
       "avg_games": 3957,
-      "raw_picks": "☆スマスロ ハナビ◯ゴーゴージャグラー３ ◯戦国コレクション6 ▲Lパチスロ ゴジラ対エヴァンゲリオン2 ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝▲いざ！番長",
-      "report_url": "",
+      "raw_picks": "☆スマスロ ハナビ ◯ゴーゴージャグラー３ ◯戦国コレクション6 ▲Lパチスロ ゴジラ対エヴァンゲリオン2 ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 ▲いざ！番長",
+      "report_url": "https://min-repo.com/3458300/",
       "has_focus_hit": true
     },
     {
@@ -5487,7 +5769,7 @@
       "avg_diff": null,
       "avg_games": 1221,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3456205/",
       "has_focus_hit": false
     },
     {
@@ -5497,7 +5779,7 @@
       "avg_diff": null,
       "avg_games": 1738,
       "raw_picks": "☆スマスロ ラグナドール",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3454426/",
       "has_focus_hit": false
     },
     {
@@ -5506,8 +5788,8 @@
       "total_diff": null,
       "avg_diff": null,
       "avg_games": 1790,
-      "raw_picks": "☆スロットVivy‐Fluorite Eye's Song‐",
-      "report_url": "",
+      "raw_picks": "☆スロットVivy‐Fluorite Eye’s Song‐",
+      "report_url": "https://min-repo.com/3452213/",
       "has_focus_hit": false
     },
     {
@@ -5516,8 +5798,8 @@
       "total_diff": null,
       "avg_diff": null,
       "avg_games": 2796,
-      "raw_picks": "◯パチスロ ディスクアップ２ ▲スマスロ ラグナドール",
-      "report_url": "",
+      "raw_picks": "◯パチスロ　ディスクアップ２ ▲スマスロ ラグナドール",
+      "report_url": "https://min-repo.com/3450307/",
       "has_focus_hit": false
     },
     {
@@ -5526,8 +5808,8 @@
       "total_diff": null,
       "avg_diff": null,
       "avg_games": 2865,
-      "raw_picks": "☆スロット ソードアート・オンラインⅡ ☆Lパチスロ炎炎ノ消防隊2 ◯スターハナハナ-30 ◯パチスロ ディスクアップ２",
-      "report_url": "",
+      "raw_picks": "☆スロット ソードアート・オンラインⅡ ☆Lパチスロ炎炎ノ消防隊2 ◯スターハナハナ-30 ◯パチスロ　ディスクアップ２",
+      "report_url": "https://min-repo.com/3448403/",
       "has_focus_hit": true
     },
     {
@@ -5536,8 +5818,8 @@
       "total_diff": null,
       "avg_diff": null,
       "avg_games": 4106,
-      "raw_picks": "☆パチスロ ディスクアップ２ ☆スターハナハナ-30 ◯スマスロ ハナビ▲スマスロ獣王▲スマスロ 東京リベンジャーズ▲Lアズールレーン THE ANIMATION ▲いざ！番長▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION",
-      "report_url": "",
+      "raw_picks": "☆パチスロ　ディスクアップ２ ☆スターハナハナ-30 ◯スマスロ ハナビ ▲スマスロ獣王 ▲スマスロ 東京リベンジャーズ ▲Lアズールレーン THE ANIMATION ▲いざ！番長 ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION",
+      "report_url": "https://min-repo.com/3446582/",
       "has_focus_hit": true
     },
     {
@@ -5546,8 +5828,8 @@
       "total_diff": 68900,
       "avg_diff": 154,
       "avg_games": 3442,
-      "raw_picks": "☆アレックス ブライト☆クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver. ▲いざ！番長▲スマスロ 沖ドキ!DUO アンコール▲Lパチスロ彼女、お借りします◯末尾ゾロ目",
-      "report_url": "",
+      "raw_picks": "☆アレックス ブライト ☆クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver. ▲いざ！番長 ▲スマスロ 沖ドキ!DUO アンコール ▲Lパチスロ彼女、お借りします ◯末尾ゾロ目",
+      "report_url": "https://min-repo.com/3444505/",
       "has_focus_hit": false
     },
     {
@@ -5557,7 +5839,7 @@
       "avg_diff": 52,
       "avg_games": 1455,
       "raw_picks": "☆LBパチスロ ヱヴァンゲリヲン～約束の扉～ ▲スマスロ獣王",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3442210/",
       "has_focus_hit": false
     },
     {
@@ -5567,7 +5849,7 @@
       "avg_diff": null,
       "avg_games": 1833,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3440528/",
       "has_focus_hit": false
     },
     {
@@ -5576,8 +5858,8 @@
       "total_diff": 29200,
       "avg_diff": 65,
       "avg_games": 2199,
-      "raw_picks": "☆スマスロ スーパーブラックジャック☆バーサスリヴァイズ☆パチスロ ディスクアップ２ ◎Lパチスロ炎炎ノ消防隊2",
-      "report_url": "",
+      "raw_picks": "☆スマスロ スーパーブラックジャック ☆バーサスリヴァイズ ☆パチスロ　ディスクアップ２ ◎Lパチスロ炎炎ノ消防隊2",
+      "report_url": "https://min-repo.com/3434723/",
       "has_focus_hit": false
     },
     {
@@ -5586,8 +5868,8 @@
       "total_diff": 46700,
       "avg_diff": 104,
       "avg_games": 2815,
-      "raw_picks": "☆SHAKE BONUS TRIGGER ☆スマスロ モンスターハンターライズ:サンブレイク▲真打 吉宗▲アレックス ブライト▲Lアズールレーン THE ANIMATION",
-      "report_url": "",
+      "raw_picks": "☆SHAKE BONUS TRIGGER ☆スマスロ モンスターハンターライズ:サンブレイク ▲真打 吉宗 ▲アレックス ブライト ▲Lアズールレーン THE ANIMATION",
+      "report_url": "https://min-repo.com/3432733/",
       "has_focus_hit": false
     },
     {
@@ -5597,7 +5879,7 @@
       "avg_diff": null,
       "avg_games": 2793,
       "raw_picks": "◯スロット ソードアート・オンラインⅡ",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3430874/",
       "has_focus_hit": false
     },
     {
@@ -5606,8 +5888,8 @@
       "total_diff": 71200,
       "avg_diff": 159,
       "avg_games": 1791,
-      "raw_picks": "☆パチスロ ディスクアップ２ ▲スマスロ モンスターハンターライズ:サンブレイク▲末尾8",
-      "report_url": "",
+      "raw_picks": "☆パチスロ　ディスクアップ２ ▲スマスロ モンスターハンターライズ:サンブレイク ▲末尾8",
+      "report_url": "https://min-repo.com/3428305/",
       "has_focus_hit": false
     },
     {
@@ -5617,7 +5899,7 @@
       "avg_diff": 58,
       "avg_games": 1506,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3426358/",
       "has_focus_hit": false
     },
     {
@@ -5626,8 +5908,8 @@
       "total_diff": 10000,
       "avg_diff": 22,
       "avg_games": 2509,
-      "raw_picks": "▲真打 吉宗◯末尾4",
-      "report_url": "",
+      "raw_picks": "▲真打 吉宗 ◯末尾4",
+      "report_url": "https://min-repo.com/3424572/",
       "has_focus_hit": false
     },
     {
@@ -5637,7 +5919,7 @@
       "avg_diff": null,
       "avg_games": 1443,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3422753/",
       "has_focus_hit": false
     },
     {
@@ -5647,7 +5929,7 @@
       "avg_diff": null,
       "avg_games": 1858,
       "raw_picks": "◯スマスロ タコスロ",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3420785/",
       "has_focus_hit": false
     },
     {
@@ -5657,7 +5939,7 @@
       "avg_diff": null,
       "avg_games": 2243,
       "raw_picks": "▲スマスロ モンスターハンターライズ:サンブレイク",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3418770/",
       "has_focus_hit": false
     },
     {
@@ -5666,8 +5948,8 @@
       "total_diff": 89400,
       "avg_diff": 200,
       "avg_games": 3896,
-      "raw_picks": "☆新ハナビ☆パチスロ ディスクアップ２ ◎Lスマスロ北斗の拳▲スマスロ獣王▲スマスロ リコリス・リコイル▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝▲スマスロ モンスターハンターライズ",
-      "report_url": "",
+      "raw_picks": "☆新ハナビ ☆パチスロ　ディスクアップ２ ◎Lスマスロ北斗の拳 ▲スマスロ獣王 ▲スマスロ リコリス・リコイル ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 ▲スマスロ モンスターハンターライズ",
+      "report_url": "https://min-repo.com/3416798/",
       "has_focus_hit": false
     },
     {
@@ -5677,7 +5959,7 @@
       "avg_diff": null,
       "avg_games": 1362,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3414833/",
       "has_focus_hit": false
     },
     {
@@ -5687,7 +5969,7 @@
       "avg_diff": null,
       "avg_games": 1472,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3412774/",
       "has_focus_hit": false
     },
     {
@@ -5697,7 +5979,7 @@
       "avg_diff": 9,
       "avg_games": 1576,
       "raw_picks": "",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3410926/",
       "has_focus_hit": false
     },
     {
@@ -5707,7 +5989,7 @@
       "avg_diff": null,
       "avg_games": 1546,
       "raw_picks": "◯LBパチスロ ヱヴァンゲリヲン～約束の扉～ ▲スマスロ獣王",
-      "report_url": "",
+      "report_url": "https://min-repo.com/3408847/",
       "has_focus_hit": false
     }
   ]
