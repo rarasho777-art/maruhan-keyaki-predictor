@@ -1,0 +1,135 @@
+name: Daily Predict & Update (Maruhan Mito Keyakidai)
+
+on:
+  schedule:
+    # 毎日 朝 7:15 JST (22:15 UTC 前日) — 7:00ちょうどの混雑を避けて低負荷実行
+    - cron: "15 22 * * *"
+    # 毎日 朝 8:15 JST (23:15 UTC 前日) — みんレポ反映遅延時の保険再チェック（取得済みなら即スキップ）
+    - cron: "15 23 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Execution mode (update | line_and_update | x_and_update | closed_day_only | save_note)"
+        required: false
+        default: "update"
+      line_text:
+        description: "Optional new official LINE broadcast text to append before running"
+        required: false
+        default: ""
+      x_text:
+        description: "Optional new reference X (@bugten_maruhan / @nasp_kyk) post text to import before running"
+        required: false
+        default: ""
+      closed_days:
+        description: "Optional closed days JSON payload or date list to register/remove"
+        required: false
+        default: ""
+      user_note:
+        description: "Optional user strategy memo/note to append to data/user_notes.txt"
+        required: false
+        default: ""
+      force_fetch:
+        description: "Set to 1 to force min-repo fetch even after a closed day"
+        required: false
+        default: "0"
+      max_days:
+        description: "Number of recent operating days to check/backfill (default: 3)"
+        required: false
+        default: "3"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maruhan-keyaki-daily-predict
+  cancel-in-progress: false
+
+jobs:
+  predict-and-push:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Tokyo
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
+      RUBYOPT: "-EUTF-8:UTF-8"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install sqlite3 & ruby
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y sqlite3 ruby
+
+      - name: Install Playwright package into /tmp/pw (zero repo clutter)
+        if: ${{ github.event.inputs.mode != 'closed_day_only' && github.event.inputs.mode != 'save_note' }}
+        id: pw-pkg
+        run: |
+          mkdir -p /tmp/pw
+          npm --prefix /tmp/pw install --no-audit --no-fund playwright
+          PW_VER=$(node -p "require('/tmp/pw/node_modules/playwright/package.json').version")
+          echo "version=${PW_VER}" >> "$GITHUB_OUTPUT"
+          echo "Installed Playwright version: ${PW_VER}"
+
+      - name: Cache Playwright browsers
+        if: ${{ github.event.inputs.mode != 'closed_day_only' && github.event.inputs.mode != 'save_note' }}
+        uses: actions/cache@v4
+        id: pw-cache
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-${{ steps.pw-pkg.outputs.version }}
+
+      - name: Ensure Playwright Chromium browser & deps
+        if: ${{ github.event.inputs.mode != 'closed_day_only' && github.event.inputs.mode != 'save_note' }}
+        run: |
+          /tmp/pw/node_modules/.bin/playwright install chromium
+          sudo /tmp/pw/node_modules/.bin/playwright install-deps chromium
+
+      - name: Fetch latest min-repo data politely (5-7s delay) & public X (@bugten_maruhan / @nasp_kyk)
+        env:
+          FETCH_MODE: ${{ github.event.inputs.mode || 'update' }}
+          LINE_TEXT_INPUT: ${{ github.event.inputs.line_text }}
+          X_TEXT_INPUT: ${{ github.event.inputs.x_text }}
+          CLOSED_DAYS_INPUT: ${{ github.event.inputs.closed_days }}
+          USER_NOTE_INPUT: ${{ github.event.inputs.user_note }}
+          FORCE_MINREPO_FETCH: ${{ github.event.inputs.force_fetch || '0' }}
+          FETCH_MAX_DAYS: ${{ github.event.inputs.max_days || '3' }}
+          FETCH_X_PUBLIC: "1"
+          PLAYWRIGHT_MODULE: /tmp/pw/node_modules/playwright
+        run: |
+          node scripts/cloud_fetch_minrepo.mjs
+
+      - name: Run full analysis, walk-forward learning, dashboard & history archive build
+        run: |
+          TARGET_DATE=$(date +%Y-%m-%d)
+          echo "Target JST date: ${TARGET_DATE}"
+          ruby scripts/import_line.rb data/line_history.txt
+          ruby scripts/analyze_predict.rb "${TARGET_DATE}"
+          ruby scripts/day_expectation.rb "${TARGET_DATE}"
+          ruby scripts/unit_learn_predict.rb "${TARGET_DATE}"
+          ruby scripts/build_dashboard.rb
+          ruby scripts/build_history_page.rb
+          ruby scripts/prepare_sheets_batch.rb
+
+      - name: Commit & push updated SQLite, dashboard and history page (auto-triggers Cloudflare Pages deploy)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in data/history.sqlite3 data/line_history.txt data/closed_days.json data/user_notes.txt data/latest_analysis.json data/latest_day_expectation.json data/latest_unit_analysis.json data/history_archive.json web/index.html web/history.html web/ai_context.json; do
+            if [ -f "$f" ]; then
+              git add "$f"
+            fi
+          done
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(daily): update predictions $(date '+%Y-%m-%d %H:%M JST')"
+            git push
+          fi

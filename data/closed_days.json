@@ -1,0 +1,11 @@
+{
+  "updated_at": "2026-12-17 09:00:00",
+  "closed_days": [
+    {
+      "date": "2026-12-16",
+      "reason": "店休日（新台入替準備および大型設備変更・@bugten_maruhan告知）",
+      "source": "x",
+      "detected_at": "2026-12-15 20:24:00"
+    }
+  ]
+}

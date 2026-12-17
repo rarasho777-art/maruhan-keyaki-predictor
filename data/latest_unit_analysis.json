@@ -1,0 +1,63 @@
+{
+  "store_name": "マルハン水戸けやき台店",
+  "era_start_date": "2026-09-01",
+  "target_date": "2026-12-17",
+  "target_dow": "木",
+  "generated_at": "2026-12-17 02:45:06",
+  "data_driven_mode": true,
+  "data_freshness": {
+    "target_date": "2026-12-17",
+    "target_dow": "木",
+    "generated_at": "2026-12-17 02:45:06",
+    "hall_latest_date": "2026-12-15",
+    "hall_latest_dow": "火",
+    "expected_latest_operating_date": "2026-12-15",
+    "hall_is_up_to_date": true,
+    "today_is_closed": false,
+    "today_closed_reason": null,
+    "yesterday_is_closed": true,
+    "yesterday_closed_date": "2026-12-16",
+    "yesterday_closed_reason": "店休日（新台入替準備および大型設備変更・@bugten_maruhan告知）",
+    "recent_closed_days_after_hall": [
+      {
+        "date": "2026-12-16",
+        "reason": "店休日（新台入替準備および大型設備変更・@bugten_maruhan告知）",
+        "source": "x",
+        "detected_at": "2026-12-15 20:24:00"
+      }
+    ],
+    "closed_days": [
+      {
+        "date": "2026-12-16",
+        "reason": "店休日（新台入替準備および大型設備変更・@bugten_maruhan告知）",
+        "source": "x",
+        "detected_at": "2026-12-15 20:24:00"
+      }
+    ],
+    "units_by_machine": {
+      "スターハナハナ-30": null,
+      "ゴーゴージャグラー3": null,
+      "ジャグラーガールズSS": null,
+      "マイジャグラーV": null
+    },
+    "units_min_date": null,
+    "units_max_date": null,
+    "units_all_synced": false,
+    "x_latest_posted_at": "2026-12-16 20:37",
+    "x_manager_latest_posted_at": "2026-12-16 20:01",
+    "x_urajima_latest_posted_at": "2026-12-16 20:01",
+    "line_latest_sent_at": null,
+    "line_latest_target_date": null
+  },
+  "unit_data_coverage": {
+    "total_rows": 0,
+    "distinct_dates": 0,
+    "oldest_date": null,
+    "latest_date": null
+  },
+  "machines": {
+  },
+  "all_evaluations": [
+
+  ]
+}

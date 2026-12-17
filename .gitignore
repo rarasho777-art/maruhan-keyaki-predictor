@@ -1,0 +1,15 @@
+.wrangler
+.env
+.env.*
+.DS_Store
+*.log
+node_modules/
+data/minrepo_latest.html
+data/unit_data_input.json
+data/x_posts_input.json
+data/sheets_batch.json
+LOCAL_ACCESS_MEMO.md
+maruhan-keyaki-predictor-share.zip
+data/.cloud_sync_sha
+data/.*.tmp
+web/*.tmp.*
