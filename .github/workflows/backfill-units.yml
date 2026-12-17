@@ -38,7 +38,7 @@ concurrency:
 jobs:
   backfill:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 95
     env:
       TZ: Asia/Tokyo
       LANG: C.UTF-8
