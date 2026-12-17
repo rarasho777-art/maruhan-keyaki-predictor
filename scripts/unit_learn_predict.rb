@@ -1500,7 +1500,7 @@ archive_payload = {
   all_dates: all_eval_logs.map { |e| e[:date] }.uniq.sort.reverse,
   machines: archive_by_machine
 }
-File.write(File.join(DATA_DIR, "history_archive.json"), JSON.pretty_generate(archive_payload))
+File.write(File.join(DATA_DIR, "history_archive.json"), JSON.generate(archive_payload))
 
 summary = {}
 output_machines.each do |m, info|

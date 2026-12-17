@@ -1,8 +1,8 @@
 {
   "store_name": "マルハン水戸けやき台店",
   "store_short_name": "マルハンけやき台",
-  "era_start_date": "2026-09-01",
-  "era_label": "マルハン水戸けやき台店（直近実績 2026-09-01〜）",
+  "era_start_date": "2025-12-01",
+  "era_label": "マルハン水戸けやき台店（2025-12-01〜実測）",
   "x_account": "@bugten_maruhan / @nasp_kyk",
   "x_accounts": [
     {
@@ -45,7 +45,7 @@
     "ハナハナ",
     "ジャグラー"
   ],
-  "generated_at": "2026-12-17 12:42:50",
+  "generated_at": "2026-12-17 09:07:21",
   "target_date": "2026-12-17",
   "target_dow": "木",
   "target_day_ending": 7,
@@ -176,37 +176,37 @@
     }
   },
   "data_coverage": {
-    "total_days": 100,
-    "oldest_date": "2026-09-01",
+    "total_days": 361,
+    "oldest_date": "2025-12-01",
     "latest_date": "2026-12-15",
-    "total_picks": 227
+    "total_picks": 934
   },
   "day_assessment": {
     "grade": "S",
     "score": 95.0,
     "reasons": [
       "旧イベント日（7のつく日＝全身全霊・全台系＋ベースUP）",
-      "7のつく日のプラス差枚率が88.9%と優秀",
-      "平均稼働 3666G と高稼働傾向",
-      "木曜日はプラス差枚率53.3%と好調"
+      "7のつく日のプラス差枚率が77.8%と優秀",
+      "平均稼働 4057G と高稼働傾向",
+      "木曜日はプラス差枚率61.1%と好調"
     ],
     "ending_stat": {
       "ending": 7,
       "label": "7のつく日",
-      "days": 9,
-      "positive_days": 8,
-      "positive_rate": 88.9,
-      "avg_games": 3666,
-      "avg_diff_when_pos": 116,
+      "days": 36,
+      "positive_days": 28,
+      "positive_rate": 77.8,
+      "avg_games": 4057,
+      "avg_diff_when_pos": 107,
       "pick_day_rate": 100.0,
       "is_old_event": true
     },
     "dow_stat": {
       "dow": "木",
-      "days": 15,
-      "positive_days": 8,
-      "positive_rate": 53.3,
-      "avg_games": 1731
+      "days": 54,
+      "positive_days": 33,
+      "positive_rate": 61.1,
+      "avg_games": 2067
     }
   },
   "x_summary": {
@@ -935,28 +935,28 @@
     {
       "machine_name": "ジャグラーガールズSS",
       "category": "ジャグラー",
-      "score": 98.8,
+      "score": 99.0,
       "rank": "S",
       "components": {
-        "recent": 27.8,
+        "recent": 32.6,
         "ending": 24.0,
         "dow": 9.0,
         "cycle": 10.0,
         "x_hint": 28.0
       },
       "stats": {
-        "total_hits": 2,
+        "total_hits": 4,
         "hits_30d": 1,
         "hits_90d": 2,
         "star": 0,
-        "circle": 2,
+        "circle": 4,
         "triangle": 0,
         "same_ending_hits": 2,
         "event_hits": 2,
         "same_dow_hits": 1,
         "last_hit_date": "2026-12-07",
         "days_since_last": 10,
-        "avg_interval_days": 81.0
+        "avg_interval_days": 75.7
       },
       "recent_dates": [
         {
@@ -974,6 +974,22 @@
           "total_diff": 59300,
           "avg_games": 2933,
           "report_url": "https://min-repo.com/3357985/"
+        },
+        {
+          "date": "2026-05-23",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 3194,
+          "report_url": "https://min-repo.com/3121872/"
+        },
+        {
+          "date": "2026-04-24",
+          "dow": "金",
+          "tier": "◯",
+          "total_diff": 84500,
+          "avg_games": 1922,
+          "report_url": "https://min-repo.com/3062815/"
         }
       ],
       "x_matched": true,
@@ -989,28 +1005,28 @@
     {
       "machine_name": "スターハナハナ-30",
       "category": "ハナハナ",
-      "score": 96.0,
+      "score": 99.0,
       "rank": "S",
       "components": {
-        "recent": 27.0,
+        "recent": 34.0,
         "ending": 24.0,
-        "dow": 9.0,
+        "dow": 14.0,
         "cycle": 8.0,
         "x_hint": 28.0
       },
       "stats": {
-        "total_hits": 5,
+        "total_hits": 15,
         "hits_30d": 0,
         "hits_90d": 3,
-        "star": 1,
-        "circle": 3,
-        "triangle": 1,
-        "same_ending_hits": 1,
-        "event_hits": 2,
-        "same_dow_hits": 1,
+        "star": 4,
+        "circle": 7,
+        "triangle": 4,
+        "same_ending_hits": 5,
+        "event_hits": 6,
+        "same_dow_hits": 2,
         "last_hit_date": "2026-11-02",
         "days_since_last": 45,
-        "avg_interval_days": 15.0
+        "avg_interval_days": 12.4
       },
       "recent_dates": [
         {
@@ -1052,43 +1068,128 @@
           "total_diff": 4200,
           "avg_games": 2076,
           "report_url": "https://min-repo.com/3330172/"
+        },
+        {
+          "date": "2026-08-27",
+          "dow": "木",
+          "tier": "☆",
+          "total_diff": 25500,
+          "avg_games": 3354,
+          "report_url": "https://min-repo.com/3315822/"
+        },
+        {
+          "date": "2026-08-17",
+          "dow": "月",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 4548,
+          "report_url": "https://min-repo.com/3296124/"
+        },
+        {
+          "date": "2026-08-12",
+          "dow": "水",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 2772,
+          "report_url": "https://min-repo.com/3286167/"
         }
       ],
       "x_matched": true,
       "reasons": [
         "【店長X示唆】キーワード一致（ハナハナ・🌺・ハナ）",
-        "7のつく日実績 1回（09/07(◯)）",
-        "旧イベ(1/7のつく日)実績 2回",
-        "直近90日で3回選出（通算☆◎1/◯3/▲1）",
-        "木曜日の選出実績 1回",
+        "7のつく日実績 5回（09/07(◯), 08/27(☆), 08/17(◯)）",
+        "旧イベ(1/7のつく日)実績 6回",
+        "直近90日で3回選出（通算☆◎4/◯7/▲4）",
+        "木曜日の選出実績 2回",
         "前回選出から45日ぶり（そろそろ狙い目）"
+      ]
+    },
+    {
+      "machine_name": "マイジャグラーV",
+      "category": "ジャグラー",
+      "score": 84.2,
+      "rank": "S",
+      "components": {
+        "recent": 25.2,
+        "ending": 21.0,
+        "dow": 0.0,
+        "cycle": 10.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 3,
+        "hits_30d": 1,
+        "hits_90d": 1,
+        "star": 0,
+        "circle": 3,
+        "triangle": 0,
+        "same_ending_hits": 1,
+        "event_hits": 1,
+        "same_dow_hits": 0,
+        "last_hit_date": "2026-11-28",
+        "days_since_last": 19,
+        "avg_interval_days": 164.5
+      },
+      "recent_dates": [
+        {
+          "date": "2026-11-28",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 2375,
+          "report_url": "https://min-repo.com/3499436/"
+        },
+        {
+          "date": "2026-07-07",
+          "dow": "火",
+          "tier": "◯",
+          "total_diff": 31100,
+          "avg_games": 5344,
+          "report_url": "https://min-repo.com/3213395/"
+        },
+        {
+          "date": "2026-01-03",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": 81000,
+          "avg_games": 3921,
+          "report_url": "https://min-repo.com/2836057/"
+        }
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【考察X示唆】キーワード一致（マイジャグⅤ・マイⅤ・Ⅴ/Ⅵ・マイジャグ）",
+        "7のつく日実績 1回（07/07(◯)）",
+        "旧イベ(1/7のつく日)実績 1回",
+        "直近30日で1回選出（☆◎0/◯1/▲0）",
+        "前回選出(11/28)から19日経過でローテ頃合い"
       ]
     },
     {
       "machine_name": "ゴーゴージャグラー3",
       "category": "ジャグラー",
-      "score": 75.8,
+      "score": 79.0,
       "rank": "S",
       "components": {
-        "recent": 14.8,
+        "recent": 22.0,
         "ending": 21.0,
         "dow": 0.0,
-        "cycle": 12.0,
+        "cycle": 8.0,
         "x_hint": 28.0
       },
       "stats": {
-        "total_hits": 2,
+        "total_hits": 5,
         "hits_30d": 0,
         "hits_90d": 2,
         "star": 0,
-        "circle": 2,
+        "circle": 5,
         "triangle": 0,
         "same_ending_hits": 1,
         "event_hits": 1,
         "same_dow_hits": 0,
         "last_hit_date": "2026-11-07",
         "days_since_last": 40,
-        "avg_interval_days": 34.0
+        "avg_interval_days": 65.0
       },
       "recent_dates": [
         {
@@ -1106,6 +1207,30 @@
           "total_diff": null,
           "avg_games": 2506,
           "report_url": "https://min-repo.com/3391758/"
+        },
+        {
+          "date": "2026-05-05",
+          "dow": "火",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 4535,
+          "report_url": "https://min-repo.com/3085418/"
+        },
+        {
+          "date": "2026-02-24",
+          "dow": "火",
+          "tier": "◯",
+          "total_diff": 35300,
+          "avg_games": 1762,
+          "report_url": "https://min-repo.com/2942820/"
+        },
+        {
+          "date": "2026-02-20",
+          "dow": "金",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 1411,
+          "report_url": "https://min-repo.com/2934489/"
         }
       ],
       "x_matched": true,
@@ -1113,156 +1238,182 @@
         "【考察X示唆】キーワード一致（ゴージャグ・ジャグ・🤡）",
         "7のつく日実績 1回（11/07(◯)）",
         "旧イベ(1/7のつく日)実績 1回",
-        "直近90日で2回選出（通算☆◎0/◯2/▲0）",
-        "平均投入周期(約34.0日)に合致（前回から40日経過）"
-      ]
-    },
-    {
-      "machine_name": "マイジャグラーV",
-      "category": "ジャグラー",
-      "score": 58.4,
-      "rank": "A",
-      "components": {
-        "recent": 20.4,
-        "ending": 0.0,
-        "dow": 0.0,
-        "cycle": 10.0,
-        "x_hint": 28.0
-      },
-      "stats": {
-        "total_hits": 1,
-        "hits_30d": 1,
-        "hits_90d": 1,
-        "star": 0,
-        "circle": 1,
-        "triangle": 0,
-        "same_ending_hits": 0,
-        "event_hits": 0,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-11-28",
-        "days_since_last": 19,
-        "avg_interval_days": null
-      },
-      "recent_dates": [
-        {
-          "date": "2026-11-28",
-          "dow": "土",
-          "tier": "◯",
-          "total_diff": null,
-          "avg_games": 2375,
-          "report_url": "https://min-repo.com/3499436/"
-        }
-      ],
-      "x_matched": true,
-      "reasons": [
-        "【考察X示唆】キーワード一致（マイジャグⅤ・マイⅤ・Ⅴ/Ⅵ・マイジャグ）",
-        "直近30日で1回選出（☆◎0/◯1/▲0）",
-        "前回選出(11/28)から19日経過でローテ頃合い"
-      ]
-    },
-    {
-      "machine_name": "キングハナハナ-30",
-      "category": "ハナハナ",
-      "score": 32.0,
-      "rank": "C",
-      "components": {
-        "recent": 0.0,
-        "ending": 0.0,
-        "dow": 0.0,
-        "cycle": 4.0,
-        "x_hint": 28.0
-      },
-      "stats": {
-        "total_hits": 0,
-        "hits_30d": 0,
-        "hits_90d": 0,
-        "star": 0,
-        "circle": 0,
-        "triangle": 0,
-        "same_ending_hits": 0,
-        "event_hits": 0,
-        "same_dow_hits": 0,
-        "last_hit_date": "-",
-        "days_since_last": null,
-        "avg_interval_days": null
-      },
-      "recent_dates": [
-
-      ],
-      "x_matched": true,
-      "reasons": [
-        "【店長X示唆】キーワード一致（キンハナ・ハナハナ・🌺・ハナ）",
-        "みんレポ選出待ち（台番データ蓄積中）"
-      ]
-    },
-    {
-      "machine_name": "ニューキングハナハナV-30",
-      "category": "ハナハナ",
-      "score": 32.0,
-      "rank": "C",
-      "components": {
-        "recent": 0.0,
-        "ending": 0.0,
-        "dow": 0.0,
-        "cycle": 4.0,
-        "x_hint": 28.0
-      },
-      "stats": {
-        "total_hits": 0,
-        "hits_30d": 0,
-        "hits_90d": 0,
-        "star": 0,
-        "circle": 0,
-        "triangle": 0,
-        "same_ending_hits": 0,
-        "event_hits": 0,
-        "same_dow_hits": 0,
-        "last_hit_date": "-",
-        "days_since_last": null,
-        "avg_interval_days": null
-      },
-      "recent_dates": [
-
-      ],
-      "x_matched": true,
-      "reasons": [
-        "【店長X示唆】キーワード一致（ニューキン・ニューキングハナハナ・ニューキング・ハナハナ）",
-        "みんレポ選出待ち（台番データ蓄積中）"
+        "直近90日で2回選出（通算☆◎0/◯5/▲0）",
+        "前回選出から40日ぶり（そろそろ狙い目）"
       ]
     },
     {
       "machine_name": "ドラゴンハナハナ～閃光～-30",
       "category": "ハナハナ",
-      "score": 32.0,
-      "rank": "C",
+      "score": 74.4,
+      "rank": "S",
       "components": {
-        "recent": 0.0,
-        "ending": 0.0,
+        "recent": 14.4,
+        "ending": 24.0,
         "dow": 0.0,
-        "cycle": 4.0,
+        "cycle": 8.0,
         "x_hint": 28.0
       },
       "stats": {
-        "total_hits": 0,
+        "total_hits": 6,
         "hits_30d": 0,
         "hits_90d": 0,
-        "star": 0,
-        "circle": 0,
-        "triangle": 0,
-        "same_ending_hits": 0,
-        "event_hits": 0,
+        "star": 1,
+        "circle": 4,
+        "triangle": 1,
+        "same_ending_hits": 2,
+        "event_hits": 2,
         "same_dow_hits": 0,
-        "last_hit_date": "-",
-        "days_since_last": null,
-        "avg_interval_days": null
+        "last_hit_date": "2026-06-13",
+        "days_since_last": 187,
+        "avg_interval_days": 28.0
       },
       "recent_dates": [
-
+        {
+          "date": "2026-06-13",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 2824,
+          "report_url": "https://min-repo.com/3164420/"
+        },
+        {
+          "date": "2026-05-24",
+          "dow": "日",
+          "tier": "◯",
+          "total_diff": 2700,
+          "avg_games": 2642,
+          "report_url": "https://min-repo.com/3124049/"
+        },
+        {
+          "date": "2026-05-17",
+          "dow": "日",
+          "tier": "◯",
+          "total_diff": 7100,
+          "avg_games": 4451,
+          "report_url": "https://min-repo.com/3109608/"
+        },
+        {
+          "date": "2026-02-23",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 3165,
+          "report_url": "https://min-repo.com/2940634/"
+        },
+        {
+          "date": "2026-02-07",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": 7400,
+          "avg_games": 5383,
+          "report_url": "https://min-repo.com/2907597/"
+        },
+        {
+          "date": "2026-01-24",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 3023,
+          "report_url": "https://min-repo.com/2879015/"
+        }
       ],
       "x_matched": true,
       "reasons": [
         "【店長X示唆】キーワード一致（ドラハナ・ハナハナ・🌺・ハナ）",
-        "みんレポ選出待ち（台番データ蓄積中）"
+        "7のつく日実績 2回（05/17(◯), 02/07(☆)）",
+        "旧イベ(1/7のつく日)実績 2回",
+        "通算6回選出（☆◎1/◯4/▲1）",
+        "前回選出から187日ぶり（そろそろ狙い目）"
+      ]
+    },
+    {
+      "machine_name": "キングハナハナ-30",
+      "category": "ハナハナ",
+      "score": 52.4,
+      "rank": "B",
+      "components": {
+        "recent": 2.4,
+        "ending": 5.0,
+        "dow": 9.0,
+        "cycle": 8.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 1,
+        "hits_30d": 0,
+        "hits_90d": 0,
+        "star": 0,
+        "circle": 1,
+        "triangle": 0,
+        "same_ending_hits": 0,
+        "event_hits": 1,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-01-01",
+        "days_since_last": 350,
+        "avg_interval_days": null
+      },
+      "recent_dates": [
+        {
+          "date": "2026-01-01",
+          "dow": "木",
+          "tier": "◯",
+          "total_diff": 81600,
+          "avg_games": 5120,
+          "report_url": "https://min-repo.com/2831997/"
+        }
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【店長X示唆】キーワード一致（キンハナ・ハナハナ・🌺・ハナ）",
+        "旧イベ(1/7のつく日)実績 1回",
+        "通算1回選出（☆◎0/◯1/▲0）",
+        "木曜日の選出実績 1回",
+        "前回選出から350日ぶり（そろそろ狙い目）"
+      ]
+    },
+    {
+      "machine_name": "ニューキングハナハナV-30",
+      "category": "ハナハナ",
+      "score": 47.4,
+      "rank": "B",
+      "components": {
+        "recent": 2.4,
+        "ending": 0.0,
+        "dow": 9.0,
+        "cycle": 8.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 1,
+        "hits_30d": 0,
+        "hits_90d": 0,
+        "star": 0,
+        "circle": 1,
+        "triangle": 0,
+        "same_ending_hits": 0,
+        "event_hits": 0,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-04-23",
+        "days_since_last": 238,
+        "avg_interval_days": null
+      },
+      "recent_dates": [
+        {
+          "date": "2026-04-23",
+          "dow": "木",
+          "tier": "◯",
+          "total_diff": 69600,
+          "avg_games": 2535,
+          "report_url": "https://min-repo.com/3060604/"
+        }
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【店長X示唆】キーワード一致（ニューキン・ニューキングハナハナ・ニューキング・ハナハナ）",
+        "通算1回選出（☆◎0/◯1/▲0）",
+        "木曜日の選出実績 1回",
+        "前回選出から238日ぶり（そろそろ狙い目）"
       ]
     },
     {
@@ -1375,28 +1526,28 @@
     {
       "machine_name": "ジャグラーガールズSS",
       "category": "ジャグラー",
-      "score": 98.8,
+      "score": 99.0,
       "rank": "S",
       "components": {
-        "recent": 27.8,
+        "recent": 32.6,
         "ending": 24.0,
         "dow": 9.0,
         "cycle": 10.0,
         "x_hint": 28.0
       },
       "stats": {
-        "total_hits": 2,
+        "total_hits": 4,
         "hits_30d": 1,
         "hits_90d": 2,
         "star": 0,
-        "circle": 2,
+        "circle": 4,
         "triangle": 0,
         "same_ending_hits": 2,
         "event_hits": 2,
         "same_dow_hits": 1,
         "last_hit_date": "2026-12-07",
         "days_since_last": 10,
-        "avg_interval_days": 81.0
+        "avg_interval_days": 75.7
       },
       "recent_dates": [
         {
@@ -1414,6 +1565,22 @@
           "total_diff": 59300,
           "avg_games": 2933,
           "report_url": "https://min-repo.com/3357985/"
+        },
+        {
+          "date": "2026-05-23",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 3194,
+          "report_url": "https://min-repo.com/3121872/"
+        },
+        {
+          "date": "2026-04-24",
+          "dow": "金",
+          "tier": "◯",
+          "total_diff": 84500,
+          "avg_games": 1922,
+          "report_url": "https://min-repo.com/3062815/"
         }
       ],
       "x_matched": true,
@@ -1429,28 +1596,28 @@
     {
       "machine_name": "スターハナハナ-30",
       "category": "ハナハナ",
-      "score": 96.0,
+      "score": 99.0,
       "rank": "S",
       "components": {
-        "recent": 27.0,
+        "recent": 34.0,
         "ending": 24.0,
-        "dow": 9.0,
+        "dow": 14.0,
         "cycle": 8.0,
         "x_hint": 28.0
       },
       "stats": {
-        "total_hits": 5,
+        "total_hits": 15,
         "hits_30d": 0,
         "hits_90d": 3,
-        "star": 1,
-        "circle": 3,
-        "triangle": 1,
-        "same_ending_hits": 1,
-        "event_hits": 2,
-        "same_dow_hits": 1,
+        "star": 4,
+        "circle": 7,
+        "triangle": 4,
+        "same_ending_hits": 5,
+        "event_hits": 6,
+        "same_dow_hits": 2,
         "last_hit_date": "2026-11-02",
         "days_since_last": 45,
-        "avg_interval_days": 15.0
+        "avg_interval_days": 12.4
       },
       "recent_dates": [
         {
@@ -1492,43 +1659,168 @@
           "total_diff": 4200,
           "avg_games": 2076,
           "report_url": "https://min-repo.com/3330172/"
+        },
+        {
+          "date": "2026-08-27",
+          "dow": "木",
+          "tier": "☆",
+          "total_diff": 25500,
+          "avg_games": 3354,
+          "report_url": "https://min-repo.com/3315822/"
+        },
+        {
+          "date": "2026-08-17",
+          "dow": "月",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 4548,
+          "report_url": "https://min-repo.com/3296124/"
+        },
+        {
+          "date": "2026-08-12",
+          "dow": "水",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 2772,
+          "report_url": "https://min-repo.com/3286167/"
         }
       ],
       "x_matched": true,
       "reasons": [
         "【店長X示唆】キーワード一致（ハナハナ・🌺・ハナ）",
-        "7のつく日実績 1回（09/07(◯)）",
-        "旧イベ(1/7のつく日)実績 2回",
-        "直近90日で3回選出（通算☆◎1/◯3/▲1）",
-        "木曜日の選出実績 1回",
+        "7のつく日実績 5回（09/07(◯), 08/27(☆), 08/17(◯)）",
+        "旧イベ(1/7のつく日)実績 6回",
+        "直近90日で3回選出（通算☆◎4/◯7/▲4）",
+        "木曜日の選出実績 2回",
         "前回選出から45日ぶり（そろそろ狙い目）"
+      ]
+    },
+    {
+      "machine_name": "L戦国乙女4 戦乱に閃く炯眼の軍師",
+      "category": "スマスロ",
+      "score": 98.0,
+      "rank": "S",
+      "components": {
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 0.0,
+        "cycle": 12.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 21,
+        "hits_30d": 1,
+        "hits_90d": 1,
+        "star": 8,
+        "circle": 0,
+        "triangle": 13,
+        "same_ending_hits": 8,
+        "event_hits": 11,
+        "same_dow_hits": 0,
+        "last_hit_date": "2026-11-23",
+        "days_since_last": 24,
+        "avg_interval_days": 16.6
+      },
+      "recent_dates": [
+        {
+          "date": "2026-11-23",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": 23500,
+          "avg_games": 2672,
+          "report_url": "https://min-repo.com/3489322/"
+        },
+        {
+          "date": "2026-09-07",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 10400,
+          "avg_games": 5156,
+          "report_url": "https://min-repo.com/3338147/"
+        },
+        {
+          "date": "2026-08-12",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2772,
+          "report_url": "https://min-repo.com/3286167/"
+        },
+        {
+          "date": "2026-07-27",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 4463,
+          "report_url": "https://min-repo.com/3254168/"
+        },
+        {
+          "date": "2026-07-05",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 24900,
+          "avg_games": 2702,
+          "report_url": "https://min-repo.com/3209279/"
+        },
+        {
+          "date": "2026-07-01",
+          "dow": "水",
+          "tier": "☆",
+          "total_diff": 23600,
+          "avg_games": 2809,
+          "report_url": "https://min-repo.com/3201203/"
+        },
+        {
+          "date": "2026-06-17",
+          "dow": "水",
+          "tier": "☆",
+          "total_diff": 81900,
+          "avg_games": 3146,
+          "report_url": "https://min-repo.com/3172849/"
+        },
+        {
+          "date": "2026-06-08",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 3623,
+          "report_url": "https://min-repo.com/3154265/"
+        }
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【考察X示唆】キーワード一致（乙女・戦国乙女）",
+        "7のつく日実績 8回（09/07(▲), 07/27(☆), 06/17(☆)）",
+        "旧イベ(1/7のつく日)実績 11回",
+        "直近30日で1回選出（☆◎1/◯0/▲0）",
+        "平均投入周期(約16.6日)に合致（前回から24日経過）"
       ]
     },
     {
       "machine_name": "真打 吉宗",
       "category": "AT・その他",
-      "score": 83.5,
+      "score": 97.5,
       "rank": "S",
       "components": {
         "recent": 34.0,
-        "ending": 23.5,
-        "dow": 0.0,
+        "ending": 24.0,
+        "dow": 13.5,
         "cycle": 12.0,
         "x_hint": 14.0
       },
       "stats": {
-        "total_hits": 8,
+        "total_hits": 26,
         "hits_30d": 2,
         "hits_90d": 6,
-        "star": 0,
+        "star": 3,
         "circle": 0,
-        "triangle": 8,
-        "same_ending_hits": 2,
-        "event_hits": 3,
-        "same_dow_hits": 0,
+        "triangle": 23,
+        "same_ending_hits": 4,
+        "event_hits": 5,
+        "same_dow_hits": 3,
         "last_hit_date": "2026-12-07",
         "days_since_last": 10,
-        "avg_interval_days": 13.0
+        "avg_interval_days": 9.6
       },
       "recent_dates": [
         {
@@ -1599,138 +1891,38 @@
       "x_matched": true,
       "reasons": [
         "【考察X示唆】キーワード一致（吉宗・真打吉宗）",
-        "7のつく日実績 2回（12/07(▲), 09/07(▲)）",
-        "旧イベ(1/7のつく日)実績 3回",
-        "直近30日で2回選出（☆◎0/◯0/▲2）",
-        "平均投入周期(約13.0日)に合致（前回から10日経過）"
-      ]
-    },
-    {
-      "machine_name": "パチスロ ディスクアップ2",
-      "category": "Aタイプ・ノーマル",
-      "score": 82.0,
-      "rank": "S",
-      "components": {
-        "recent": 34.0,
-        "ending": 24.0,
-        "dow": 14.0,
-        "cycle": 10.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 19,
-        "hits_30d": 5,
-        "hits_90d": 17,
-        "star": 12,
-        "circle": 7,
-        "triangle": 0,
-        "same_ending_hits": 2,
-        "event_hits": 5,
-        "same_dow_hits": 2,
-        "last_hit_date": "2026-12-06",
-        "days_since_last": 11,
-        "avg_interval_days": 4.9
-      },
-      "recent_dates": [
-        {
-          "date": "2026-12-06",
-          "dow": "日",
-          "tier": "☆",
-          "total_diff": 12300,
-          "avg_games": 2177,
-          "report_url": "https://min-repo.com/3514834/"
-        },
-        {
-          "date": "2026-12-04",
-          "dow": "金",
-          "tier": "◯",
-          "total_diff": null,
-          "avg_games": 1511,
-          "report_url": "https://min-repo.com/3510855/"
-        },
-        {
-          "date": "2026-11-27",
-          "dow": "金",
-          "tier": "☆",
-          "total_diff": 41700,
-          "avg_games": 2302,
-          "report_url": "https://min-repo.com/3497179/"
-        },
-        {
-          "date": "2026-11-19",
-          "dow": "木",
-          "tier": "◯",
-          "total_diff": 22400,
-          "avg_games": 1270,
-          "report_url": "https://min-repo.com/3481559/"
-        },
-        {
-          "date": "2026-11-16",
-          "dow": "月",
-          "tier": "☆",
-          "total_diff": 16600,
-          "avg_games": 2670,
-          "report_url": "https://min-repo.com/3475822/"
-        },
-        {
-          "date": "2026-11-03",
-          "dow": "火",
-          "tier": "◯",
-          "total_diff": null,
-          "avg_games": 2796,
-          "report_url": "https://min-repo.com/3450307/"
-        },
-        {
-          "date": "2026-11-02",
-          "dow": "月",
-          "tier": "◯",
-          "total_diff": null,
-          "avg_games": 2865,
-          "report_url": "https://min-repo.com/3448403/"
-        },
-        {
-          "date": "2026-11-01",
-          "dow": "日",
-          "tier": "☆",
-          "total_diff": null,
-          "avg_games": 4106,
-          "report_url": "https://min-repo.com/3446582/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "7のつく日実績 2回（11/27(☆), 10/17(☆)）",
+        "7のつく日実績 4回（12/07(▲), 09/07(▲), 07/17(▲)）",
         "旧イベ(1/7のつく日)実績 5回",
-        "直近30日で5回選出（☆◎3/◯2/▲0）",
-        "木曜日の選出実績 2回",
-        "前回選出(12/06)から11日経過でローテ頃合い"
+        "直近30日で2回選出（☆◎0/◯0/▲2）",
+        "木曜日の選出実績 3回",
+        "平均投入周期(約9.6日)に合致（前回から10日経過）"
       ]
     },
     {
       "machine_name": "Lパチスロ炎炎ノ消防隊2",
       "category": "スマスロ",
-      "score": 81.5,
+      "score": 90.5,
       "rank": "S",
       "components": {
         "recent": 34.0,
         "ending": 24.0,
-        "dow": 4.5,
+        "dow": 13.5,
         "cycle": 5.0,
         "x_hint": 14.0
       },
       "stats": {
-        "total_hits": 8,
+        "total_hits": 18,
         "hits_30d": 2,
         "hits_90d": 7,
-        "star": 3,
+        "star": 5,
         "circle": 0,
-        "triangle": 5,
-        "same_ending_hits": 2,
-        "event_hits": 5,
-        "same_dow_hits": 1,
+        "triangle": 13,
+        "same_ending_hits": 3,
+        "event_hits": 9,
+        "same_dow_hits": 3,
         "last_hit_date": "2026-12-12",
         "days_since_last": 5,
-        "avg_interval_days": 13.1
+        "avg_interval_days": 15.7
       },
       "recent_dates": [
         {
@@ -1801,47 +1993,233 @@
       "x_matched": true,
       "reasons": [
         "【考察X示唆】キーワード一致（炎炎）",
-        "7のつく日実績 2回（11/27(◎), 09/17(▲)）",
-        "旧イベ(1/7のつく日)実績 5回",
+        "7のつく日実績 3回（11/27(◎), 09/17(▲), 05/07(▲)）",
+        "旧イベ(1/7のつく日)実績 9回",
         "直近30日で2回選出（☆◎1/◯0/▲1）",
-        "木曜日の選出実績 1回",
+        "木曜日の選出実績 3回",
         "前回選出から5日経過"
       ]
     },
     {
-      "machine_name": "L戦国乙女4 戦乱に閃く炯眼の軍師",
-      "category": "スマスロ",
-      "score": 80.3,
+      "machine_name": "マイジャグラーV",
+      "category": "ジャグラー",
+      "score": 84.2,
       "rank": "S",
       "components": {
-        "recent": 31.8,
-        "ending": 10.5,
+        "recent": 25.2,
+        "ending": 21.0,
         "dow": 0.0,
         "cycle": 10.0,
         "x_hint": 28.0
       },
       "stats": {
-        "total_hits": 2,
+        "total_hits": 3,
         "hits_30d": 1,
         "hits_90d": 1,
-        "star": 1,
-        "circle": 0,
-        "triangle": 1,
+        "star": 0,
+        "circle": 3,
+        "triangle": 0,
         "same_ending_hits": 1,
         "event_hits": 1,
         "same_dow_hits": 0,
-        "last_hit_date": "2026-11-23",
-        "days_since_last": 24,
-        "avg_interval_days": 77.0
+        "last_hit_date": "2026-11-28",
+        "days_since_last": 19,
+        "avg_interval_days": 164.5
       },
       "recent_dates": [
         {
-          "date": "2026-11-23",
+          "date": "2026-11-28",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 2375,
+          "report_url": "https://min-repo.com/3499436/"
+        },
+        {
+          "date": "2026-07-07",
+          "dow": "火",
+          "tier": "◯",
+          "total_diff": 31100,
+          "avg_games": 5344,
+          "report_url": "https://min-repo.com/3213395/"
+        },
+        {
+          "date": "2026-01-03",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": 81000,
+          "avg_games": 3921,
+          "report_url": "https://min-repo.com/2836057/"
+        }
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【考察X示唆】キーワード一致（マイジャグⅤ・マイⅤ・Ⅴ/Ⅵ・マイジャグ）",
+        "7のつく日実績 1回（07/07(◯)）",
+        "旧イベ(1/7のつく日)実績 1回",
+        "直近30日で1回選出（☆◎0/◯1/▲0）",
+        "前回選出(11/28)から19日経過でローテ頃合い"
+      ]
+    },
+    {
+      "machine_name": "パチスロ ディスクアップ2",
+      "category": "Aタイプ・ノーマル",
+      "score": 84.0,
+      "rank": "S",
+      "components": {
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 14.0,
+        "cycle": 12.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 49,
+        "hits_30d": 5,
+        "hits_90d": 17,
+        "star": 28,
+        "circle": 17,
+        "triangle": 4,
+        "same_ending_hits": 6,
+        "event_hits": 18,
+        "same_dow_hits": 8,
+        "last_hit_date": "2026-12-06",
+        "days_since_last": 11,
+        "avg_interval_days": 7.6
+      },
+      "recent_dates": [
+        {
+          "date": "2026-12-06",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": 12300,
+          "avg_games": 2177,
+          "report_url": "https://min-repo.com/3514834/"
+        },
+        {
+          "date": "2026-12-04",
+          "dow": "金",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 1511,
+          "report_url": "https://min-repo.com/3510855/"
+        },
+        {
+          "date": "2026-11-27",
+          "dow": "金",
+          "tier": "☆",
+          "total_diff": 41700,
+          "avg_games": 2302,
+          "report_url": "https://min-repo.com/3497179/"
+        },
+        {
+          "date": "2026-11-19",
+          "dow": "木",
+          "tier": "◯",
+          "total_diff": 22400,
+          "avg_games": 1270,
+          "report_url": "https://min-repo.com/3481559/"
+        },
+        {
+          "date": "2026-11-16",
           "dow": "月",
           "tier": "☆",
-          "total_diff": 23500,
-          "avg_games": 2672,
-          "report_url": "https://min-repo.com/3489322/"
+          "total_diff": 16600,
+          "avg_games": 2670,
+          "report_url": "https://min-repo.com/3475822/"
+        },
+        {
+          "date": "2026-11-03",
+          "dow": "火",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 2796,
+          "report_url": "https://min-repo.com/3450307/"
+        },
+        {
+          "date": "2026-11-02",
+          "dow": "月",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 2865,
+          "report_url": "https://min-repo.com/3448403/"
+        },
+        {
+          "date": "2026-11-01",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 4106,
+          "report_url": "https://min-repo.com/3446582/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 6回（11/27(☆), 10/17(☆), 07/27(◯)）",
+        "旧イベ(1/7のつく日)実績 18回",
+        "直近30日で5回選出（☆◎3/◯2/▲0）",
+        "木曜日の選出実績 8回",
+        "平均投入周期(約7.6日)に合致（前回から11日経過）"
+      ]
+    },
+    {
+      "machine_name": "Lアズールレーン THE ANIMATION",
+      "category": "スマスロ",
+      "score": 84.0,
+      "rank": "S",
+      "components": {
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 14.0,
+        "cycle": 12.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 38,
+        "hits_30d": 1,
+        "hits_90d": 4,
+        "star": 14,
+        "circle": 2,
+        "triangle": 22,
+        "same_ending_hits": 5,
+        "event_hits": 12,
+        "same_dow_hits": 2,
+        "last_hit_date": "2026-12-07",
+        "days_since_last": 10,
+        "avg_interval_days": 10.0
+      },
+      "recent_dates": [
+        {
+          "date": "2026-12-07",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": 29200,
+          "avg_games": 4675,
+          "report_url": "https://min-repo.com/3516730/"
+        },
+        {
+          "date": "2026-11-01",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 4106,
+          "report_url": "https://min-repo.com/3446582/"
+        },
+        {
+          "date": "2026-10-25",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 46700,
+          "avg_games": 2815,
+          "report_url": "https://min-repo.com/3432733/"
+        },
+        {
+          "date": "2026-09-27",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 4195,
+          "report_url": "https://min-repo.com/3377810/"
         },
         {
           "date": "2026-09-07",
@@ -1850,95 +2228,268 @@
           "total_diff": 10400,
           "avg_games": 5156,
           "report_url": "https://min-repo.com/3338147/"
+        },
+        {
+          "date": "2026-08-02",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": 8000,
+          "avg_games": 2868,
+          "report_url": "https://min-repo.com/3266351/"
+        },
+        {
+          "date": "2026-07-25",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 60900,
+          "avg_games": 2921,
+          "report_url": "https://min-repo.com/3250059/"
+        },
+        {
+          "date": "2026-07-01",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": 23600,
+          "avg_games": 2809,
+          "report_url": "https://min-repo.com/3201203/"
         }
       ],
-      "x_matched": true,
+      "x_matched": false,
       "reasons": [
-        "【考察X示唆】キーワード一致（乙女・戦国乙女）",
-        "7のつく日実績 1回（09/07(▲)）",
-        "旧イベ(1/7のつく日)実績 1回",
+        "7のつく日実績 5回（12/07(☆), 09/27(▲), 09/07(▲)）",
+        "旧イベ(1/7のつく日)実績 12回",
         "直近30日で1回選出（☆◎1/◯0/▲0）",
-        "前回選出(11/23)から24日経過でローテ頃合い"
+        "木曜日の選出実績 2回",
+        "平均投入周期(約10.0日)に合致（前回から10日経過）"
       ]
     },
     {
-      "machine_name": "ゴーゴージャグラー3",
-      "category": "ジャグラー",
-      "score": 75.8,
+      "machine_name": "バーサスリヴァイズ",
+      "category": "Aタイプ・ノーマル",
+      "score": 84.0,
       "rank": "S",
       "components": {
-        "recent": 14.8,
-        "ending": 21.0,
-        "dow": 0.0,
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 14.0,
         "cycle": 12.0,
-        "x_hint": 28.0
+        "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 2,
-        "hits_30d": 0,
+        "total_hits": 19,
+        "hits_30d": 1,
         "hits_90d": 2,
-        "star": 0,
-        "circle": 2,
-        "triangle": 0,
-        "same_ending_hits": 1,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-11-07",
-        "days_since_last": 40,
-        "avg_interval_days": 34.0
+        "star": 8,
+        "circle": 6,
+        "triangle": 5,
+        "same_ending_hits": 4,
+        "event_hits": 9,
+        "same_dow_hits": 4,
+        "last_hit_date": "2026-12-03",
+        "days_since_last": 14,
+        "avg_interval_days": 18.7
       },
       "recent_dates": [
         {
-          "date": "2026-11-07",
-          "dow": "土",
-          "tier": "◯",
-          "total_diff": 32200,
-          "avg_games": 3957,
-          "report_url": "https://min-repo.com/3458300/"
+          "date": "2026-12-03",
+          "dow": "木",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 1738,
+          "report_url": "https://min-repo.com/3508857/"
         },
         {
-          "date": "2026-10-04",
+          "date": "2026-10-26",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": 29200,
+          "avg_games": 2199,
+          "report_url": "https://min-repo.com/3434723/"
+        },
+        {
+          "date": "2026-08-02",
+          "dow": "日",
+          "tier": "◯",
+          "total_diff": 8000,
+          "avg_games": 2868,
+          "report_url": "https://min-repo.com/3266351/"
+        },
+        {
+          "date": "2026-06-28",
           "dow": "日",
           "tier": "◯",
           "total_diff": null,
-          "avg_games": 2506,
-          "report_url": "https://min-repo.com/3391758/"
+          "avg_games": 2609,
+          "report_url": "https://min-repo.com/3195123/"
+        },
+        {
+          "date": "2026-06-27",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 4415,
+          "report_url": "https://min-repo.com/3193144/"
+        },
+        {
+          "date": "2026-06-18",
+          "dow": "木",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 1691,
+          "report_url": "https://min-repo.com/3174866/"
+        },
+        {
+          "date": "2026-05-23",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 3194,
+          "report_url": "https://min-repo.com/3121872/"
+        },
+        {
+          "date": "2026-05-21",
+          "dow": "木",
+          "tier": "☆",
+          "total_diff": 44200,
+          "avg_games": 3194,
+          "report_url": "https://min-repo.com/3117979/"
         }
       ],
-      "x_matched": true,
+      "x_matched": false,
       "reasons": [
-        "【考察X示唆】キーワード一致（ゴージャグ・ジャグ・🤡）",
-        "7のつく日実績 1回（11/07(◯)）",
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近90日で2回選出（通算☆◎0/◯2/▲0）",
-        "平均投入周期(約34.0日)に合致（前回から40日経過）"
+        "7のつく日実績 4回（06/27(☆), 05/17(▲), 04/07(☆)）",
+        "旧イベ(1/7のつく日)実績 9回",
+        "直近30日で1回選出（☆◎0/◯0/▲1）",
+        "木曜日の選出実績 4回",
+        "平均投入周期(約18.7日)に合致（前回から14日経過）"
+      ]
+    },
+    {
+      "machine_name": "スマスロ スーパーブラックジャック",
+      "category": "スマスロ",
+      "score": 84.0,
+      "rank": "S",
+      "components": {
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 14.0,
+        "cycle": 12.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 14,
+        "hits_30d": 1,
+        "hits_90d": 2,
+        "star": 5,
+        "circle": 1,
+        "triangle": 8,
+        "same_ending_hits": 2,
+        "event_hits": 6,
+        "same_dow_hits": 2,
+        "last_hit_date": "2026-11-26",
+        "days_since_last": 21,
+        "avg_interval_days": 26.7
+      },
+      "recent_dates": [
+        {
+          "date": "2026-11-26",
+          "dow": "木",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 1142,
+          "report_url": "https://min-repo.com/3495290/"
+        },
+        {
+          "date": "2026-10-26",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": 29200,
+          "avg_games": 2199,
+          "report_url": "https://min-repo.com/3434723/"
+        },
+        {
+          "date": "2026-08-11",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 3868,
+          "report_url": "https://min-repo.com/3284105/"
+        },
+        {
+          "date": "2026-05-16",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2288,
+          "report_url": "https://min-repo.com/3107508/"
+        },
+        {
+          "date": "2026-05-05",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 4535,
+          "report_url": "https://min-repo.com/3085418/"
+        },
+        {
+          "date": "2026-05-01",
+          "dow": "金",
+          "tier": "▲",
+          "total_diff": 84200,
+          "avg_games": 4017,
+          "report_url": "https://min-repo.com/3076770/"
+        },
+        {
+          "date": "2026-04-27",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": 55600,
+          "avg_games": 4343,
+          "report_url": "https://min-repo.com/3068974/"
+        },
+        {
+          "date": "2026-04-04",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": 152700,
+          "avg_games": 4727,
+          "report_url": "https://min-repo.com/3022794/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 2回（04/27(☆), 12/27(▲)）",
+        "旧イベ(1/7のつく日)実績 6回",
+        "直近30日で1回選出（☆◎1/◯0/▲0）",
+        "木曜日の選出実績 2回",
+        "平均投入周期(約26.7日)に合致（前回から21日経過）"
       ]
     },
     {
       "machine_name": "アレックス ブライト",
       "category": "AT・その他",
-      "score": 75.5,
+      "score": 82.0,
       "rank": "S",
       "components": {
         "recent": 34.0,
-        "ending": 17.5,
+        "ending": 24.0,
         "dow": 14.0,
         "cycle": 10.0,
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 8,
+        "total_hits": 18,
         "hits_30d": 2,
         "hits_90d": 7,
-        "star": 4,
-        "circle": 1,
-        "triangle": 3,
-        "same_ending_hits": 0,
-        "event_hits": 3,
-        "same_dow_hits": 2,
+        "star": 7,
+        "circle": 6,
+        "triangle": 5,
+        "same_ending_hits": 3,
+        "event_hits": 7,
+        "same_dow_hits": 3,
         "last_hit_date": "2026-11-19",
         "days_since_last": 28,
-        "avg_interval_days": 10.7
+        "avg_interval_days": 12.1
       },
       "recent_dates": [
         {
@@ -2008,55 +2559,344 @@
       ],
       "x_matched": false,
       "reasons": [
-        "旧イベ(1/7のつく日)実績 3回",
+        "7のつく日実績 3回（06/17(◯), 05/17(☆), 04/27(☆)）",
+        "旧イベ(1/7のつく日)実績 7回",
         "直近30日で2回選出（☆◎1/◯1/▲0）",
-        "木曜日の選出実績 2回",
+        "木曜日の選出実績 3回",
         "前回選出(11/19)から28日経過でローテ頃合い"
       ]
     },
     {
-      "machine_name": "Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
-      "category": "スマスロ",
-      "score": 70.5,
+      "machine_name": "マギカ外伝",
+      "category": "AT・その他",
+      "score": 81.5,
       "rank": "S",
       "components": {
         "recent": 34.0,
-        "ending": 10.5,
-        "dow": 0.0,
-        "cycle": 12.0,
-        "x_hint": 14.0
+        "ending": 24.0,
+        "dow": 13.5,
+        "cycle": 10.0,
+        "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 3,
-        "hits_30d": 3,
-        "hits_90d": 3,
-        "star": 1,
+        "total_hits": 19,
+        "hits_30d": 2,
+        "hits_90d": 5,
+        "star": 19,
         "circle": 0,
-        "triangle": 2,
-        "same_ending_hits": 1,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-12-07",
-        "days_since_last": 10,
-        "avg_interval_days": 10.5
+        "triangle": 0,
+        "same_ending_hits": 7,
+        "event_hits": 12,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-12-06",
+        "days_since_last": 11,
+        "avg_interval_days": 20.2
       },
       "recent_dates": [
         {
-          "date": "2026-12-07",
-          "dow": "月",
-          "tier": "▲",
-          "total_diff": 29200,
-          "avg_games": 4675,
-          "report_url": "https://min-repo.com/3516730/"
+          "date": "2026-12-06",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": 12300,
+          "avg_games": 2177,
+          "report_url": "https://min-repo.com/3514834/"
         },
         {
-          "date": "2026-11-28",
-          "dow": "土",
+          "date": "2026-11-29",
+          "dow": "日",
           "tier": "☆",
           "total_diff": null,
-          "avg_games": 2375,
-          "report_url": "https://min-repo.com/3499436/"
+          "avg_games": 2370,
+          "report_url": "https://min-repo.com/3501442/"
         },
+        {
+          "date": "2026-11-11",
+          "dow": "水",
+          "tier": "☆",
+          "total_diff": 84400,
+          "avg_games": 3409,
+          "report_url": "https://min-repo.com/3466162/"
+        },
+        {
+          "date": "2026-11-07",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": 32200,
+          "avg_games": 3957,
+          "report_url": "https://min-repo.com/3458300/"
+        },
+        {
+          "date": "2026-10-17",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": 89400,
+          "avg_games": 3896,
+          "report_url": "https://min-repo.com/3416798/"
+        },
+        {
+          "date": "2026-07-28",
+          "dow": "火",
+          "tier": "☆",
+          "total_diff": 28700,
+          "avg_games": 1594,
+          "report_url": "https://min-repo.com/3256190/"
+        },
+        {
+          "date": "2026-07-27",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 4463,
+          "report_url": "https://min-repo.com/3254168/"
+        },
+        {
+          "date": "2026-05-17",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": 7100,
+          "avg_games": 4451,
+          "report_url": "https://min-repo.com/3109608/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 7回（11/07(☆), 10/17(☆), 07/27(☆)）",
+        "旧イベ(1/7のつく日)実績 12回",
+        "直近30日で2回選出（☆◎2/◯0/▲0）",
+        "木曜日の選出実績 1回",
+        "前回選出(12/06)から11日経過でローテ頃合い"
+      ]
+    },
+    {
+      "machine_name": "スマスロ マギアレコード 魔法少女まどか",
+      "category": "スマスロ",
+      "score": 81.5,
+      "rank": "S",
+      "components": {
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 13.5,
+        "cycle": 10.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 19,
+        "hits_30d": 2,
+        "hits_90d": 5,
+        "star": 7,
+        "circle": 2,
+        "triangle": 10,
+        "same_ending_hits": 7,
+        "event_hits": 12,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-12-06",
+        "days_since_last": 11,
+        "avg_interval_days": 20.2
+      },
+      "recent_dates": [
+        {
+          "date": "2026-12-06",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 12300,
+          "avg_games": 2177,
+          "report_url": "https://min-repo.com/3514834/"
+        },
+        {
+          "date": "2026-11-29",
+          "dow": "日",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 2370,
+          "report_url": "https://min-repo.com/3501442/"
+        },
+        {
+          "date": "2026-11-11",
+          "dow": "水",
+          "tier": "☆",
+          "total_diff": 84400,
+          "avg_games": 3409,
+          "report_url": "https://min-repo.com/3466162/"
+        },
+        {
+          "date": "2026-11-07",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 32200,
+          "avg_games": 3957,
+          "report_url": "https://min-repo.com/3458300/"
+        },
+        {
+          "date": "2026-10-17",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 89400,
+          "avg_games": 3896,
+          "report_url": "https://min-repo.com/3416798/"
+        },
+        {
+          "date": "2026-07-28",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": 28700,
+          "avg_games": 1594,
+          "report_url": "https://min-repo.com/3256190/"
+        },
+        {
+          "date": "2026-07-27",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 4463,
+          "report_url": "https://min-repo.com/3254168/"
+        },
+        {
+          "date": "2026-05-17",
+          "dow": "日",
+          "tier": "◎",
+          "total_diff": 7100,
+          "avg_games": 4451,
+          "report_url": "https://min-repo.com/3109608/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 7回（11/07(▲), 10/17(▲), 07/27(☆)）",
+        "旧イベ(1/7のつく日)実績 12回",
+        "直近30日で2回選出（☆◎0/◯1/▲1）",
+        "木曜日の選出実績 1回",
+        "前回選出(12/06)から11日経過でローテ頃合い"
+      ]
+    },
+    {
+      "machine_name": "L東京喰種",
+      "category": "スマスロ",
+      "score": 79.8,
+      "rank": "S",
+      "components": {
+        "recent": 15.8,
+        "ending": 23.5,
+        "dow": 4.5,
+        "cycle": 8.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 9,
+        "hits_30d": 0,
+        "hits_90d": 2,
+        "star": 0,
+        "circle": 0,
+        "triangle": 9,
+        "same_ending_hits": 2,
+        "event_hits": 3,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-09-21",
+        "days_since_last": 87,
+        "avg_interval_days": 33.3
+      },
+      "recent_dates": [
+        {
+          "date": "2026-09-21",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 65200,
+          "avg_games": 3381,
+          "report_url": "https://min-repo.com/3365803/"
+        },
+        {
+          "date": "2026-09-17",
+          "dow": "木",
+          "tier": "▲",
+          "total_diff": 59300,
+          "avg_games": 2933,
+          "report_url": "https://min-repo.com/3357985/"
+        },
+        {
+          "date": "2026-08-08",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 77300,
+          "avg_games": 3624,
+          "report_url": "https://min-repo.com/3278041/"
+        },
+        {
+          "date": "2026-06-17",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": 81900,
+          "avg_games": 3146,
+          "report_url": "https://min-repo.com/3172849/"
+        },
+        {
+          "date": "2026-05-10",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 129000,
+          "avg_games": 2941,
+          "report_url": "https://min-repo.com/3095498/"
+        },
+        {
+          "date": "2026-03-02",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 3763,
+          "report_url": "https://min-repo.com/2955210/"
+        },
+        {
+          "date": "2026-01-23",
+          "dow": "金",
+          "tier": "▲",
+          "total_diff": 25000,
+          "avg_games": 2002,
+          "report_url": "https://min-repo.com/2877312/"
+        },
+        {
+          "date": "2026-01-02",
+          "dow": "金",
+          "tier": "▲",
+          "total_diff": 21500,
+          "avg_games": 3142,
+          "report_url": "https://min-repo.com/2834328/"
+        }
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【店長X示唆】キーワード一致（喰種・東京喰種）",
+        "7のつく日実績 2回（09/17(▲), 06/17(▲)）",
+        "旧イベ(1/7のつく日)実績 3回",
+        "直近90日で2回選出（通算☆◎0/◯0/▲9）",
+        "木曜日の選出実績 1回",
+        "前回選出から87日ぶり（そろそろ狙い目）"
+      ]
+    },
+    {
+      "machine_name": "スマスロ化物語",
+      "category": "スマスロ",
+      "score": 79.0,
+      "rank": "S",
+      "components": {
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 9.0,
+        "cycle": 12.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 15,
+        "hits_30d": 1,
+        "hits_90d": 2,
+        "star": 1,
+        "circle": 2,
+        "triangle": 12,
+        "same_ending_hits": 4,
+        "event_hits": 10,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-11-16",
+        "days_since_last": 31,
+        "avg_interval_days": 22.8
+      },
+      "recent_dates": [
         {
           "date": "2026-11-16",
           "dow": "月",
@@ -2064,42 +2904,377 @@
           "total_diff": 16600,
           "avg_games": 2670,
           "report_url": "https://min-repo.com/3475822/"
+        },
+        {
+          "date": "2026-09-27",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 4195,
+          "report_url": "https://min-repo.com/3377810/"
+        },
+        {
+          "date": "2026-08-17",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 4548,
+          "report_url": "https://min-repo.com/3296124/"
+        },
+        {
+          "date": "2026-06-07",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 86500,
+          "avg_games": 4524,
+          "report_url": "https://min-repo.com/3152734/"
+        },
+        {
+          "date": "2026-05-10",
+          "dow": "日",
+          "tier": "◯",
+          "total_diff": 129000,
+          "avg_games": 2941,
+          "report_url": "https://min-repo.com/3095498/"
+        },
+        {
+          "date": "2026-04-11",
+          "dow": "土",
+          "tier": "◎",
+          "total_diff": 110600,
+          "avg_games": 4983,
+          "report_url": "https://min-repo.com/3036513/"
+        },
+        {
+          "date": "2026-03-21",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 45700,
+          "avg_games": 4004,
+          "report_url": "https://min-repo.com/2994176/"
+        },
+        {
+          "date": "2026-03-11",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": 94200,
+          "avg_games": 3021,
+          "report_url": "https://min-repo.com/2973711/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 4回（09/27(▲), 08/17(▲), 06/07(▲)）",
+        "旧イベ(1/7のつく日)実績 10回",
+        "直近30日で1回選出（☆◎0/◯0/▲1）",
+        "木曜日の選出実績 1回",
+        "平均投入周期(約22.8日)に合致（前回から31日経過）"
+      ]
+    },
+    {
+      "machine_name": "ゴーゴージャグラー3",
+      "category": "ジャグラー",
+      "score": 79.0,
+      "rank": "S",
+      "components": {
+        "recent": 22.0,
+        "ending": 21.0,
+        "dow": 0.0,
+        "cycle": 8.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 5,
+        "hits_30d": 0,
+        "hits_90d": 2,
+        "star": 0,
+        "circle": 5,
+        "triangle": 0,
+        "same_ending_hits": 1,
+        "event_hits": 1,
+        "same_dow_hits": 0,
+        "last_hit_date": "2026-11-07",
+        "days_since_last": 40,
+        "avg_interval_days": 65.0
+      },
+      "recent_dates": [
+        {
+          "date": "2026-11-07",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": 32200,
+          "avg_games": 3957,
+          "report_url": "https://min-repo.com/3458300/"
+        },
+        {
+          "date": "2026-10-04",
+          "dow": "日",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 2506,
+          "report_url": "https://min-repo.com/3391758/"
+        },
+        {
+          "date": "2026-05-05",
+          "dow": "火",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 4535,
+          "report_url": "https://min-repo.com/3085418/"
+        },
+        {
+          "date": "2026-02-24",
+          "dow": "火",
+          "tier": "◯",
+          "total_diff": 35300,
+          "avg_games": 1762,
+          "report_url": "https://min-repo.com/2942820/"
+        },
+        {
+          "date": "2026-02-20",
+          "dow": "金",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 1411,
+          "report_url": "https://min-repo.com/2934489/"
         }
       ],
       "x_matched": true,
       "reasons": [
-        "【考察X示唆】キーワード一致（SAO）",
-        "7のつく日実績 1回（12/07(▲)）",
+        "【考察X示唆】キーワード一致（ゴージャグ・ジャグ・🤡）",
+        "7のつく日実績 1回（11/07(◯)）",
         "旧イベ(1/7のつく日)実績 1回",
-        "直近30日で3回選出（☆◎1/◯0/▲2）",
-        "平均投入周期(約10.5日)に合致（前回から10日経過）"
+        "直近90日で2回選出（通算☆◎0/◯5/▲0）",
+        "前回選出から40日ぶり（そろそろ狙い目）"
+      ]
+    },
+    {
+      "machine_name": "スマスロ モンスターハンターライズ",
+      "category": "スマスロ",
+      "score": 77.4,
+      "rank": "S",
+      "components": {
+        "recent": 31.4,
+        "ending": 24.0,
+        "dow": 14.0,
+        "cycle": 8.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 16,
+        "hits_30d": 0,
+        "hits_90d": 2,
+        "star": 3,
+        "circle": 0,
+        "triangle": 13,
+        "same_ending_hits": 6,
+        "event_hits": 8,
+        "same_dow_hits": 2,
+        "last_hit_date": "2026-10-17",
+        "days_since_last": 61,
+        "avg_interval_days": 20.7
+      },
+      "recent_dates": [
+        {
+          "date": "2026-10-17",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 89400,
+          "avg_games": 3896,
+          "report_url": "https://min-repo.com/3416798/"
+        },
+        {
+          "date": "2026-10-06",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": 46600,
+          "avg_games": 1381,
+          "report_url": "https://min-repo.com/3395363/"
+        },
+        {
+          "date": "2026-09-06",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 2494,
+          "report_url": "https://min-repo.com/3336158/"
+        },
+        {
+          "date": "2026-09-05",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 66800,
+          "avg_games": 2671,
+          "report_url": "https://min-repo.com/3334160/"
+        },
+        {
+          "date": "2026-07-26",
+          "dow": "日",
+          "tier": "◎",
+          "total_diff": 19200,
+          "avg_games": 2626,
+          "report_url": "https://min-repo.com/3252094/"
+        },
+        {
+          "date": "2026-07-17",
+          "dow": "金",
+          "tier": "▲",
+          "total_diff": 11800,
+          "avg_games": 3240,
+          "report_url": "https://min-repo.com/3233750/"
+        },
+        {
+          "date": "2026-06-07",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 86500,
+          "avg_games": 4524,
+          "report_url": "https://min-repo.com/3152734/"
+        },
+        {
+          "date": "2026-05-07",
+          "dow": "木",
+          "tier": "◎",
+          "total_diff": 28200,
+          "avg_games": 3236,
+          "report_url": "https://min-repo.com/3089343/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 6回（10/17(▲), 07/17(▲), 06/07(▲)）",
+        "旧イベ(1/7のつく日)実績 8回",
+        "直近90日で2回選出（通算☆◎3/◯0/▲13）",
+        "木曜日の選出実績 2回",
+        "前回選出から61日ぶり（そろそろ狙い目）"
+      ]
+    },
+    {
+      "machine_name": "SHAKE BONUS TRIGGER",
+      "category": "AT・その他",
+      "score": 77.0,
+      "rank": "S",
+      "components": {
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 14.0,
+        "cycle": 5.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 33,
+        "hits_30d": 4,
+        "hits_90d": 6,
+        "star": 18,
+        "circle": 9,
+        "triangle": 6,
+        "same_ending_hits": 5,
+        "event_hits": 11,
+        "same_dow_hits": 2,
+        "last_hit_date": "2026-12-14",
+        "days_since_last": 3,
+        "avg_interval_days": 11.5
+      },
+      "recent_dates": [
+        {
+          "date": "2026-12-14",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 2030,
+          "report_url": "https://min-repo.com/3529977/"
+        },
+        {
+          "date": "2026-12-07",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": 29200,
+          "avg_games": 4675,
+          "report_url": "https://min-repo.com/3516730/"
+        },
+        {
+          "date": "2026-11-20",
+          "dow": "金",
+          "tier": "◯",
+          "total_diff": 3600,
+          "avg_games": 1144,
+          "report_url": "https://min-repo.com/3483447/"
+        },
+        {
+          "date": "2026-11-17",
+          "dow": "火",
+          "tier": "☆",
+          "total_diff": 71500,
+          "avg_games": 2925,
+          "report_url": "https://min-repo.com/3477651/"
+        },
+        {
+          "date": "2026-10-25",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": 46700,
+          "avg_games": 2815,
+          "report_url": "https://min-repo.com/3432733/"
+        },
+        {
+          "date": "2026-09-16",
+          "dow": "水",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 1480,
+          "report_url": "https://min-repo.com/3355854/"
+        },
+        {
+          "date": "2026-09-13",
+          "dow": "日",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 2687,
+          "report_url": "https://min-repo.com/3349921/"
+        },
+        {
+          "date": "2026-09-12",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 2672,
+          "report_url": "https://min-repo.com/3347983/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 5回（12/07(☆), 11/17(☆), 08/17(◯)）",
+        "旧イベ(1/7のつく日)実績 11回",
+        "直近30日で4回選出（☆◎3/◯1/▲0）",
+        "木曜日の選出実績 2回",
+        "前回選出から3日経過"
       ]
     },
     {
       "machine_name": "新ハナビ",
       "category": "Aタイプ・ノーマル",
-      "score": 70.0,
+      "score": 77.0,
       "rank": "S",
       "components": {
         "recent": 34.0,
         "ending": 24.0,
-        "dow": 0.0,
-        "cycle": 12.0,
+        "dow": 9.0,
+        "cycle": 10.0,
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 7,
+        "total_hits": 19,
         "hits_30d": 3,
         "hits_90d": 6,
-        "star": 3,
-        "circle": 4,
-        "triangle": 0,
-        "same_ending_hits": 2,
-        "event_hits": 2,
-        "same_dow_hits": 0,
+        "star": 6,
+        "circle": 12,
+        "triangle": 1,
+        "same_ending_hits": 6,
+        "event_hits": 8,
+        "same_dow_hits": 1,
         "last_hit_date": "2026-12-05",
         "days_since_last": 12,
-        "avg_interval_days": 14.7
+        "avg_interval_days": 20.2
       },
       "recent_dates": [
         {
@@ -2157,202 +3332,362 @@
           "total_diff": 82400,
           "avg_games": 2173,
           "report_url": "https://min-repo.com/3340005/"
+        },
+        {
+          "date": "2026-08-31",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 54000,
+          "avg_games": 2641,
+          "report_url": "https://min-repo.com/3324327/"
         }
       ],
       "x_matched": false,
       "reasons": [
-        "7のつく日実績 2回（10/17(☆), 09/27(☆)）",
-        "旧イベ(1/7のつく日)実績 2回",
+        "7のつく日実績 6回（10/17(☆), 09/27(☆), 06/07(☆)）",
+        "旧イベ(1/7のつく日)実績 8回",
         "直近30日で3回選出（☆◎1/◯2/▲0）",
-        "平均投入周期(約14.7日)に合致（前回から12日経過）"
+        "木曜日の選出実績 1回",
+        "前回選出(12/05)から12日経過でローテ頃合い"
       ]
     },
     {
-      "machine_name": "マギカ外伝",
+      "machine_name": "チバリヨ2",
       "category": "AT・その他",
-      "score": 70.0,
+      "score": 77.0,
       "rank": "S",
       "components": {
         "recent": 34.0,
         "ending": 24.0,
-        "dow": 0.0,
-        "cycle": 12.0,
+        "dow": 14.0,
+        "cycle": 5.0,
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 5,
+        "total_hits": 26,
         "hits_30d": 2,
-        "hits_90d": 5,
-        "star": 5,
-        "circle": 0,
-        "triangle": 0,
-        "same_ending_hits": 2,
-        "event_hits": 3,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-12-06",
-        "days_since_last": 11,
-        "avg_interval_days": 12.5
-      },
-      "recent_dates": [
-        {
-          "date": "2026-12-06",
-          "dow": "日",
-          "tier": "☆",
-          "total_diff": 12300,
-          "avg_games": 2177,
-          "report_url": "https://min-repo.com/3514834/"
-        },
-        {
-          "date": "2026-11-29",
-          "dow": "日",
-          "tier": "☆",
-          "total_diff": null,
-          "avg_games": 2370,
-          "report_url": "https://min-repo.com/3501442/"
-        },
-        {
-          "date": "2026-11-11",
-          "dow": "水",
-          "tier": "☆",
-          "total_diff": 84400,
-          "avg_games": 3409,
-          "report_url": "https://min-repo.com/3466162/"
-        },
-        {
-          "date": "2026-11-07",
-          "dow": "土",
-          "tier": "☆",
-          "total_diff": 32200,
-          "avg_games": 3957,
-          "report_url": "https://min-repo.com/3458300/"
-        },
-        {
-          "date": "2026-10-17",
-          "dow": "土",
-          "tier": "☆",
-          "total_diff": 89400,
-          "avg_games": 3896,
-          "report_url": "https://min-repo.com/3416798/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "7のつく日実績 2回（11/07(☆), 10/17(☆)）",
-        "旧イベ(1/7のつく日)実績 3回",
-        "直近30日で2回選出（☆◎2/◯0/▲0）",
-        "平均投入周期(約12.5日)に合致（前回から11日経過）"
-      ]
-    },
-    {
-      "machine_name": "スマスロ マギアレコード 魔法少女まどか",
-      "category": "スマスロ",
-      "score": 70.0,
-      "rank": "S",
-      "components": {
-        "recent": 34.0,
-        "ending": 24.0,
-        "dow": 0.0,
-        "cycle": 12.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 5,
-        "hits_30d": 2,
-        "hits_90d": 5,
-        "star": 1,
+        "hits_90d": 7,
+        "star": 6,
         "circle": 1,
-        "triangle": 3,
-        "same_ending_hits": 2,
-        "event_hits": 3,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-12-06",
-        "days_since_last": 11,
-        "avg_interval_days": 12.5
+        "triangle": 19,
+        "same_ending_hits": 3,
+        "event_hits": 7,
+        "same_dow_hits": 3,
+        "last_hit_date": "2026-12-13",
+        "days_since_last": 4,
+        "avg_interval_days": 14.6
       },
       "recent_dates": [
         {
-          "date": "2026-12-06",
+          "date": "2026-12-13",
           "dow": "日",
           "tier": "▲",
-          "total_diff": 12300,
-          "avg_games": 2177,
-          "report_url": "https://min-repo.com/3514834/"
-        },
-        {
-          "date": "2026-11-29",
-          "dow": "日",
-          "tier": "◯",
           "total_diff": null,
-          "avg_games": 2370,
-          "report_url": "https://min-repo.com/3501442/"
+          "avg_games": 2662,
+          "report_url": "https://min-repo.com/3527937/"
         },
         {
-          "date": "2026-11-11",
+          "date": "2026-11-16",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 16600,
+          "avg_games": 2670,
+          "report_url": "https://min-repo.com/3475822/"
+        },
+        {
+          "date": "2026-11-08",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2306,
+          "report_url": "https://min-repo.com/3460358/"
+        },
+        {
+          "date": "2026-10-11",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 32600,
+          "avg_games": 3719,
+          "report_url": "https://min-repo.com/3403530/"
+        },
+        {
+          "date": "2026-10-04",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2506,
+          "report_url": "https://min-repo.com/3391758/"
+        },
+        {
+          "date": "2026-09-23",
           "dow": "水",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2466,
+          "report_url": "https://min-repo.com/3369783/"
+        },
+        {
+          "date": "2026-09-21",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 65200,
+          "avg_games": 3381,
+          "report_url": "https://min-repo.com/3365803/"
+        },
+        {
+          "date": "2026-09-07",
+          "dow": "月",
           "tier": "☆",
-          "total_diff": 84400,
-          "avg_games": 3409,
-          "report_url": "https://min-repo.com/3466162/"
-        },
-        {
-          "date": "2026-11-07",
-          "dow": "土",
-          "tier": "▲",
-          "total_diff": 32200,
-          "avg_games": 3957,
-          "report_url": "https://min-repo.com/3458300/"
-        },
-        {
-          "date": "2026-10-17",
-          "dow": "土",
-          "tier": "▲",
-          "total_diff": 89400,
-          "avg_games": 3896,
-          "report_url": "https://min-repo.com/3416798/"
+          "total_diff": 10400,
+          "avg_games": 5156,
+          "report_url": "https://min-repo.com/3338147/"
         }
       ],
       "x_matched": false,
       "reasons": [
-        "7のつく日実績 2回（11/07(▲), 10/17(▲)）",
-        "旧イベ(1/7のつく日)実績 3回",
-        "直近30日で2回選出（☆◎0/◯1/▲1）",
-        "平均投入周期(約12.5日)に合致（前回から11日経過）"
+        "7のつく日実績 3回（09/07(☆), 08/07(▲), 04/17(◯)）",
+        "旧イベ(1/7のつく日)実績 7回",
+        "直近30日で2回選出（☆◎0/◯0/▲2）",
+        "木曜日の選出実績 3回",
+        "前回選出から4日経過"
       ]
     },
     {
-      "machine_name": "Lアズールレーン THE ANIMATION",
+      "machine_name": "Lパチスロ かぐや様は告らせたい",
       "category": "スマスロ",
-      "score": 68.0,
-      "rank": "A",
+      "score": 76.0,
+      "rank": "S",
       "components": {
-        "recent": 34.0,
+        "recent": 28.5,
         "ending": 24.0,
-        "dow": 0.0,
+        "dow": 13.5,
         "cycle": 10.0,
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 5,
+        "total_hits": 6,
         "hits_30d": 1,
-        "hits_90d": 4,
-        "star": 1,
+        "hits_90d": 2,
+        "star": 2,
         "circle": 0,
         "triangle": 4,
-        "same_ending_hits": 3,
-        "event_hits": 4,
-        "same_dow_hits": 0,
+        "same_ending_hits": 1,
+        "event_hits": 3,
+        "same_dow_hits": 1,
         "last_hit_date": "2026-12-07",
         "days_since_last": 10,
-        "avg_interval_days": 22.8
+        "avg_interval_days": 71.6
       },
       "recent_dates": [
         {
           "date": "2026-12-07",
           "dow": "月",
-          "tier": "☆",
+          "tier": "▲",
           "total_diff": 29200,
           "avg_games": 4675,
           "report_url": "https://min-repo.com/3516730/"
+        },
+        {
+          "date": "2026-10-01",
+          "dow": "木",
+          "tier": "☆",
+          "total_diff": 13900,
+          "avg_games": 2481,
+          "report_url": "https://min-repo.com/3385806/"
+        },
+        {
+          "date": "2026-09-14",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2716,
+          "report_url": "https://min-repo.com/3351936/"
+        },
+        {
+          "date": "2026-08-02",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 8000,
+          "avg_games": 2868,
+          "report_url": "https://min-repo.com/3266351/"
+        },
+        {
+          "date": "2026-08-01",
+          "dow": "土",
+          "tier": "◎",
+          "total_diff": 83800,
+          "avg_games": 3919,
+          "report_url": "https://min-repo.com/3264319/"
+        },
+        {
+          "date": "2025-12-14",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 93600,
+          "avg_games": 4214,
+          "report_url": "https://min-repo.com/2795324/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 1回（12/07(▲)）",
+        "旧イベ(1/7のつく日)実績 3回",
+        "直近30日で1回選出（☆◎0/◯0/▲1）",
+        "木曜日の選出実績 1回",
+        "前回選出(12/07)から10日経過でローテ頃合い"
+      ]
+    },
+    {
+      "machine_name": "LBパチスロ ヱヴァンゲリヲン～約束の扉～",
+      "category": "スマスロ",
+      "score": 72.5,
+      "rank": "S",
+      "components": {
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 4.5,
+        "cycle": 10.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 14,
+        "hits_30d": 1,
+        "hits_90d": 3,
+        "star": 6,
+        "circle": 5,
+        "triangle": 3,
+        "same_ending_hits": 3,
+        "event_hits": 5,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-12-04",
+        "days_since_last": 13,
+        "avg_interval_days": 27.8
+      },
+      "recent_dates": [
+        {
+          "date": "2026-12-04",
+          "dow": "金",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 1511,
+          "report_url": "https://min-repo.com/3510855/"
+        },
+        {
+          "date": "2026-10-30",
+          "dow": "金",
+          "tier": "☆",
+          "total_diff": 23400,
+          "avg_games": 1455,
+          "report_url": "https://min-repo.com/3442210/"
+        },
+        {
+          "date": "2026-10-13",
+          "dow": "火",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 1546,
+          "report_url": "https://min-repo.com/3408847/"
+        },
+        {
+          "date": "2026-07-22",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2010,
+          "report_url": "https://min-repo.com/3244014/"
+        },
+        {
+          "date": "2026-06-06",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": 15300,
+          "avg_games": 3474,
+          "report_url": "https://min-repo.com/3150369/"
+        },
+        {
+          "date": "2026-05-27",
+          "dow": "水",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 3301,
+          "report_url": "https://min-repo.com/3129890/"
+        },
+        {
+          "date": "2026-04-09",
+          "dow": "木",
+          "tier": "▲",
+          "total_diff": 61700,
+          "avg_games": 2216,
+          "report_url": "https://min-repo.com/3032443/"
+        },
+        {
+          "date": "2026-04-04",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": 152700,
+          "avg_games": 4727,
+          "report_url": "https://min-repo.com/3022794/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 3回（05/27(◯), 03/27(☆), 03/17(☆)）",
+        "旧イベ(1/7のつく日)実績 5回",
+        "直近30日で1回選出（☆◎0/◯1/▲0）",
+        "木曜日の選出実績 1回",
+        "前回選出(12/04)から13日経過でローテ頃合い"
+      ]
+    },
+    {
+      "machine_name": "いざ！番長",
+      "category": "AT・その他",
+      "score": 72.0,
+      "rank": "S",
+      "components": {
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 9.0,
+        "cycle": 5.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 15,
+        "hits_30d": 1,
+        "hits_90d": 5,
+        "star": 1,
+        "circle": 0,
+        "triangle": 14,
+        "same_ending_hits": 2,
+        "event_hits": 8,
+        "same_dow_hits": 2,
+        "last_hit_date": "2026-12-12",
+        "days_since_last": 5,
+        "avg_interval_days": 25.5
+      },
+      "recent_dates": [
+        {
+          "date": "2026-12-12",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2782,
+          "report_url": "https://min-repo.com/3526323/"
+        },
+        {
+          "date": "2026-11-11",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": 84400,
+          "avg_games": 3409,
+          "report_url": "https://min-repo.com/3466162/"
+        },
+        {
+          "date": "2026-11-07",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 32200,
+          "avg_games": 3957,
+          "report_url": "https://min-repo.com/3458300/"
         },
         {
           "date": "2026-11-01",
@@ -2363,63 +3698,72 @@
           "report_url": "https://min-repo.com/3446582/"
         },
         {
-          "date": "2026-10-25",
-          "dow": "日",
+          "date": "2026-10-31",
+          "dow": "土",
           "tier": "▲",
-          "total_diff": 46700,
-          "avg_games": 2815,
-          "report_url": "https://min-repo.com/3432733/"
+          "total_diff": 68900,
+          "avg_games": 3442,
+          "report_url": "https://min-repo.com/3444505/"
         },
         {
-          "date": "2026-09-27",
+          "date": "2026-09-09",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": 93300,
+          "avg_games": 2910,
+          "report_url": "https://min-repo.com/3341919/"
+        },
+        {
+          "date": "2026-09-06",
           "dow": "日",
           "tier": "▲",
           "total_diff": null,
-          "avg_games": 4195,
-          "report_url": "https://min-repo.com/3377810/"
+          "avg_games": 2494,
+          "report_url": "https://min-repo.com/3336158/"
         },
         {
-          "date": "2026-09-07",
-          "dow": "月",
-          "tier": "▲",
-          "total_diff": 10400,
-          "avg_games": 5156,
-          "report_url": "https://min-repo.com/3338147/"
+          "date": "2026-08-29",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 3178,
+          "report_url": "https://min-repo.com/3320309/"
         }
       ],
       "x_matched": false,
       "reasons": [
-        "7のつく日実績 3回（12/07(☆), 09/27(▲), 09/07(▲)）",
-        "旧イベ(1/7のつく日)実績 4回",
-        "直近30日で1回選出（☆◎1/◯0/▲0）",
-        "前回選出(12/07)から10日経過でローテ頃合い"
+        "7のつく日実績 2回（11/07(▲), 01/27(▲)）",
+        "旧イベ(1/7のつく日)実績 8回",
+        "直近30日で1回選出（☆◎0/◯0/▲1）",
+        "木曜日の選出実績 2回",
+        "前回選出から5日経過"
       ]
     },
     {
       "machine_name": "スロット ソードアート・オンラインII",
       "category": "AT・その他",
-      "score": 67.0,
-      "rank": "A",
+      "score": 71.5,
+      "rank": "S",
       "components": {
         "recent": 34.0,
         "ending": 2.5,
-        "dow": 4.5,
+        "dow": 9.0,
         "cycle": 12.0,
         "x_hint": 14.0
       },
       "stats": {
-        "total_hits": 14,
+        "total_hits": 18,
         "hits_30d": 2,
         "hits_90d": 11,
-        "star": 4,
+        "star": 5,
         "circle": 1,
-        "triangle": 9,
+        "triangle": 12,
         "same_ending_hits": 0,
         "event_hits": 1,
-        "same_dow_hits": 1,
+        "same_dow_hits": 2,
         "last_hit_date": "2026-12-06",
         "days_since_last": 11,
-        "avg_interval_days": 6.8
+        "avg_interval_days": 9.2
       },
       "recent_dates": [
         {
@@ -2492,108 +3836,600 @@
         "【考察X示唆】キーワード一致（SAO）",
         "旧イベ(1/7のつく日)実績 1回",
         "直近30日で2回選出（☆◎1/◯0/▲1）",
-        "木曜日の選出実績 1回",
-        "平均投入周期(約6.8日)に合致（前回から11日経過）"
+        "木曜日の選出実績 2回",
+        "平均投入周期(約9.2日)に合致（前回から11日経過）"
       ]
     },
     {
-      "machine_name": "戦国コレクション6",
-      "category": "AT・その他",
-      "score": 66.0,
-      "rank": "A",
+      "machine_name": "Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+      "category": "スマスロ",
+      "score": 70.5,
+      "rank": "S",
+      "components": {
+        "recent": 34.0,
+        "ending": 10.5,
+        "dow": 0.0,
+        "cycle": 12.0,
+        "x_hint": 14.0
+      },
+      "stats": {
+        "total_hits": 3,
+        "hits_30d": 3,
+        "hits_90d": 3,
+        "star": 1,
+        "circle": 0,
+        "triangle": 2,
+        "same_ending_hits": 1,
+        "event_hits": 1,
+        "same_dow_hits": 0,
+        "last_hit_date": "2026-12-07",
+        "days_since_last": 10,
+        "avg_interval_days": 10.5
+      },
+      "recent_dates": [
+        {
+          "date": "2026-12-07",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 29200,
+          "avg_games": 4675,
+          "report_url": "https://min-repo.com/3516730/"
+        },
+        {
+          "date": "2026-11-28",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 2375,
+          "report_url": "https://min-repo.com/3499436/"
+        },
+        {
+          "date": "2026-11-16",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 16600,
+          "avg_games": 2670,
+          "report_url": "https://min-repo.com/3475822/"
+        }
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【考察X示唆】キーワード一致（SAO）",
+        "7のつく日実績 1回（12/07(▲)）",
+        "旧イベ(1/7のつく日)実績 1回",
+        "直近30日で3回選出（☆◎1/◯0/▲2）",
+        "平均投入周期(約10.5日)に合致（前回から10日経過）"
+      ]
+    },
+    {
+      "machine_name": "L無職転生～異世界行ったら本気だす～",
+      "category": "スマスロ",
+      "score": 70.5,
+      "rank": "S",
       "components": {
         "recent": 34.0,
         "ending": 24.0,
-        "dow": 0.0,
+        "dow": 4.5,
         "cycle": 8.0,
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 8,
+        "total_hits": 21,
         "hits_30d": 0,
-        "hits_90d": 6,
-        "star": 5,
-        "circle": 2,
-        "triangle": 1,
-        "same_ending_hits": 2,
-        "event_hits": 4,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-11-07",
-        "days_since_last": 40,
-        "avg_interval_days": 9.0
+        "hits_90d": 0,
+        "star": 6,
+        "circle": 0,
+        "triangle": 15,
+        "same_ending_hits": 4,
+        "event_hits": 8,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-09-04",
+        "days_since_last": 104,
+        "avg_interval_days": 12.2
       },
       "recent_dates": [
         {
-          "date": "2026-11-07",
-          "dow": "土",
-          "tier": "◯",
-          "total_diff": 32200,
-          "avg_games": 3957,
-          "report_url": "https://min-repo.com/3458300/"
+          "date": "2026-09-04",
+          "dow": "金",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 1624,
+          "report_url": "https://min-repo.com/3332115/"
         },
         {
-          "date": "2026-10-11",
-          "dow": "日",
-          "tier": "☆",
-          "total_diff": 32600,
-          "avg_games": 3719,
-          "report_url": "https://min-repo.com/3403530/"
-        },
-        {
-          "date": "2026-10-05",
+          "date": "2026-08-03",
           "dow": "月",
-          "tier": "☆",
+          "tier": "▲",
           "total_diff": null,
-          "avg_games": 3117,
-          "report_url": "https://min-repo.com/3393631/"
+          "avg_games": 3379,
+          "report_url": "https://min-repo.com/3268171/"
         },
         {
-          "date": "2026-10-04",
-          "dow": "日",
-          "tier": "◯",
-          "total_diff": null,
-          "avg_games": 2506,
-          "report_url": "https://min-repo.com/3391758/"
+          "date": "2026-07-01",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": 23600,
+          "avg_games": 2809,
+          "report_url": "https://min-repo.com/3201203/"
         },
         {
-          "date": "2026-09-27",
+          "date": "2026-06-28",
           "dow": "日",
           "tier": "▲",
           "total_diff": null,
-          "avg_games": 4195,
-          "report_url": "https://min-repo.com/3377810/"
+          "avg_games": 2609,
+          "report_url": "https://min-repo.com/3195123/"
+        },
+        {
+          "date": "2026-06-27",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 4415,
+          "report_url": "https://min-repo.com/3193144/"
+        },
+        {
+          "date": "2026-06-08",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 3623,
+          "report_url": "https://min-repo.com/3154265/"
+        },
+        {
+          "date": "2026-06-06",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 15300,
+          "avg_games": 3474,
+          "report_url": "https://min-repo.com/3150369/"
+        },
+        {
+          "date": "2026-05-02",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 28300,
+          "avg_games": 2798,
+          "report_url": "https://min-repo.com/3079260/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 4回（06/27(☆), 03/07(☆), 02/17(☆)）",
+        "旧イベ(1/7のつく日)実績 8回",
+        "通算21回選出（☆◎6/◯0/▲15）",
+        "木曜日の選出実績 1回",
+        "前回選出から104日ぶり（そろそろ狙い目）"
+      ]
+    },
+    {
+      "machine_name": "スマスロ ミリオンゴッド-神々の軌跡-",
+      "category": "スマスロ",
+      "score": 70.0,
+      "rank": "S",
+      "components": {
+        "recent": 29.5,
+        "ending": 24.0,
+        "dow": 4.5,
+        "cycle": 12.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 11,
+        "hits_30d": 1,
+        "hits_90d": 2,
+        "star": 2,
+        "circle": 0,
+        "triangle": 9,
+        "same_ending_hits": 4,
+        "event_hits": 6,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-11-17",
+        "days_since_last": 30,
+        "avg_interval_days": 20.7
+      },
+      "recent_dates": [
+        {
+          "date": "2026-11-17",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": 71500,
+          "avg_games": 2925,
+          "report_url": "https://min-repo.com/3477651/"
+        },
+        {
+          "date": "2026-09-17",
+          "dow": "木",
+          "tier": "▲",
+          "total_diff": 59300,
+          "avg_games": 2933,
+          "report_url": "https://min-repo.com/3357985/"
+        },
+        {
+          "date": "2026-08-15",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 53200,
+          "avg_games": 2715,
+          "report_url": "https://min-repo.com/3292132/"
+        },
+        {
+          "date": "2026-08-02",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 8000,
+          "avg_games": 2868,
+          "report_url": "https://min-repo.com/3266351/"
+        },
+        {
+          "date": "2026-07-27",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 4463,
+          "report_url": "https://min-repo.com/3254168/"
+        },
+        {
+          "date": "2026-07-01",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": 23600,
+          "avg_games": 2809,
+          "report_url": "https://min-repo.com/3201203/"
+        },
+        {
+          "date": "2026-06-17",
+          "dow": "水",
+          "tier": "◎",
+          "total_diff": 81900,
+          "avg_games": 3146,
+          "report_url": "https://min-repo.com/3172849/"
+        },
+        {
+          "date": "2026-05-31",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 84900,
+          "avg_games": 3941,
+          "report_url": "https://min-repo.com/3138178/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 4回（11/17(▲), 09/17(▲), 07/27(▲)）",
+        "旧イベ(1/7のつく日)実績 6回",
+        "直近30日で1回選出（☆◎0/◯0/▲1）",
+        "木曜日の選出実績 1回",
+        "平均投入周期(約20.7日)に合致（前回から30日経過）"
+      ]
+    },
+    {
+      "machine_name": "クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver.",
+      "category": "AT・その他",
+      "score": 69.0,
+      "rank": "A",
+      "components": {
+        "recent": 34.0,
+        "ending": 23.0,
+        "dow": 0.0,
+        "cycle": 12.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 11,
+        "hits_30d": 1,
+        "hits_90d": 3,
+        "star": 2,
+        "circle": 3,
+        "triangle": 6,
+        "same_ending_hits": 1,
+        "event_hits": 4,
+        "same_dow_hits": 0,
+        "last_hit_date": "2026-11-15",
+        "days_since_last": 32,
+        "avg_interval_days": 20.5
+      },
+      "recent_dates": [
+        {
+          "date": "2026-11-15",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2387,
+          "report_url": "https://min-repo.com/3473580/"
+        },
+        {
+          "date": "2026-10-31",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": 68900,
+          "avg_games": 3442,
+          "report_url": "https://min-repo.com/3444505/"
         },
         {
           "date": "2026-09-21",
           "dow": "月",
-          "tier": "☆",
+          "tier": "▲",
           "total_diff": 65200,
           "avg_games": 3381,
           "report_url": "https://min-repo.com/3365803/"
         },
         {
-          "date": "2026-09-06",
-          "dow": "日",
-          "tier": "☆",
+          "date": "2026-08-03",
+          "dow": "月",
+          "tier": "◯",
           "total_diff": null,
-          "avg_games": 2494,
-          "report_url": "https://min-repo.com/3336158/"
+          "avg_games": 3379,
+          "report_url": "https://min-repo.com/3268171/"
         },
         {
-          "date": "2026-09-05",
-          "dow": "土",
-          "tier": "☆",
-          "total_diff": 66800,
-          "avg_games": 2671,
-          "report_url": "https://min-repo.com/3334160/"
+          "date": "2026-06-28",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2609,
+          "report_url": "https://min-repo.com/3195123/"
+        },
+        {
+          "date": "2026-06-02",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": 36400,
+          "avg_games": 1582,
+          "report_url": "https://min-repo.com/3142264/"
+        },
+        {
+          "date": "2026-06-01",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2954,
+          "report_url": "https://min-repo.com/3140064/"
+        },
+        {
+          "date": "2026-05-27",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 3301,
+          "report_url": "https://min-repo.com/3129890/"
         }
       ],
       "x_matched": false,
       "reasons": [
-        "7のつく日実績 2回（11/07(◯), 09/27(▲)）",
+        "7のつく日実績 1回（05/27(▲)）",
         "旧イベ(1/7のつく日)実績 4回",
-        "直近90日で6回選出（通算☆◎5/◯2/▲1）",
-        "前回選出から40日ぶり（そろそろ狙い目）"
+        "直近30日で1回選出（☆◎0/◯0/▲1）",
+        "平均投入周期(約20.5日)に合致（前回から32日経過）"
+      ]
+    },
+    {
+      "machine_name": "スマスロケロット5BT",
+      "category": "スマスロ",
+      "score": 68.0,
+      "rank": "A",
+      "components": {
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 0.0,
+        "cycle": 10.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 4,
+        "hits_30d": 1,
+        "hits_90d": 2,
+        "star": 2,
+        "circle": 1,
+        "triangle": 1,
+        "same_ending_hits": 1,
+        "event_hits": 1,
+        "same_dow_hits": 0,
+        "last_hit_date": "2026-12-06",
+        "days_since_last": 11,
+        "avg_interval_days": 48.7
+      },
+      "recent_dates": [
+        {
+          "date": "2026-12-06",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": 12300,
+          "avg_games": 2177,
+          "report_url": "https://min-repo.com/3514834/"
+        },
+        {
+          "date": "2026-09-26",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": 26200,
+          "avg_games": 2533,
+          "report_url": "https://min-repo.com/3375845/"
+        },
+        {
+          "date": "2026-07-17",
+          "dow": "金",
+          "tier": "☆",
+          "total_diff": 11800,
+          "avg_games": 3240,
+          "report_url": "https://min-repo.com/3233750/"
+        },
+        {
+          "date": "2026-07-13",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 400,
+          "avg_games": 1869,
+          "report_url": "https://min-repo.com/3225631/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 1回（07/17(☆)）",
+        "旧イベ(1/7のつく日)実績 1回",
+        "直近30日で1回選出（☆◎1/◯0/▲0）",
+        "前回選出(12/06)から11日経過でローテ頃合い"
+      ]
+    },
+    {
+      "machine_name": "スロット ワールドダイスター",
+      "category": "AT・その他",
+      "score": 67.5,
+      "rank": "A",
+      "components": {
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 4.5,
+        "cycle": 5.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 5,
+        "hits_30d": 1,
+        "hits_90d": 1,
+        "star": 1,
+        "circle": 1,
+        "triangle": 3,
+        "same_ending_hits": 2,
+        "event_hits": 2,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-12-13",
+        "days_since_last": 4,
+        "avg_interval_days": 30.3
+      },
+      "recent_dates": [
+        {
+          "date": "2026-12-13",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 2662,
+          "report_url": "https://min-repo.com/3527937/"
+        },
+        {
+          "date": "2026-09-15",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 1836,
+          "report_url": "https://min-repo.com/3353882/"
+        },
+        {
+          "date": "2026-09-07",
+          "dow": "月",
+          "tier": "◯",
+          "total_diff": 10400,
+          "avg_games": 5156,
+          "report_url": "https://min-repo.com/3338147/"
+        },
+        {
+          "date": "2026-08-27",
+          "dow": "木",
+          "tier": "▲",
+          "total_diff": 25500,
+          "avg_games": 3354,
+          "report_url": "https://min-repo.com/3315822/"
+        },
+        {
+          "date": "2026-08-14",
+          "dow": "金",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2404,
+          "report_url": "https://min-repo.com/3290217/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 2回（09/07(◯), 08/27(▲)）",
+        "旧イベ(1/7のつく日)実績 2回",
+        "直近30日で1回選出（☆◎1/◯0/▲0）",
+        "木曜日の選出実績 1回",
+        "前回選出から4日経過"
+      ]
+    },
+    {
+      "machine_name": "L戦国乙女5 業火を穿つ宿焔の双刃",
+      "category": "スマスロ",
+      "score": 66.0,
+      "rank": "A",
+      "components": {
+        "recent": 23.5,
+        "ending": 2.5,
+        "dow": 0.0,
+        "cycle": 12.0,
+        "x_hint": 28.0
+      },
+      "stats": {
+        "total_hits": 6,
+        "hits_30d": 1,
+        "hits_90d": 2,
+        "star": 2,
+        "circle": 0,
+        "triangle": 4,
+        "same_ending_hits": 0,
+        "event_hits": 1,
+        "same_dow_hits": 0,
+        "last_hit_date": "2026-11-23",
+        "days_since_last": 24,
+        "avg_interval_days": 32.2
+      },
+      "recent_dates": [
+        {
+          "date": "2026-11-23",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 23500,
+          "avg_games": 2672,
+          "report_url": "https://min-repo.com/3489322/"
+        },
+        {
+          "date": "2026-09-26",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 26200,
+          "avg_games": 2533,
+          "report_url": "https://min-repo.com/3375845/"
+        },
+        {
+          "date": "2026-08-29",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 3178,
+          "report_url": "https://min-repo.com/3320309/"
+        },
+        {
+          "date": "2026-08-15",
+          "dow": "土",
+          "tier": "◎",
+          "total_diff": 53200,
+          "avg_games": 2715,
+          "report_url": "https://min-repo.com/3292132/"
+        },
+        {
+          "date": "2026-07-21",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": 38400,
+          "avg_games": 2362,
+          "report_url": "https://min-repo.com/3241849/"
+        },
+        {
+          "date": "2026-06-15",
+          "dow": "月",
+          "tier": "◎",
+          "total_diff": 27000,
+          "avg_games": 1836,
+          "report_url": "https://min-repo.com/3168639/"
+        }
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【考察X示唆】キーワード一致（乙女・戦国乙女）",
+        "旧イベ(1/7のつく日)実績 1回",
+        "直近30日で1回選出（☆◎0/◯0/▲1）",
+        "平均投入周期(約32.2日)に合致（前回から24日経過）"
       ]
     },
     {
@@ -2609,18 +4445,18 @@
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 8,
+        "total_hits": 22,
         "hits_30d": 0,
         "hits_90d": 5,
-        "star": 2,
-        "circle": 4,
-        "triangle": 2,
-        "same_ending_hits": 2,
-        "event_hits": 3,
+        "star": 6,
+        "circle": 12,
+        "triangle": 4,
+        "same_ending_hits": 3,
+        "event_hits": 7,
         "same_dow_hits": 0,
         "last_hit_date": "2026-11-07",
         "days_since_last": 40,
-        "avg_interval_days": 8.7
+        "avg_interval_days": 12.3
       },
       "recent_dates": [
         {
@@ -2690,223 +4526,146 @@
       ],
       "x_matched": false,
       "reasons": [
-        "7のつく日実績 2回（11/07(☆), 09/07(▲)）",
-        "旧イベ(1/7のつく日)実績 3回",
-        "直近90日で5回選出（通算☆◎2/◯4/▲2）",
+        "7のつく日実績 3回（11/07(☆), 09/07(▲), 07/07(◯)）",
+        "旧イベ(1/7のつく日)実績 7回",
+        "直近90日で5回選出（通算☆◎6/◯12/▲4）",
         "前回選出から40日ぶり（そろそろ狙い目）"
       ]
     },
     {
-      "machine_name": "Lパチスロ かぐや様は告らせたい",
-      "category": "スマスロ",
-      "score": 64.0,
+      "machine_name": "戦国コレクション6",
+      "category": "AT・その他",
+      "score": 66.0,
       "rank": "A",
       "components": {
-        "recent": 22.5,
-        "ending": 18.0,
-        "dow": 13.5,
-        "cycle": 10.0,
+        "recent": 34.0,
+        "ending": 24.0,
+        "dow": 0.0,
+        "cycle": 8.0,
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 3,
-        "hits_30d": 1,
+        "total_hits": 14,
+        "hits_30d": 0,
+        "hits_90d": 6,
+        "star": 10,
+        "circle": 3,
+        "triangle": 1,
+        "same_ending_hits": 3,
+        "event_hits": 7,
+        "same_dow_hits": 0,
+        "last_hit_date": "2026-11-07",
+        "days_since_last": 40,
+        "avg_interval_days": 9.1
+      },
+      "recent_dates": [
+        {
+          "date": "2026-11-07",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": 32200,
+          "avg_games": 3957,
+          "report_url": "https://min-repo.com/3458300/"
+        },
+        {
+          "date": "2026-10-11",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": 32600,
+          "avg_games": 3719,
+          "report_url": "https://min-repo.com/3403530/"
+        },
+        {
+          "date": "2026-10-05",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 3117,
+          "report_url": "https://min-repo.com/3393631/"
+        },
+        {
+          "date": "2026-10-04",
+          "dow": "日",
+          "tier": "◯",
+          "total_diff": null,
+          "avg_games": 2506,
+          "report_url": "https://min-repo.com/3391758/"
+        },
+        {
+          "date": "2026-09-27",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 4195,
+          "report_url": "https://min-repo.com/3377810/"
+        },
+        {
+          "date": "2026-09-21",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": 65200,
+          "avg_games": 3381,
+          "report_url": "https://min-repo.com/3365803/"
+        },
+        {
+          "date": "2026-09-06",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 2494,
+          "report_url": "https://min-repo.com/3336158/"
+        },
+        {
+          "date": "2026-09-05",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": 66800,
+          "avg_games": 2671,
+          "report_url": "https://min-repo.com/3334160/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 3回（11/07(◯), 09/27(▲), 07/17(☆)）",
+        "旧イベ(1/7のつく日)実績 7回",
+        "直近90日で6回選出（通算☆◎10/◯3/▲1）",
+        "前回選出から40日ぶり（そろそろ狙い目）"
+      ]
+    },
+    {
+      "machine_name": "スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION",
+      "category": "スマスロ",
+      "score": 65.2,
+      "rank": "A",
+      "components": {
+        "recent": 24.2,
+        "ending": 24.0,
+        "dow": 9.0,
+        "cycle": 8.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 14,
+        "hits_30d": 0,
         "hits_90d": 2,
         "star": 1,
         "circle": 0,
-        "triangle": 2,
-        "same_ending_hits": 1,
-        "event_hits": 2,
-        "same_dow_hits": 1,
-        "last_hit_date": "2026-12-07",
-        "days_since_last": 10,
-        "avg_interval_days": 42.0
+        "triangle": 13,
+        "same_ending_hits": 3,
+        "event_hits": 8,
+        "same_dow_hits": 2,
+        "last_hit_date": "2026-11-01",
+        "days_since_last": 46,
+        "avg_interval_days": 25.0
       },
       "recent_dates": [
         {
-          "date": "2026-12-07",
-          "dow": "月",
-          "tier": "▲",
-          "total_diff": 29200,
-          "avg_games": 4675,
-          "report_url": "https://min-repo.com/3516730/"
-        },
-        {
-          "date": "2026-10-01",
-          "dow": "木",
-          "tier": "☆",
-          "total_diff": 13900,
-          "avg_games": 2481,
-          "report_url": "https://min-repo.com/3385806/"
-        },
-        {
-          "date": "2026-09-14",
-          "dow": "月",
-          "tier": "▲",
-          "total_diff": null,
-          "avg_games": 2716,
-          "report_url": "https://min-repo.com/3351936/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "7のつく日実績 1回（12/07(▲)）",
-        "旧イベ(1/7のつく日)実績 2回",
-        "直近30日で1回選出（☆◎0/◯0/▲1）",
-        "木曜日の選出実績 1回",
-        "前回選出(12/07)から10日経過でローテ頃合い"
-      ]
-    },
-    {
-      "machine_name": "SHAKE BONUS TRIGGER",
-      "category": "AT・その他",
-      "score": 63.0,
-      "rank": "A",
-      "components": {
-        "recent": 34.0,
-        "ending": 24.0,
-        "dow": 0.0,
-        "cycle": 5.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 9,
-        "hits_30d": 4,
-        "hits_90d": 6,
-        "star": 7,
-        "circle": 2,
-        "triangle": 0,
-        "same_ending_hits": 2,
-        "event_hits": 3,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-12-14",
-        "days_since_last": 3,
-        "avg_interval_days": 11.8
-      },
-      "recent_dates": [
-        {
-          "date": "2026-12-14",
-          "dow": "月",
-          "tier": "☆",
-          "total_diff": null,
-          "avg_games": 2030,
-          "report_url": "https://min-repo.com/3529977/"
-        },
-        {
-          "date": "2026-12-07",
-          "dow": "月",
-          "tier": "☆",
-          "total_diff": 29200,
-          "avg_games": 4675,
-          "report_url": "https://min-repo.com/3516730/"
-        },
-        {
-          "date": "2026-11-20",
-          "dow": "金",
-          "tier": "◯",
-          "total_diff": 3600,
-          "avg_games": 1144,
-          "report_url": "https://min-repo.com/3483447/"
-        },
-        {
-          "date": "2026-11-17",
-          "dow": "火",
-          "tier": "☆",
-          "total_diff": 71500,
-          "avg_games": 2925,
-          "report_url": "https://min-repo.com/3477651/"
-        },
-        {
-          "date": "2026-10-25",
-          "dow": "日",
-          "tier": "☆",
-          "total_diff": 46700,
-          "avg_games": 2815,
-          "report_url": "https://min-repo.com/3432733/"
-        },
-        {
-          "date": "2026-09-16",
-          "dow": "水",
-          "tier": "☆",
-          "total_diff": null,
-          "avg_games": 1480,
-          "report_url": "https://min-repo.com/3355854/"
-        },
-        {
-          "date": "2026-09-13",
-          "dow": "日",
-          "tier": "◯",
-          "total_diff": null,
-          "avg_games": 2687,
-          "report_url": "https://min-repo.com/3349921/"
-        },
-        {
-          "date": "2026-09-12",
-          "dow": "土",
-          "tier": "☆",
-          "total_diff": null,
-          "avg_games": 2672,
-          "report_url": "https://min-repo.com/3347983/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "7のつく日実績 2回（12/07(☆), 11/17(☆)）",
-        "旧イベ(1/7のつく日)実績 3回",
-        "直近30日で4回選出（☆◎3/◯1/▲0）",
-        "前回選出から3日経過"
-      ]
-    },
-    {
-      "machine_name": "チバリヨ2",
-      "category": "AT・その他",
-      "score": 63.0,
-      "rank": "A",
-      "components": {
-        "recent": 34.0,
-        "ending": 24.0,
-        "dow": 0.0,
-        "cycle": 5.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 8,
-        "hits_30d": 2,
-        "hits_90d": 7,
-        "star": 1,
-        "circle": 0,
-        "triangle": 7,
-        "same_ending_hits": 1,
-        "event_hits": 3,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-12-13",
-        "days_since_last": 4,
-        "avg_interval_days": 13.9
-      },
-      "recent_dates": [
-        {
-          "date": "2026-12-13",
+          "date": "2026-11-01",
           "dow": "日",
           "tier": "▲",
           "total_diff": null,
-          "avg_games": 2662,
-          "report_url": "https://min-repo.com/3527937/"
-        },
-        {
-          "date": "2026-11-16",
-          "dow": "月",
-          "tier": "▲",
-          "total_diff": 16600,
-          "avg_games": 2670,
-          "report_url": "https://min-repo.com/3475822/"
-        },
-        {
-          "date": "2026-11-08",
-          "dow": "日",
-          "tier": "▲",
-          "total_diff": null,
-          "avg_games": 2306,
-          "report_url": "https://min-repo.com/3460358/"
+          "avg_games": 4106,
+          "report_url": "https://min-repo.com/3446582/"
         },
         {
           "date": "2026-10-11",
@@ -2917,44 +4676,161 @@
           "report_url": "https://min-repo.com/3403530/"
         },
         {
-          "date": "2026-10-04",
+          "date": "2026-09-08",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": 82400,
+          "avg_games": 2173,
+          "report_url": "https://min-repo.com/3340005/"
+        },
+        {
+          "date": "2026-08-06",
+          "dow": "木",
+          "tier": "▲",
+          "total_diff": 28500,
+          "avg_games": 1392,
+          "report_url": "https://min-repo.com/3274091/"
+        },
+        {
+          "date": "2026-07-07",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": 31100,
+          "avg_games": 5344,
+          "report_url": "https://min-repo.com/3213395/"
+        },
+        {
+          "date": "2026-06-07",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 86500,
+          "avg_games": 4524,
+          "report_url": "https://min-repo.com/3152734/"
+        },
+        {
+          "date": "2026-04-06",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 3245,
+          "report_url": "https://min-repo.com/3026603/"
+        },
+        {
+          "date": "2026-03-22",
           "dow": "日",
           "tier": "▲",
           "total_diff": null,
-          "avg_games": 2506,
-          "report_url": "https://min-repo.com/3391758/"
-        },
-        {
-          "date": "2026-09-23",
-          "dow": "水",
-          "tier": "▲",
-          "total_diff": null,
-          "avg_games": 2466,
-          "report_url": "https://min-repo.com/3369783/"
-        },
-        {
-          "date": "2026-09-21",
-          "dow": "月",
-          "tier": "▲",
-          "total_diff": 65200,
-          "avg_games": 3381,
-          "report_url": "https://min-repo.com/3365803/"
-        },
-        {
-          "date": "2026-09-07",
-          "dow": "月",
-          "tier": "☆",
-          "total_diff": 10400,
-          "avg_games": 5156,
-          "report_url": "https://min-repo.com/3338147/"
+          "avg_games": 2758,
+          "report_url": "https://min-repo.com/2996241/"
         }
       ],
       "x_matched": false,
       "reasons": [
-        "7のつく日実績 1回（09/07(☆)）",
-        "旧イベ(1/7のつく日)実績 3回",
-        "直近30日で2回選出（☆◎0/◯0/▲2）",
-        "前回選出から4日経過"
+        "7のつく日実績 3回（07/07(▲), 06/07(▲), 02/27(☆)）",
+        "旧イベ(1/7のつく日)実績 8回",
+        "直近90日で2回選出（通算☆◎1/◯0/▲13）",
+        "木曜日の選出実績 2回",
+        "前回選出から46日ぶり（そろそろ狙い目）"
+      ]
+    },
+    {
+      "machine_name": "スマスロ 沖ドキ!DUO アンコール",
+      "category": "スマスロ",
+      "score": 64.8,
+      "rank": "A",
+      "components": {
+        "recent": 25.3,
+        "ending": 17.5,
+        "dow": 0.0,
+        "cycle": 8.0,
+        "x_hint": 14.0
+      },
+      "stats": {
+        "total_hits": 14,
+        "hits_30d": 0,
+        "hits_90d": 1,
+        "star": 2,
+        "circle": 1,
+        "triangle": 11,
+        "same_ending_hits": 0,
+        "event_hits": 5,
+        "same_dow_hits": 0,
+        "last_hit_date": "2026-10-31",
+        "days_since_last": 47,
+        "avg_interval_days": 23.9
+      },
+      "recent_dates": [
+        {
+          "date": "2026-10-31",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 68900,
+          "avg_games": 3442,
+          "report_url": "https://min-repo.com/3444505/"
+        },
+        {
+          "date": "2026-08-01",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 83800,
+          "avg_games": 3919,
+          "report_url": "https://min-repo.com/3264319/"
+        },
+        {
+          "date": "2026-06-08",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 3623,
+          "report_url": "https://min-repo.com/3154265/"
+        },
+        {
+          "date": "2026-05-05",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 4535,
+          "report_url": "https://min-repo.com/3085418/"
+        },
+        {
+          "date": "2026-05-04",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2649,
+          "report_url": "https://min-repo.com/3083407/"
+        },
+        {
+          "date": "2026-04-04",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": 152700,
+          "avg_games": 4727,
+          "report_url": "https://min-repo.com/3022794/"
+        },
+        {
+          "date": "2026-03-22",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2758,
+          "report_url": "https://min-repo.com/2996241/"
+        },
+        {
+          "date": "2026-03-20",
+          "dow": "金",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2604,
+          "report_url": "https://min-repo.com/2991960/"
+        }
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【考察X示唆】キーワード一致（沖ドキ・沖ドキBLACK・円島）",
+        "旧イベ(1/7のつく日)実績 5回",
+        "直近90日で1回選出（通算☆◎2/◯1/▲11）",
+        "前回選出から47日ぶり（そろそろ狙い目）"
       ]
     },
     {
@@ -3050,211 +4926,272 @@
       ]
     },
     {
-      "machine_name": "L東京喰種",
+      "machine_name": "スマスロ 東京リベンジャーズ",
       "category": "スマスロ",
-      "score": 60.9,
+      "score": 62.8,
       "rank": "A",
       "components": {
-        "recent": 7.4,
-        "ending": 13.0,
-        "dow": 4.5,
-        "cycle": 8.0,
-        "x_hint": 28.0
-      },
-      "stats": {
-        "total_hits": 2,
-        "hits_30d": 0,
-        "hits_90d": 2,
-        "star": 0,
-        "circle": 0,
-        "triangle": 2,
-        "same_ending_hits": 1,
-        "event_hits": 2,
-        "same_dow_hits": 1,
-        "last_hit_date": "2026-09-21",
-        "days_since_last": 87,
-        "avg_interval_days": 4.0
-      },
-      "recent_dates": [
-        {
-          "date": "2026-09-21",
-          "dow": "月",
-          "tier": "▲",
-          "total_diff": 65200,
-          "avg_games": 3381,
-          "report_url": "https://min-repo.com/3365803/"
-        },
-        {
-          "date": "2026-09-17",
-          "dow": "木",
-          "tier": "▲",
-          "total_diff": 59300,
-          "avg_games": 2933,
-          "report_url": "https://min-repo.com/3357985/"
-        }
-      ],
-      "x_matched": true,
-      "reasons": [
-        "【店長X示唆】キーワード一致（喰種・東京喰種）",
-        "7のつく日実績 1回（09/17(▲)）",
-        "旧イベ(1/7のつく日)実績 2回",
-        "直近90日で2回選出（通算☆◎0/◯0/▲2）",
-        "木曜日の選出実績 1回",
-        "前回選出から87日ぶり（そろそろ狙い目）"
-      ]
-    },
-    {
-      "machine_name": "スロット ワールドダイスター",
-      "category": "AT・その他",
-      "score": 60.0,
-      "rank": "A",
-      "components": {
-        "recent": 34.0,
-        "ending": 21.0,
-        "dow": 0.0,
-        "cycle": 5.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 3,
-        "hits_30d": 1,
-        "hits_90d": 1,
-        "star": 1,
-        "circle": 1,
-        "triangle": 1,
-        "same_ending_hits": 1,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-12-13",
-        "days_since_last": 4,
-        "avg_interval_days": 48.5
-      },
-      "recent_dates": [
-        {
-          "date": "2026-12-13",
-          "dow": "日",
-          "tier": "☆",
-          "total_diff": null,
-          "avg_games": 2662,
-          "report_url": "https://min-repo.com/3527937/"
-        },
-        {
-          "date": "2026-09-15",
-          "dow": "火",
-          "tier": "▲",
-          "total_diff": null,
-          "avg_games": 1836,
-          "report_url": "https://min-repo.com/3353882/"
-        },
-        {
-          "date": "2026-09-07",
-          "dow": "月",
-          "tier": "◯",
-          "total_diff": 10400,
-          "avg_games": 5156,
-          "report_url": "https://min-repo.com/3338147/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "7のつく日実績 1回（09/07(◯)）",
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近30日で1回選出（☆◎1/◯0/▲0）",
-        "前回選出から4日経過"
-      ]
-    },
-    {
-      "machine_name": "スマスロ スーパーブラックジャック",
-      "category": "スマスロ",
-      "score": 59.5,
-      "rank": "A",
-      "components": {
-        "recent": 34.0,
-        "ending": 0.0,
+        "recent": 13.3,
+        "ending": 24.0,
         "dow": 13.5,
         "cycle": 12.0,
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 2,
-        "hits_30d": 1,
-        "hits_90d": 2,
-        "star": 2,
+        "total_hits": 7,
+        "hits_30d": 0,
+        "hits_90d": 1,
+        "star": 1,
         "circle": 0,
-        "triangle": 0,
-        "same_ending_hits": 0,
-        "event_hits": 0,
+        "triangle": 6,
+        "same_ending_hits": 1,
+        "event_hits": 5,
         "same_dow_hits": 1,
-        "last_hit_date": "2026-11-26",
-        "days_since_last": 21,
-        "avg_interval_days": 31.0
+        "last_hit_date": "2026-11-01",
+        "days_since_last": 46,
+        "avg_interval_days": 49.7
       },
       "recent_dates": [
         {
-          "date": "2026-11-26",
-          "dow": "木",
-          "tier": "☆",
+          "date": "2026-11-01",
+          "dow": "日",
+          "tier": "▲",
           "total_diff": null,
-          "avg_games": 1142,
-          "report_url": "https://min-repo.com/3495290/"
+          "avg_games": 4106,
+          "report_url": "https://min-repo.com/3446582/"
         },
         {
-          "date": "2026-10-26",
+          "date": "2026-06-01",
           "dow": "月",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2954,
+          "report_url": "https://min-repo.com/3140064/"
+        },
+        {
+          "date": "2026-05-21",
+          "dow": "木",
           "tier": "☆",
-          "total_diff": 29200,
-          "avg_games": 2199,
-          "report_url": "https://min-repo.com/3434723/"
+          "total_diff": 44200,
+          "avg_games": 3194,
+          "report_url": "https://min-repo.com/3117979/"
+        },
+        {
+          "date": "2026-05-01",
+          "dow": "金",
+          "tier": "▲",
+          "total_diff": 84200,
+          "avg_games": 4017,
+          "report_url": "https://min-repo.com/3076770/"
+        },
+        {
+          "date": "2026-03-28",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 24500,
+          "avg_games": 2794,
+          "report_url": "https://min-repo.com/3008278/"
+        },
+        {
+          "date": "2026-02-22",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 9700,
+          "avg_games": 4187,
+          "report_url": "https://min-repo.com/2938577/"
+        },
+        {
+          "date": "2026-01-07",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": 75700,
+          "avg_games": 5149,
+          "report_url": "https://min-repo.com/2844188/"
         }
       ],
       "x_matched": false,
       "reasons": [
-        "直近30日で1回選出（☆◎1/◯0/▲0）",
+        "7のつく日実績 1回（01/07(▲)）",
+        "旧イベ(1/7のつく日)実績 5回",
+        "直近90日で1回選出（通算☆◎1/◯0/▲6）",
         "木曜日の選出実績 1回",
-        "平均投入周期(約31.0日)に合致（前回から21日経過）"
+        "平均投入周期(約49.7日)に合致（前回から46日経過）"
       ]
     },
     {
-      "machine_name": "マイジャグラーV",
-      "category": "ジャグラー",
-      "score": 58.4,
+      "machine_name": "末尾ゾロ目",
+      "category": "AT・その他",
+      "score": 61.4,
       "rank": "A",
       "components": {
-        "recent": 20.4,
-        "ending": 0.0,
+        "recent": 25.4,
+        "ending": 24.0,
         "dow": 0.0,
-        "cycle": 10.0,
-        "x_hint": 28.0
+        "cycle": 12.0,
+        "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 1,
-        "hits_30d": 1,
+        "total_hits": 8,
+        "hits_30d": 0,
         "hits_90d": 1,
-        "star": 0,
-        "circle": 1,
-        "triangle": 0,
-        "same_ending_hits": 0,
-        "event_hits": 0,
+        "star": 2,
+        "circle": 5,
+        "triangle": 1,
+        "same_ending_hits": 1,
+        "event_hits": 6,
         "same_dow_hits": 0,
-        "last_hit_date": "2026-11-28",
-        "days_since_last": 19,
-        "avg_interval_days": null
+        "last_hit_date": "2026-10-31",
+        "days_since_last": 47,
+        "avg_interval_days": 45.4
       },
       "recent_dates": [
         {
-          "date": "2026-11-28",
+          "date": "2026-10-31",
           "dow": "土",
           "tier": "◯",
-          "total_diff": null,
-          "avg_games": 2375,
-          "report_url": "https://min-repo.com/3499436/"
+          "total_diff": 68900,
+          "avg_games": 3442,
+          "report_url": "https://min-repo.com/3444505/"
+        },
+        {
+          "date": "2026-08-31",
+          "dow": "月",
+          "tier": "◯",
+          "total_diff": 54000,
+          "avg_games": 2641,
+          "report_url": "https://min-repo.com/3324327/"
+        },
+        {
+          "date": "2026-07-01",
+          "dow": "水",
+          "tier": "◎",
+          "total_diff": 23600,
+          "avg_games": 2809,
+          "report_url": "https://min-repo.com/3201203/"
+        },
+        {
+          "date": "2026-06-06",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": 15300,
+          "avg_games": 3474,
+          "report_url": "https://min-repo.com/3150369/"
+        },
+        {
+          "date": "2026-05-11",
+          "dow": "月",
+          "tier": "◯",
+          "total_diff": 59400,
+          "avg_games": 3778,
+          "report_url": "https://min-repo.com/3097493/"
+        },
+        {
+          "date": "2026-04-04",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": 152700,
+          "avg_games": 4727,
+          "report_url": "https://min-repo.com/3022794/"
+        },
+        {
+          "date": "2026-01-21",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": 126100,
+          "avg_games": 3521,
+          "report_url": "https://min-repo.com/2872884/"
+        },
+        {
+          "date": "2025-12-17",
+          "dow": "水",
+          "tier": "◯",
+          "total_diff": 111000,
+          "avg_games": 4878,
+          "report_url": "https://min-repo.com/2801433/"
         }
       ],
-      "x_matched": true,
+      "x_matched": false,
       "reasons": [
-        "【考察X示唆】キーワード一致（マイジャグⅤ・マイⅤ・Ⅴ/Ⅵ・マイジャグ）",
-        "直近30日で1回選出（☆◎0/◯1/▲0）",
-        "前回選出(11/28)から19日経過でローテ頃合い"
+        "7のつく日実績 1回（12/17(◯)）",
+        "旧イベ(1/7のつく日)実績 6回",
+        "直近90日で1回選出（通算☆◎2/◯5/▲1）",
+        "平均投入周期(約45.4日)に合致（前回から47日経過）"
+      ]
+    },
+    {
+      "machine_name": "Lスマスロ北斗の拳",
+      "category": "スマスロ",
+      "score": 56.7,
+      "rank": "A",
+      "components": {
+        "recent": 20.7,
+        "ending": 24.0,
+        "dow": 0.0,
+        "cycle": 12.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 5,
+        "hits_30d": 0,
+        "hits_90d": 1,
+        "star": 2,
+        "circle": 2,
+        "triangle": 1,
+        "same_ending_hits": 3,
+        "event_hits": 4,
+        "same_dow_hits": 0,
+        "last_hit_date": "2026-10-17",
+        "days_since_last": 61,
+        "avg_interval_days": 80.0
+      },
+      "recent_dates": [
+        {
+          "date": "2026-10-17",
+          "dow": "土",
+          "tier": "◎",
+          "total_diff": 89400,
+          "avg_games": 3896,
+          "report_url": "https://min-repo.com/3416798/"
+        },
+        {
+          "date": "2026-02-07",
+          "dow": "土",
+          "tier": "◯",
+          "total_diff": 7400,
+          "avg_games": 5383,
+          "report_url": "https://min-repo.com/2907597/"
+        },
+        {
+          "date": "2026-01-16",
+          "dow": "金",
+          "tier": "☆",
+          "total_diff": 30800,
+          "avg_games": 1980,
+          "report_url": "https://min-repo.com/2862791/"
+        },
+        {
+          "date": "2026-01-07",
+          "dow": "水",
+          "tier": "◯",
+          "total_diff": 75700,
+          "avg_games": 5149,
+          "report_url": "https://min-repo.com/2844188/"
+        },
+        {
+          "date": "2025-12-01",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 9600,
+          "avg_games": 4439,
+          "report_url": "https://min-repo.com/2769109/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 3回（10/17(◎), 02/07(◯), 01/07(◯)）",
+        "旧イベ(1/7のつく日)実績 4回",
+        "直近90日で1回選出（通算☆◎2/◯2/▲1）",
+        "平均投入周期(約80.0日)に合致（前回から61日経過）"
       ]
     },
     {
@@ -3351,258 +5288,288 @@
       ]
     },
     {
-      "machine_name": "L戦国乙女5 業火を穿つ宿焔の双刃",
+      "machine_name": "Lパチスロ革命機ヴァルヴレイヴ2",
       "category": "スマスロ",
-      "score": 51.9,
+      "score": 51.4,
       "rank": "B",
       "components": {
-        "recent": 13.9,
-        "ending": 0.0,
+        "recent": 17.4,
+        "ending": 24.0,
         "dow": 0.0,
         "cycle": 10.0,
-        "x_hint": 28.0
-      },
-      "stats": {
-        "total_hits": 2,
-        "hits_30d": 1,
-        "hits_90d": 2,
-        "star": 0,
-        "circle": 0,
-        "triangle": 2,
-        "same_ending_hits": 0,
-        "event_hits": 0,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-11-23",
-        "days_since_last": 24,
-        "avg_interval_days": 58.0
-      },
-      "recent_dates": [
-        {
-          "date": "2026-11-23",
-          "dow": "月",
-          "tier": "▲",
-          "total_diff": 23500,
-          "avg_games": 2672,
-          "report_url": "https://min-repo.com/3489322/"
-        },
-        {
-          "date": "2026-09-26",
-          "dow": "土",
-          "tier": "▲",
-          "total_diff": 26200,
-          "avg_games": 2533,
-          "report_url": "https://min-repo.com/3375845/"
-        }
-      ],
-      "x_matched": true,
-      "reasons": [
-        "【考察X示唆】キーワード一致（乙女・戦国乙女）",
-        "直近30日で1回選出（☆◎0/◯0/▲1）",
-        "前回選出(11/23)から24日経過でローテ頃合い"
-      ]
-    },
-    {
-      "machine_name": "いざ！番長",
-      "category": "AT・その他",
-      "score": 50.4,
-      "rank": "B",
-      "components": {
-        "recent": 27.4,
-        "ending": 18.0,
-        "dow": 0.0,
-        "cycle": 5.0,
         "x_hint": 0.0
       },
       "stats": {
         "total_hits": 7,
         "hits_30d": 1,
-        "hits_90d": 5,
+        "hits_90d": 1,
         "star": 0,
         "circle": 0,
         "triangle": 7,
+        "same_ending_hits": 2,
+        "event_hits": 6,
+        "same_dow_hits": 0,
+        "last_hit_date": "2026-12-07",
+        "days_since_last": 10,
+        "avg_interval_days": 59.3
+      },
+      "recent_dates": [
+        {
+          "date": "2026-12-07",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 29200,
+          "avg_games": 4675,
+          "report_url": "https://min-repo.com/3516730/"
+        },
+        {
+          "date": "2026-09-07",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 10400,
+          "avg_games": 5156,
+          "report_url": "https://min-repo.com/3338147/"
+        },
+        {
+          "date": "2026-08-01",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 83800,
+          "avg_games": 3919,
+          "report_url": "https://min-repo.com/3264319/"
+        },
+        {
+          "date": "2026-07-11",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": 141600,
+          "avg_games": 4738,
+          "report_url": "https://min-repo.com/3221436/"
+        },
+        {
+          "date": "2026-05-31",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 84900,
+          "avg_games": 3941,
+          "report_url": "https://min-repo.com/3138178/"
+        },
+        {
+          "date": "2026-02-01",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 108900,
+          "avg_games": 4961,
+          "report_url": "https://min-repo.com/2895870/"
+        },
+        {
+          "date": "2025-12-16",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": 12300,
+          "avg_games": 2121,
+          "report_url": "https://min-repo.com/2799349/"
+        }
+      ],
+      "x_matched": false,
+      "reasons": [
+        "7のつく日実績 2回（12/07(▲), 09/07(▲)）",
+        "旧イベ(1/7のつく日)実績 6回",
+        "直近30日で1回選出（☆◎0/◯0/▲1）",
+        "前回選出(12/07)から10日経過でローテ頃合い"
+      ]
+    },
+    {
+      "machine_name": "ハイビリターン-30",
+      "category": "AT・その他",
+      "score": 51.2,
+      "rank": "B",
+      "components": {
+        "recent": 19.2,
+        "ending": 24.0,
+        "dow": 0.0,
+        "cycle": 8.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 7,
+        "hits_30d": 0,
+        "hits_90d": 0,
+        "star": 4,
+        "circle": 1,
+        "triangle": 2,
         "same_ending_hits": 1,
         "event_hits": 4,
         "same_dow_hits": 0,
-        "last_hit_date": "2026-12-12",
-        "days_since_last": 5,
-        "avg_interval_days": 16.2
+        "last_hit_date": "2026-09-11",
+        "days_since_last": 97,
+        "avg_interval_days": 37.2
       },
       "recent_dates": [
         {
-          "date": "2026-12-12",
-          "dow": "土",
+          "date": "2026-09-11",
+          "dow": "金",
+          "tier": "☆",
+          "total_diff": 45800,
+          "avg_games": 2982,
+          "report_url": "https://min-repo.com/3345823/"
+        },
+        {
+          "date": "2026-07-27",
+          "dow": "月",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 4463,
+          "report_url": "https://min-repo.com/3254168/"
+        },
+        {
+          "date": "2026-06-08",
+          "dow": "月",
           "tier": "▲",
           "total_diff": null,
-          "avg_games": 2782,
-          "report_url": "https://min-repo.com/3526323/"
+          "avg_games": 3623,
+          "report_url": "https://min-repo.com/3154265/"
         },
         {
-          "date": "2026-11-11",
-          "dow": "水",
-          "tier": "▲",
-          "total_diff": 84400,
-          "avg_games": 3409,
-          "report_url": "https://min-repo.com/3466162/"
+          "date": "2026-05-03",
+          "dow": "日",
+          "tier": "☆",
+          "total_diff": null,
+          "avg_games": 2790,
+          "report_url": "https://min-repo.com/3080918/"
         },
         {
-          "date": "2026-11-07",
-          "dow": "土",
-          "tier": "▲",
-          "total_diff": 32200,
-          "avg_games": 3957,
-          "report_url": "https://min-repo.com/3458300/"
-        },
-        {
-          "date": "2026-11-01",
+          "date": "2026-04-05",
           "dow": "日",
           "tier": "▲",
           "total_diff": null,
-          "avg_games": 4106,
-          "report_url": "https://min-repo.com/3446582/"
+          "avg_games": 2882,
+          "report_url": "https://min-repo.com/3024547/"
         },
         {
-          "date": "2026-10-31",
-          "dow": "土",
-          "tier": "▲",
-          "total_diff": 68900,
-          "avg_games": 3442,
-          "report_url": "https://min-repo.com/3444505/"
-        },
-        {
-          "date": "2026-09-09",
-          "dow": "水",
-          "tier": "▲",
-          "total_diff": 93300,
-          "avg_games": 2910,
-          "report_url": "https://min-repo.com/3341919/"
-        },
-        {
-          "date": "2026-09-06",
+          "date": "2026-02-01",
           "dow": "日",
-          "tier": "▲",
+          "tier": "◯",
+          "total_diff": 108900,
+          "avg_games": 4961,
+          "report_url": "https://min-repo.com/2895870/"
+        },
+        {
+          "date": "2026-01-31",
+          "dow": "土",
+          "tier": "☆",
           "total_diff": null,
-          "avg_games": 2494,
-          "report_url": "https://min-repo.com/3336158/"
+          "avg_games": 4417,
+          "report_url": "https://min-repo.com/2893884/"
         }
       ],
       "x_matched": false,
       "reasons": [
-        "7のつく日実績 1回（11/07(▲)）",
+        "7のつく日実績 1回（07/27(☆)）",
         "旧イベ(1/7のつく日)実績 4回",
-        "直近30日で1回選出（☆◎0/◯0/▲1）",
-        "前回選出から5日経過"
+        "通算7回選出（☆◎4/◯1/▲2）",
+        "前回選出から97日ぶり（そろそろ狙い目）"
       ]
     },
     {
-      "machine_name": "スマスロ ミリオンゴッド-神々の軌跡-",
+      "machine_name": "スマスロ スーパーリオエース2",
       "category": "スマスロ",
-      "score": 49.4,
+      "score": 50.3,
       "rank": "B",
       "components": {
-        "recent": 13.9,
+        "recent": 16.8,
         "ending": 21.0,
         "dow": 4.5,
-        "cycle": 10.0,
+        "cycle": 8.0,
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 2,
-        "hits_30d": 1,
-        "hits_90d": 2,
-        "star": 0,
+        "total_hits": 8,
+        "hits_30d": 0,
+        "hits_90d": 0,
+        "star": 3,
         "circle": 0,
-        "triangle": 2,
+        "triangle": 5,
         "same_ending_hits": 2,
         "event_hits": 2,
         "same_dow_hits": 1,
-        "last_hit_date": "2026-11-17",
-        "days_since_last": 30,
-        "avg_interval_days": 61.0
+        "last_hit_date": "2026-08-26",
+        "days_since_last": 113,
+        "avg_interval_days": 14.4
       },
       "recent_dates": [
         {
-          "date": "2026-11-17",
-          "dow": "火",
+          "date": "2026-08-26",
+          "dow": "水",
           "tier": "▲",
-          "total_diff": 71500,
-          "avg_games": 2925,
-          "report_url": "https://min-repo.com/3477651/"
+          "total_diff": 10300,
+          "avg_games": 1364,
+          "report_url": "https://min-repo.com/3314244/"
         },
         {
-          "date": "2026-09-17",
-          "dow": "木",
-          "tier": "▲",
-          "total_diff": 59300,
-          "avg_games": 2933,
-          "report_url": "https://min-repo.com/3357985/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "7のつく日実績 2回（11/17(▲), 09/17(▲)）",
-        "旧イベ(1/7のつく日)実績 2回",
-        "直近30日で1回選出（☆◎0/◯0/▲1）",
-        "木曜日の選出実績 1回",
-        "前回選出(11/17)から30日経過でローテ頃合い"
-      ]
-    },
-    {
-      "machine_name": "クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver.",
-      "category": "AT・その他",
-      "score": 47.0,
-      "rank": "B",
-      "components": {
-        "recent": 25.0,
-        "ending": 10.0,
-        "dow": 0.0,
-        "cycle": 12.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 3,
-        "hits_30d": 1,
-        "hits_90d": 3,
-        "star": 1,
-        "circle": 0,
-        "triangle": 2,
-        "same_ending_hits": 0,
-        "event_hits": 2,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-11-15",
-        "days_since_last": 32,
-        "avg_interval_days": 27.5
-      },
-      "recent_dates": [
-        {
-          "date": "2026-11-15",
-          "dow": "日",
-          "tier": "▲",
-          "total_diff": null,
-          "avg_games": 2387,
-          "report_url": "https://min-repo.com/3473580/"
-        },
-        {
-          "date": "2026-10-31",
+          "date": "2026-08-08",
           "dow": "土",
           "tier": "☆",
-          "total_diff": 68900,
-          "avg_games": 3442,
-          "report_url": "https://min-repo.com/3444505/"
+          "total_diff": 77300,
+          "avg_games": 3624,
+          "report_url": "https://min-repo.com/3278041/"
         },
         {
-          "date": "2026-09-21",
+          "date": "2026-07-06",
           "dow": "月",
           "tier": "▲",
-          "total_diff": 65200,
-          "avg_games": 3381,
-          "report_url": "https://min-repo.com/3365803/"
+          "total_diff": 1000,
+          "avg_games": 2867,
+          "report_url": "https://min-repo.com/3211269/"
+        },
+        {
+          "date": "2026-07-02",
+          "dow": "木",
+          "tier": "▲",
+          "total_diff": 10600,
+          "avg_games": 1770,
+          "report_url": "https://min-repo.com/3203200/"
+        },
+        {
+          "date": "2026-06-27",
+          "dow": "土",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 4415,
+          "report_url": "https://min-repo.com/3193144/"
+        },
+        {
+          "date": "2026-06-06",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": 15300,
+          "avg_games": 3474,
+          "report_url": "https://min-repo.com/3150369/"
+        },
+        {
+          "date": "2026-06-02",
+          "dow": "火",
+          "tier": "☆",
+          "total_diff": 36400,
+          "avg_games": 1582,
+          "report_url": "https://min-repo.com/3142264/"
+        },
+        {
+          "date": "2026-05-17",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 7100,
+          "avg_games": 4451,
+          "report_url": "https://min-repo.com/3109608/"
         }
       ],
       "x_matched": false,
       "reasons": [
+        "7のつく日実績 2回（06/27(▲), 05/17(▲)）",
         "旧イベ(1/7のつく日)実績 2回",
-        "直近30日で1回選出（☆◎0/◯0/▲1）",
-        "平均投入周期(約27.5日)に合致（前回から32日経過）"
+        "通算8回選出（☆◎3/◯0/▲5）",
+        "木曜日の選出実績 1回",
+        "前回選出から113日ぶり（そろそろ狙い目）"
       ]
     },
     {
@@ -3674,191 +5641,193 @@
       ]
     },
     {
-      "machine_name": "LBパチスロ ヱヴァンゲリヲン～約束の扉～",
+      "machine_name": "スマスロ北斗の拳 転生の章2",
       "category": "スマスロ",
-      "score": 44.0,
+      "score": 43.5,
       "rank": "B",
       "components": {
-        "recent": 34.0,
-        "ending": 0.0,
-        "dow": 0.0,
-        "cycle": 10.0,
+        "recent": 14.5,
+        "ending": 12.5,
+        "dow": 4.5,
+        "cycle": 12.0,
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 3,
-        "hits_30d": 1,
-        "hits_90d": 3,
-        "star": 1,
-        "circle": 2,
-        "triangle": 0,
-        "same_ending_hits": 0,
-        "event_hits": 0,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-12-04",
-        "days_since_last": 13,
-        "avg_interval_days": 26.0
-      },
-      "recent_dates": [
-        {
-          "date": "2026-12-04",
-          "dow": "金",
-          "tier": "◯",
-          "total_diff": null,
-          "avg_games": 1511,
-          "report_url": "https://min-repo.com/3510855/"
-        },
-        {
-          "date": "2026-10-30",
-          "dow": "金",
-          "tier": "☆",
-          "total_diff": 23400,
-          "avg_games": 1455,
-          "report_url": "https://min-repo.com/3442210/"
-        },
-        {
-          "date": "2026-10-13",
-          "dow": "火",
-          "tier": "◯",
-          "total_diff": null,
-          "avg_games": 1546,
-          "report_url": "https://min-repo.com/3408847/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "直近30日で1回選出（☆◎0/◯1/▲0）",
-        "前回選出(12/04)から13日経過でローテ頃合い"
-      ]
-    },
-    {
-      "machine_name": "スマスロケロット5BT",
-      "category": "スマスロ",
-      "score": 44.0,
-      "rank": "B",
-      "components": {
-        "recent": 34.0,
-        "ending": 0.0,
-        "dow": 0.0,
-        "cycle": 10.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 2,
-        "hits_30d": 1,
-        "hits_90d": 2,
-        "star": 1,
-        "circle": 1,
-        "triangle": 0,
-        "same_ending_hits": 0,
-        "event_hits": 0,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-12-06",
-        "days_since_last": 11,
-        "avg_interval_days": 71.0
-      },
-      "recent_dates": [
-        {
-          "date": "2026-12-06",
-          "dow": "日",
-          "tier": "☆",
-          "total_diff": 12300,
-          "avg_games": 2177,
-          "report_url": "https://min-repo.com/3514834/"
-        },
-        {
-          "date": "2026-09-26",
-          "dow": "土",
-          "tier": "◯",
-          "total_diff": 26200,
-          "avg_games": 2533,
-          "report_url": "https://min-repo.com/3375845/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "直近30日で1回選出（☆◎1/◯0/▲0）",
-        "前回選出(12/06)から11日経過でローテ頃合い"
-      ]
-    },
-    {
-      "machine_name": "Lスマスロ北斗の拳",
-      "category": "スマスロ",
-      "score": 43.1,
-      "rank": "B",
-      "components": {
-        "recent": 11.1,
-        "ending": 24.0,
-        "dow": 0.0,
-        "cycle": 8.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 1,
+        "total_hits": 10,
         "hits_30d": 0,
         "hits_90d": 1,
-        "star": 1,
+        "star": 0,
         "circle": 0,
-        "triangle": 0,
-        "same_ending_hits": 1,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-10-17",
-        "days_since_last": 61,
-        "avg_interval_days": null
+        "triangle": 10,
+        "same_ending_hits": 0,
+        "event_hits": 5,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-11-11",
+        "days_since_last": 36,
+        "avg_interval_days": 27.6
       },
       "recent_dates": [
         {
-          "date": "2026-10-17",
+          "date": "2026-11-11",
+          "dow": "水",
+          "tier": "▲",
+          "total_diff": 84400,
+          "avg_games": 3409,
+          "report_url": "https://min-repo.com/3466162/"
+        },
+        {
+          "date": "2026-08-01",
           "dow": "土",
-          "tier": "◎",
-          "total_diff": 89400,
-          "avg_games": 3896,
-          "report_url": "https://min-repo.com/3416798/"
+          "tier": "▲",
+          "total_diff": 83800,
+          "avg_games": 3919,
+          "report_url": "https://min-repo.com/3264319/"
+        },
+        {
+          "date": "2026-06-11",
+          "dow": "木",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2550,
+          "report_url": "https://min-repo.com/3160372/"
+        },
+        {
+          "date": "2026-05-10",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 129000,
+          "avg_games": 2941,
+          "report_url": "https://min-repo.com/3095498/"
+        },
+        {
+          "date": "2026-05-01",
+          "dow": "金",
+          "tier": "▲",
+          "total_diff": 84200,
+          "avg_games": 4017,
+          "report_url": "https://min-repo.com/3076770/"
+        },
+        {
+          "date": "2026-04-24",
+          "dow": "金",
+          "tier": "▲",
+          "total_diff": 84500,
+          "avg_games": 1922,
+          "report_url": "https://min-repo.com/3062815/"
+        },
+        {
+          "date": "2026-04-21",
+          "dow": "火",
+          "tier": "▲",
+          "total_diff": 36300,
+          "avg_games": 3187,
+          "report_url": "https://min-repo.com/3056669/"
+        },
+        {
+          "date": "2026-04-12",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": 61600,
+          "avg_games": 2820,
+          "report_url": "https://min-repo.com/3038788/"
         }
       ],
       "x_matched": false,
       "reasons": [
-        "7のつく日実績 1回（10/17(◎)）",
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近90日で1回選出（通算☆◎1/◯0/▲0）",
-        "前回選出から61日ぶり（そろそろ狙い目）"
+        "旧イベ(1/7のつく日)実績 5回",
+        "直近90日で1回選出（通算☆◎0/◯0/▲10）",
+        "木曜日の選出実績 1回",
+        "平均投入周期(約27.6日)に合致（前回から36日経過）"
       ]
     },
     {
-      "machine_name": "Lパチスロ革命機ヴァルヴレイヴ2",
-      "category": "スマスロ",
-      "score": 42.4,
+      "machine_name": "沖ドキ！BLACK",
+      "category": "AT・その他",
+      "score": 41.9,
       "rank": "B",
       "components": {
-        "recent": 11.4,
-        "ending": 21.0,
-        "dow": 0.0,
-        "cycle": 10.0,
-        "x_hint": 0.0
+        "recent": 4.9,
+        "ending": 10.5,
+        "dow": 4.5,
+        "cycle": 8.0,
+        "x_hint": 14.0
       },
       "stats": {
         "total_hits": 2,
-        "hits_30d": 1,
+        "hits_30d": 0,
         "hits_90d": 1,
         "star": 0,
         "circle": 0,
         "triangle": 2,
-        "same_ending_hits": 2,
-        "event_hits": 2,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-12-07",
-        "days_since_last": 10,
-        "avg_interval_days": 91.0
+        "same_ending_hits": 1,
+        "event_hits": 1,
+        "same_dow_hits": 1,
+        "last_hit_date": "2026-09-20",
+        "days_since_last": 88,
+        "avg_interval_days": 136.0
       },
       "recent_dates": [
         {
-          "date": "2026-12-07",
-          "dow": "月",
+          "date": "2026-09-20",
+          "dow": "日",
           "tier": "▲",
-          "total_diff": 29200,
-          "avg_games": 4675,
-          "report_url": "https://min-repo.com/3516730/"
+          "total_diff": null,
+          "avg_games": 2462,
+          "report_url": "https://min-repo.com/3363810/"
+        },
+        {
+          "date": "2026-05-07",
+          "dow": "木",
+          "tier": "▲",
+          "total_diff": 28200,
+          "avg_games": 3236,
+          "report_url": "https://min-repo.com/3089343/"
+        }
+      ],
+      "x_matched": true,
+      "reasons": [
+        "【考察X示唆】キーワード一致（沖ドキ・沖ドキBLACK・円島）",
+        "7のつく日実績 1回（05/07(▲)）",
+        "旧イベ(1/7のつく日)実績 1回",
+        "直近90日で1回選出（通算☆◎0/◯0/▲2）",
+        "木曜日の選出実績 1回",
+        "前回選出から88日ぶり（そろそろ狙い目）"
+      ]
+    },
+    {
+      "machine_name": "スマスロ とある魔術の禁書目録2",
+      "category": "スマスロ",
+      "score": 39.6,
+      "rank": "B",
+      "components": {
+        "recent": 12.1,
+        "ending": 10.5,
+        "dow": 9.0,
+        "cycle": 8.0,
+        "x_hint": 0.0
+      },
+      "stats": {
+        "total_hits": 6,
+        "hits_30d": 0,
+        "hits_90d": 1,
+        "star": 1,
+        "circle": 0,
+        "triangle": 5,
+        "same_ending_hits": 1,
+        "event_hits": 1,
+        "same_dow_hits": 2,
+        "last_hit_date": "2026-10-04",
+        "days_since_last": 74,
+        "avg_interval_days": 11.0
+      },
+      "recent_dates": [
+        {
+          "date": "2026-10-04",
+          "dow": "日",
+          "tier": "▲",
+          "total_diff": null,
+          "avg_games": 2506,
+          "report_url": "https://min-repo.com/3391758/"
         },
         {
           "date": "2026-09-07",
@@ -3867,14 +5836,47 @@
           "total_diff": 10400,
           "avg_games": 5156,
           "report_url": "https://min-repo.com/3338147/"
+        },
+        {
+          "date": "2026-09-03",
+          "dow": "木",
+          "tier": "▲",
+          "total_diff": 4200,
+          "avg_games": 2076,
+          "report_url": "https://min-repo.com/3330172/"
+        },
+        {
+          "date": "2026-08-20",
+          "dow": "木",
+          "tier": "▲",
+          "total_diff": 51100,
+          "avg_games": 1227,
+          "report_url": "https://min-repo.com/3302128/"
+        },
+        {
+          "date": "2026-08-15",
+          "dow": "土",
+          "tier": "☆",
+          "total_diff": 53200,
+          "avg_games": 2715,
+          "report_url": "https://min-repo.com/3292132/"
+        },
+        {
+          "date": "2026-08-10",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 18300,
+          "avg_games": 2310,
+          "report_url": "https://min-repo.com/3282090/"
         }
       ],
       "x_matched": false,
       "reasons": [
-        "7のつく日実績 2回（12/07(▲), 09/07(▲)）",
-        "旧イベ(1/7のつく日)実績 2回",
-        "直近30日で1回選出（☆◎0/◯0/▲1）",
-        "前回選出(12/07)から10日経過でローテ頃合い"
+        "7のつく日実績 1回（09/07(▲)）",
+        "旧イベ(1/7のつく日)実績 1回",
+        "直近90日で1回選出（通算☆◎1/◯0/▲5）",
+        "木曜日の選出実績 2回",
+        "前回選出から74日ぶり（そろそろ狙い目）"
       ]
     },
     {
@@ -4055,177 +6057,6 @@
       ]
     },
     {
-      "machine_name": "バーサスリヴァイズ",
-      "category": "Aタイプ・ノーマル",
-      "score": 35.8,
-      "rank": "C",
-      "components": {
-        "recent": 21.3,
-        "ending": 0.0,
-        "dow": 4.5,
-        "cycle": 10.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 2,
-        "hits_30d": 1,
-        "hits_90d": 2,
-        "star": 1,
-        "circle": 0,
-        "triangle": 1,
-        "same_ending_hits": 0,
-        "event_hits": 0,
-        "same_dow_hits": 1,
-        "last_hit_date": "2026-12-03",
-        "days_since_last": 14,
-        "avg_interval_days": 38.0
-      },
-      "recent_dates": [
-        {
-          "date": "2026-12-03",
-          "dow": "木",
-          "tier": "▲",
-          "total_diff": null,
-          "avg_games": 1738,
-          "report_url": "https://min-repo.com/3508857/"
-        },
-        {
-          "date": "2026-10-26",
-          "dow": "月",
-          "tier": "☆",
-          "total_diff": 29200,
-          "avg_games": 2199,
-          "report_url": "https://min-repo.com/3434723/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "直近30日で1回選出（☆◎0/◯0/▲1）",
-        "木曜日の選出実績 1回",
-        "前回選出(12/03)から14日経過でローテ頃合い"
-      ]
-    },
-    {
-      "machine_name": "スマスロ化物語",
-      "category": "スマスロ",
-      "score": 34.4,
-      "rank": "C",
-      "components": {
-        "recent": 13.9,
-        "ending": 10.5,
-        "dow": 0.0,
-        "cycle": 10.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 2,
-        "hits_30d": 1,
-        "hits_90d": 2,
-        "star": 0,
-        "circle": 0,
-        "triangle": 2,
-        "same_ending_hits": 1,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-11-16",
-        "days_since_last": 31,
-        "avg_interval_days": 50.0
-      },
-      "recent_dates": [
-        {
-          "date": "2026-11-16",
-          "dow": "月",
-          "tier": "▲",
-          "total_diff": 16600,
-          "avg_games": 2670,
-          "report_url": "https://min-repo.com/3475822/"
-        },
-        {
-          "date": "2026-09-27",
-          "dow": "日",
-          "tier": "▲",
-          "total_diff": null,
-          "avg_games": 4195,
-          "report_url": "https://min-repo.com/3377810/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "7のつく日実績 1回（09/27(▲)）",
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近30日で1回選出（☆◎0/◯0/▲1）",
-        "前回選出(11/16)から31日経過でローテ頃合い"
-      ]
-    },
-    {
-      "machine_name": "スマスロ モンスターハンターライズ",
-      "category": "スマスロ",
-      "score": 30.7,
-      "rank": "C",
-      "components": {
-        "recent": 12.2,
-        "ending": 10.5,
-        "dow": 0.0,
-        "cycle": 8.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 4,
-        "hits_30d": 0,
-        "hits_90d": 2,
-        "star": 1,
-        "circle": 0,
-        "triangle": 3,
-        "same_ending_hits": 1,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-10-17",
-        "days_since_last": 61,
-        "avg_interval_days": 14.0
-      },
-      "recent_dates": [
-        {
-          "date": "2026-10-17",
-          "dow": "土",
-          "tier": "▲",
-          "total_diff": 89400,
-          "avg_games": 3896,
-          "report_url": "https://min-repo.com/3416798/"
-        },
-        {
-          "date": "2026-10-06",
-          "dow": "火",
-          "tier": "▲",
-          "total_diff": 46600,
-          "avg_games": 1381,
-          "report_url": "https://min-repo.com/3395363/"
-        },
-        {
-          "date": "2026-09-06",
-          "dow": "日",
-          "tier": "☆",
-          "total_diff": null,
-          "avg_games": 2494,
-          "report_url": "https://min-repo.com/3336158/"
-        },
-        {
-          "date": "2026-09-05",
-          "dow": "土",
-          "tier": "▲",
-          "total_diff": 66800,
-          "avg_games": 2671,
-          "report_url": "https://min-repo.com/3334160/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "7のつく日実績 1回（10/17(▲)）",
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近90日で2回選出（通算☆◎1/◯0/▲3）",
-        "前回選出から61日ぶり（そろそろ狙い目）"
-      ]
-    },
-    {
       "machine_name": "スロットVivy-Fluorite Eye’s Song-",
       "category": "AT・その他",
       "score": 30.2,
@@ -4273,111 +6104,6 @@
       "reasons": [
         "直近90日で2回選出（通算☆◎2/◯0/▲0）",
         "前回選出から37日ぶり（そろそろ狙い目）"
-      ]
-    },
-    {
-      "machine_name": "スマスロ とある魔術の禁書目録2",
-      "category": "スマスロ",
-      "score": 29.1,
-      "rank": "C",
-      "components": {
-        "recent": 6.1,
-        "ending": 10.5,
-        "dow": 4.5,
-        "cycle": 8.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 3,
-        "hits_30d": 0,
-        "hits_90d": 1,
-        "star": 0,
-        "circle": 0,
-        "triangle": 3,
-        "same_ending_hits": 1,
-        "event_hits": 1,
-        "same_dow_hits": 1,
-        "last_hit_date": "2026-10-04",
-        "days_since_last": 74,
-        "avg_interval_days": 15.5
-      },
-      "recent_dates": [
-        {
-          "date": "2026-10-04",
-          "dow": "日",
-          "tier": "▲",
-          "total_diff": null,
-          "avg_games": 2506,
-          "report_url": "https://min-repo.com/3391758/"
-        },
-        {
-          "date": "2026-09-07",
-          "dow": "月",
-          "tier": "▲",
-          "total_diff": 10400,
-          "avg_games": 5156,
-          "report_url": "https://min-repo.com/3338147/"
-        },
-        {
-          "date": "2026-09-03",
-          "dow": "木",
-          "tier": "▲",
-          "total_diff": 4200,
-          "avg_games": 2076,
-          "report_url": "https://min-repo.com/3330172/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "7のつく日実績 1回（09/07(▲)）",
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近90日で1回選出（通算☆◎0/◯0/▲3）",
-        "木曜日の選出実績 1回",
-        "前回選出から74日ぶり（そろそろ狙い目）"
-      ]
-    },
-    {
-      "machine_name": "スマスロ 沖ドキ!DUO アンコール",
-      "category": "スマスロ",
-      "score": 28.2,
-      "rank": "C",
-      "components": {
-        "recent": 3.7,
-        "ending": 2.5,
-        "dow": 0.0,
-        "cycle": 8.0,
-        "x_hint": 14.0
-      },
-      "stats": {
-        "total_hits": 1,
-        "hits_30d": 0,
-        "hits_90d": 1,
-        "star": 0,
-        "circle": 0,
-        "triangle": 1,
-        "same_ending_hits": 0,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-10-31",
-        "days_since_last": 47,
-        "avg_interval_days": null
-      },
-      "recent_dates": [
-        {
-          "date": "2026-10-31",
-          "dow": "土",
-          "tier": "▲",
-          "total_diff": 68900,
-          "avg_games": 3442,
-          "report_url": "https://min-repo.com/3444505/"
-        }
-      ],
-      "x_matched": true,
-      "reasons": [
-        "【考察X示唆】キーワード一致（沖ドキ・沖ドキBLACK・円島）",
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近90日で1回選出（通算☆◎0/◯0/▲1）",
-        "前回選出から47日ぶり（そろそろ狙い目）"
       ]
     },
     {
@@ -4491,105 +6217,78 @@
       ]
     },
     {
-      "machine_name": "沖ドキ！BLACK",
-      "category": "AT・その他",
-      "score": 25.7,
-      "rank": "C",
-      "components": {
-        "recent": 3.7,
-        "ending": 0.0,
-        "dow": 0.0,
-        "cycle": 8.0,
-        "x_hint": 14.0
-      },
-      "stats": {
-        "total_hits": 1,
-        "hits_30d": 0,
-        "hits_90d": 1,
-        "star": 0,
-        "circle": 0,
-        "triangle": 1,
-        "same_ending_hits": 0,
-        "event_hits": 0,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-09-20",
-        "days_since_last": 88,
-        "avg_interval_days": null
-      },
-      "recent_dates": [
-        {
-          "date": "2026-09-20",
-          "dow": "日",
-          "tier": "▲",
-          "total_diff": null,
-          "avg_games": 2462,
-          "report_url": "https://min-repo.com/3363810/"
-        }
-      ],
-      "x_matched": true,
-      "reasons": [
-        "【考察X示唆】キーワード一致（沖ドキ・沖ドキBLACK・円島）",
-        "直近90日で1回選出（通算☆◎0/◯0/▲1）",
-        "前回選出から88日ぶり（そろそろ狙い目）"
-      ]
-    },
-    {
-      "machine_name": "スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION",
+      "machine_name": "スマスロモンキーターンV",
       "category": "スマスロ",
-      "score": 25.6,
+      "score": 25.5,
       "rank": "C",
       "components": {
-        "recent": 8.6,
+        "recent": 8.5,
         "ending": 5.0,
         "dow": 0.0,
         "cycle": 12.0,
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 3,
+        "total_hits": 5,
         "hits_30d": 0,
-        "hits_90d": 2,
+        "hits_90d": 1,
         "star": 0,
         "circle": 0,
-        "triangle": 3,
+        "triangle": 5,
         "same_ending_hits": 0,
         "event_hits": 2,
         "same_dow_hits": 0,
-        "last_hit_date": "2026-11-01",
-        "days_since_last": 46,
-        "avg_interval_days": 27.0
+        "last_hit_date": "2026-09-21",
+        "days_since_last": 87,
+        "avg_interval_days": 66.5
       },
       "recent_dates": [
         {
-          "date": "2026-11-01",
-          "dow": "日",
+          "date": "2026-09-21",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 65200,
+          "avg_games": 3381,
+          "report_url": "https://min-repo.com/3365803/"
+        },
+        {
+          "date": "2026-08-31",
+          "dow": "月",
+          "tier": "▲",
+          "total_diff": 54000,
+          "avg_games": 2641,
+          "report_url": "https://min-repo.com/3324327/"
+        },
+        {
+          "date": "2026-08-14",
+          "dow": "金",
           "tier": "▲",
           "total_diff": null,
-          "avg_games": 4106,
-          "report_url": "https://min-repo.com/3446582/"
+          "avg_games": 2404,
+          "report_url": "https://min-repo.com/3290217/"
         },
         {
-          "date": "2026-10-11",
-          "dow": "日",
+          "date": "2026-04-04",
+          "dow": "土",
           "tier": "▲",
-          "total_diff": 32600,
-          "avg_games": 3719,
-          "report_url": "https://min-repo.com/3403530/"
+          "total_diff": 152700,
+          "avg_games": 4727,
+          "report_url": "https://min-repo.com/3022794/"
         },
         {
-          "date": "2026-09-08",
-          "dow": "火",
+          "date": "2025-12-29",
+          "dow": "月",
           "tier": "▲",
-          "total_diff": 82400,
-          "avg_games": 2173,
-          "report_url": "https://min-repo.com/3340005/"
+          "total_diff": 162100,
+          "avg_games": 5844,
+          "report_url": "https://min-repo.com/2826056/"
         }
       ],
       "x_matched": false,
       "reasons": [
         "旧イベ(1/7のつく日)実績 2回",
-        "直近90日で2回選出（通算☆◎0/◯0/▲3）",
-        "平均投入周期(約27.0日)に合致（前回から46日経過）"
+        "直近90日で1回選出（通算☆◎0/◯0/▲5）",
+        "平均投入周期(約66.5日)に合致（前回から87日経過）"
       ]
     },
     {
@@ -4695,303 +6394,70 @@
       ]
     },
     {
-      "machine_name": "末尾ゾロ目",
-      "category": "AT・その他",
-      "score": 20.4,
-      "rank": "C",
-      "components": {
-        "recent": 7.4,
-        "ending": 5.0,
-        "dow": 0.0,
-        "cycle": 8.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 1,
-        "hits_30d": 0,
-        "hits_90d": 1,
-        "star": 0,
-        "circle": 1,
-        "triangle": 0,
-        "same_ending_hits": 0,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-10-31",
-        "days_since_last": 47,
-        "avg_interval_days": null
-      },
-      "recent_dates": [
-        {
-          "date": "2026-10-31",
-          "dow": "土",
-          "tier": "◯",
-          "total_diff": 68900,
-          "avg_games": 3442,
-          "report_url": "https://min-repo.com/3444505/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近90日で1回選出（通算☆◎0/◯1/▲0）",
-        "前回選出から47日ぶり（そろそろ狙い目）"
-      ]
-    },
-    {
-      "machine_name": "ハイビリターン-30",
-      "category": "AT・その他",
-      "score": 19.1,
-      "rank": "C",
-      "components": {
-        "recent": 3.6,
-        "ending": 7.5,
-        "dow": 0.0,
-        "cycle": 8.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 1,
-        "hits_30d": 0,
-        "hits_90d": 0,
-        "star": 1,
-        "circle": 0,
-        "triangle": 0,
-        "same_ending_hits": 0,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-09-11",
-        "days_since_last": 97,
-        "avg_interval_days": null
-      },
-      "recent_dates": [
-        {
-          "date": "2026-09-11",
-          "dow": "金",
-          "tier": "☆",
-          "total_diff": 45800,
-          "avg_games": 2982,
-          "report_url": "https://min-repo.com/3345823/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "旧イベ(1/7のつく日)実績 1回",
-        "通算1回選出（☆◎1/◯0/▲0）",
-        "前回選出から97日ぶり（そろそろ狙い目）"
-      ]
-    },
-    {
-      "machine_name": "スマスロ北斗の拳 転生の章2",
+      "machine_name": "スマスロ やじきた道中記参る！",
       "category": "スマスロ",
-      "score": 14.2,
+      "score": 17.8,
       "rank": "C",
       "components": {
-        "recent": 3.7,
+        "recent": 7.3,
         "ending": 2.5,
         "dow": 0.0,
         "cycle": 8.0,
         "x_hint": 0.0
       },
       "stats": {
-        "total_hits": 1,
+        "total_hits": 4,
         "hits_30d": 0,
         "hits_90d": 1,
         "star": 0,
         "circle": 0,
-        "triangle": 1,
+        "triangle": 4,
         "same_ending_hits": 0,
         "event_hits": 1,
         "same_dow_hits": 0,
-        "last_hit_date": "2026-11-11",
-        "days_since_last": 36,
-        "avg_interval_days": null
+        "last_hit_date": "2026-09-21",
+        "days_since_last": 87,
+        "avg_interval_days": 15.7
       },
       "recent_dates": [
         {
-          "date": "2026-11-11",
-          "dow": "水",
+          "date": "2026-09-21",
+          "dow": "月",
           "tier": "▲",
-          "total_diff": 84400,
-          "avg_games": 3409,
-          "report_url": "https://min-repo.com/3466162/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近90日で1回選出（通算☆◎0/◯0/▲1）",
-        "前回選出から36日ぶり（そろそろ狙い目）"
-      ]
-    },
-    {
-      "machine_name": "スマスロ 東京リベンジャーズ",
-      "category": "スマスロ",
-      "score": 14.2,
-      "rank": "C",
-      "components": {
-        "recent": 3.7,
-        "ending": 2.5,
-        "dow": 0.0,
-        "cycle": 8.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 1,
-        "hits_30d": 0,
-        "hits_90d": 1,
-        "star": 0,
-        "circle": 0,
-        "triangle": 1,
-        "same_ending_hits": 0,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-11-01",
-        "days_since_last": 46,
-        "avg_interval_days": null
-      },
-      "recent_dates": [
+          "total_diff": 65200,
+          "avg_games": 3381,
+          "report_url": "https://min-repo.com/3365803/"
+        },
         {
-          "date": "2026-11-01",
+          "date": "2026-08-30",
           "dow": "日",
           "tier": "▲",
           "total_diff": null,
-          "avg_games": 4106,
-          "report_url": "https://min-repo.com/3446582/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近90日で1回選出（通算☆◎0/◯0/▲1）",
-        "前回選出から46日ぶり（そろそろ狙い目）"
-      ]
-    },
-    {
-      "machine_name": "スマスロモンキーターンV",
-      "category": "スマスロ",
-      "score": 14.2,
-      "rank": "C",
-      "components": {
-        "recent": 3.7,
-        "ending": 2.5,
-        "dow": 0.0,
-        "cycle": 8.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 1,
-        "hits_30d": 0,
-        "hits_90d": 1,
-        "star": 0,
-        "circle": 0,
-        "triangle": 1,
-        "same_ending_hits": 0,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-09-21",
-        "days_since_last": 87,
-        "avg_interval_days": null
-      },
-      "recent_dates": [
+          "avg_games": 2518,
+          "report_url": "https://min-repo.com/3322340/"
+        },
         {
-          "date": "2026-09-21",
-          "dow": "月",
+          "date": "2026-08-08",
+          "dow": "土",
           "tier": "▲",
-          "total_diff": 65200,
-          "avg_games": 3381,
-          "report_url": "https://min-repo.com/3365803/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近90日で1回選出（通算☆◎0/◯0/▲1）",
-        "前回選出から87日ぶり（そろそろ狙い目）"
-      ]
-    },
-    {
-      "machine_name": "スマスロ やじきた道中記参る！",
-      "category": "スマスロ",
-      "score": 14.2,
-      "rank": "C",
-      "components": {
-        "recent": 3.7,
-        "ending": 2.5,
-        "dow": 0.0,
-        "cycle": 8.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 1,
-        "hits_30d": 0,
-        "hits_90d": 1,
-        "star": 0,
-        "circle": 0,
-        "triangle": 1,
-        "same_ending_hits": 0,
-        "event_hits": 1,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-09-21",
-        "days_since_last": 87,
-        "avg_interval_days": null
-      },
-      "recent_dates": [
+          "total_diff": 77300,
+          "avg_games": 3624,
+          "report_url": "https://min-repo.com/3278041/"
+        },
         {
-          "date": "2026-09-21",
-          "dow": "月",
-          "tier": "▲",
-          "total_diff": 65200,
-          "avg_games": 3381,
-          "report_url": "https://min-repo.com/3365803/"
-        }
-      ],
-      "x_matched": false,
-      "reasons": [
-        "旧イベ(1/7のつく日)実績 1回",
-        "直近90日で1回選出（通算☆◎0/◯0/▲1）",
-        "前回選出から87日ぶり（そろそろ狙い目）"
-      ]
-    },
-    {
-      "machine_name": "L無職転生～異世界行ったら本気だす～",
-      "category": "スマスロ",
-      "score": 10.0,
-      "rank": "C",
-      "components": {
-        "recent": 1.2,
-        "ending": 0.0,
-        "dow": 0.0,
-        "cycle": 8.0,
-        "x_hint": 0.0
-      },
-      "stats": {
-        "total_hits": 1,
-        "hits_30d": 0,
-        "hits_90d": 0,
-        "star": 0,
-        "circle": 0,
-        "triangle": 1,
-        "same_ending_hits": 0,
-        "event_hits": 0,
-        "same_dow_hits": 0,
-        "last_hit_date": "2026-09-04",
-        "days_since_last": 104,
-        "avg_interval_days": null
-      },
-      "recent_dates": [
-        {
-          "date": "2026-09-04",
-          "dow": "金",
+          "date": "2026-08-05",
+          "dow": "水",
           "tier": "▲",
           "total_diff": null,
-          "avg_games": 1624,
-          "report_url": "https://min-repo.com/3332115/"
+          "avg_games": 1892,
+          "report_url": "https://min-repo.com/3272059/"
         }
       ],
       "x_matched": false,
       "reasons": [
-        "通算1回選出（☆◎0/◯0/▲1）",
-        "前回選出から104日ぶり（そろそろ狙い目）"
+        "旧イベ(1/7のつく日)実績 1回",
+        "直近90日で1回選出（通算☆◎0/◯0/▲4）",
+        "前回選出から87日ぶり（そろそろ狙い目）"
       ]
     }
   ],
@@ -4999,114 +6465,116 @@
     {
       "digit": 7,
       "label": "末尾7",
-      "score": 36.0,
-      "total_hits": 1,
-      "same_ending_hits": 0,
+      "score": 78.0,
+      "total_hits": 3,
+      "same_ending_hits": 1,
       "last_hit_date": "2026-09-11",
       "reasons": [
         "日付末尾(7)と一致",
-        "過去実績 1回（直近: 2026-09-11 ◯）",
+        "過去実績 3回（直近: 2026-09-11 ◯）",
+        "7のつく日に実績あり",
         "X投稿に末尾7示唆あり"
       ]
     },
     {
       "digit": 5,
       "label": "末尾5",
-      "score": 28.0,
-      "total_hits": 0,
+      "score": 76.0,
+      "total_hits": 3,
       "same_ending_hits": 0,
-      "last_hit_date": null,
+      "last_hit_date": "2026-07-11",
       "reasons": [
+        "過去実績 3回（直近: 2026-07-11 ◎）",
         "X投稿に末尾5示唆あり"
       ]
     },
     {
       "digit": 4,
       "label": "末尾4",
-      "score": 26.0,
-      "total_hits": 1,
+      "score": 74.0,
+      "total_hits": 5,
       "same_ending_hits": 0,
       "last_hit_date": "2026-10-21",
       "reasons": [
-        "過去実績 1回（直近: 2026-10-21 ◯）",
+        "過去実績 5回（直近: 2026-10-21 ◯）",
         "X投稿に末尾4示唆あり"
-      ]
-    },
-    {
-      "digit": 9,
-      "label": "末尾9",
-      "score": 18.0,
-      "total_hits": 1,
-      "same_ending_hits": 0,
-      "last_hit_date": "2026-09-21",
-      "reasons": [
-        "過去実績 1回（直近: 2026-09-21 ◎）"
       ]
     },
     {
       "digit": 8,
       "label": "末尾8",
-      "score": 12.0,
-      "total_hits": 2,
+      "score": 72.0,
+      "total_hits": 7,
       "same_ending_hits": 0,
       "last_hit_date": "2026-12-05",
       "reasons": [
-        "過去実績 2回（直近: 2026-12-05 ▲）"
+        "過去実績 7回（直近: 2026-12-05 ▲）"
       ]
     },
     {
-      "digit": 2,
-      "label": "末尾2",
-      "score": 6.0,
-      "total_hits": 1,
+      "digit": 9,
+      "label": "末尾9",
+      "score": 54.0,
+      "total_hits": 4,
       "same_ending_hits": 0,
-      "last_hit_date": "2026-09-08",
+      "last_hit_date": "2026-09-21",
       "reasons": [
-        "過去実績 1回（直近: 2026-09-08 ▲）"
+        "過去実績 4回（直近: 2026-09-21 ◎）"
       ]
     },
     {
       "digit": 6,
       "label": "末尾6",
-      "score": 6.0,
-      "total_hits": 1,
+      "score": 36.0,
+      "total_hits": 3,
       "same_ending_hits": 0,
       "last_hit_date": "2026-11-11",
       "reasons": [
-        "過去実績 1回（直近: 2026-11-11 ▲）"
+        "過去実績 3回（直近: 2026-11-11 ▲）"
       ]
     },
     {
       "digit": 0,
       "label": "末尾0",
-      "score": 0.0,
-      "total_hits": 0,
+      "score": 30.0,
+      "total_hits": 4,
       "same_ending_hits": 0,
-      "last_hit_date": null,
+      "last_hit_date": "2026-05-10",
       "reasons": [
-        "過去実績少なめ"
+        "過去実績 4回（直近: 2026-05-10 ▲）"
       ]
     },
     {
       "digit": 1,
       "label": "末尾1",
-      "score": 0.0,
-      "total_hits": 0,
+      "score": 30.0,
+      "total_hits": 3,
       "same_ending_hits": 0,
-      "last_hit_date": null,
+      "last_hit_date": "2026-07-31",
       "reasons": [
-        "過去実績少なめ"
+        "過去実績 3回（直近: 2026-07-31 ◯）"
       ]
     },
     {
       "digit": 3,
       "label": "末尾3",
-      "score": 0.0,
-      "total_hits": 0,
+      "score": 30.0,
+      "total_hits": 2,
       "same_ending_hits": 0,
-      "last_hit_date": null,
+      "last_hit_date": "2026-03-31",
       "reasons": [
-        "過去実績少なめ"
+        "過去実績 2回（直近: 2026-03-31 ◎）"
+      ]
+    },
+    {
+      "digit": 2,
+      "label": "末尾2",
+      "score": 12.0,
+      "total_hits": 2,
+      "same_ending_hits": 0,
+      "last_hit_date": "2026-09-08",
+      "reasons": [
+        "過去実績 2回（直近: 2026-09-08 ▲）"
       ]
     }
   ],
@@ -5114,114 +6582,116 @@
     {
       "digit": 0,
       "label": "末尾0",
-      "score": 0.0,
-      "total_hits": 0,
+      "score": 30.0,
+      "total_hits": 4,
       "same_ending_hits": 0,
-      "last_hit_date": null,
+      "last_hit_date": "2026-05-10",
       "reasons": [
-        "過去実績少なめ"
+        "過去実績 4回（直近: 2026-05-10 ▲）"
       ]
     },
     {
       "digit": 1,
       "label": "末尾1",
-      "score": 0.0,
-      "total_hits": 0,
+      "score": 30.0,
+      "total_hits": 3,
       "same_ending_hits": 0,
-      "last_hit_date": null,
+      "last_hit_date": "2026-07-31",
       "reasons": [
-        "過去実績少なめ"
+        "過去実績 3回（直近: 2026-07-31 ◯）"
       ]
     },
     {
       "digit": 2,
       "label": "末尾2",
-      "score": 6.0,
-      "total_hits": 1,
+      "score": 12.0,
+      "total_hits": 2,
       "same_ending_hits": 0,
       "last_hit_date": "2026-09-08",
       "reasons": [
-        "過去実績 1回（直近: 2026-09-08 ▲）"
+        "過去実績 2回（直近: 2026-09-08 ▲）"
       ]
     },
     {
       "digit": 3,
       "label": "末尾3",
-      "score": 0.0,
-      "total_hits": 0,
+      "score": 30.0,
+      "total_hits": 2,
       "same_ending_hits": 0,
-      "last_hit_date": null,
+      "last_hit_date": "2026-03-31",
       "reasons": [
-        "過去実績少なめ"
+        "過去実績 2回（直近: 2026-03-31 ◎）"
       ]
     },
     {
       "digit": 4,
       "label": "末尾4",
-      "score": 26.0,
-      "total_hits": 1,
+      "score": 74.0,
+      "total_hits": 5,
       "same_ending_hits": 0,
       "last_hit_date": "2026-10-21",
       "reasons": [
-        "過去実績 1回（直近: 2026-10-21 ◯）",
+        "過去実績 5回（直近: 2026-10-21 ◯）",
         "X投稿に末尾4示唆あり"
       ]
     },
     {
       "digit": 5,
       "label": "末尾5",
-      "score": 28.0,
-      "total_hits": 0,
+      "score": 76.0,
+      "total_hits": 3,
       "same_ending_hits": 0,
-      "last_hit_date": null,
+      "last_hit_date": "2026-07-11",
       "reasons": [
+        "過去実績 3回（直近: 2026-07-11 ◎）",
         "X投稿に末尾5示唆あり"
       ]
     },
     {
       "digit": 6,
       "label": "末尾6",
-      "score": 6.0,
-      "total_hits": 1,
+      "score": 36.0,
+      "total_hits": 3,
       "same_ending_hits": 0,
       "last_hit_date": "2026-11-11",
       "reasons": [
-        "過去実績 1回（直近: 2026-11-11 ▲）"
+        "過去実績 3回（直近: 2026-11-11 ▲）"
       ]
     },
     {
       "digit": 7,
       "label": "末尾7",
-      "score": 36.0,
-      "total_hits": 1,
-      "same_ending_hits": 0,
+      "score": 78.0,
+      "total_hits": 3,
+      "same_ending_hits": 1,
       "last_hit_date": "2026-09-11",
       "reasons": [
         "日付末尾(7)と一致",
-        "過去実績 1回（直近: 2026-09-11 ◯）",
+        "過去実績 3回（直近: 2026-09-11 ◯）",
+        "7のつく日に実績あり",
         "X投稿に末尾7示唆あり"
       ]
     },
     {
       "digit": 8,
       "label": "末尾8",
-      "score": 12.0,
-      "total_hits": 2,
+      "score": 72.0,
+      "total_hits": 7,
       "same_ending_hits": 0,
       "last_hit_date": "2026-12-05",
       "reasons": [
-        "過去実績 2回（直近: 2026-12-05 ▲）"
+        "過去実績 7回（直近: 2026-12-05 ▲）"
       ]
     },
     {
       "digit": 9,
       "label": "末尾9",
-      "score": 18.0,
-      "total_hits": 1,
+      "score": 54.0,
+      "total_hits": 4,
       "same_ending_hits": 0,
       "last_hit_date": "2026-09-21",
       "reasons": [
-        "過去実績 1回（直近: 2026-09-21 ◎）"
+        "過去実績 4回（直近: 2026-09-21 ◎）"
       ]
     }
   ],
@@ -5229,163 +6699,163 @@
     {
       "ending": 0,
       "label": "0のつく日",
-      "days": 10,
-      "positive_days": 4,
-      "positive_rate": 40.0,
-      "avg_games": 1804,
-      "avg_diff_when_pos": 41,
-      "pick_day_rate": 90.0,
+      "days": 35,
+      "positive_days": 16,
+      "positive_rate": 45.7,
+      "avg_games": 2005,
+      "avg_diff_when_pos": 57,
+      "pick_day_rate": 71.4,
       "is_old_event": false
     },
     {
       "ending": 1,
       "label": "1のつく日",
-      "days": 12,
-      "positive_days": 9,
-      "positive_rate": 75.0,
-      "avg_games": 2998,
-      "avg_diff_when_pos": 116,
-      "pick_day_rate": 83.3,
+      "days": 45,
+      "positive_days": 36,
+      "positive_rate": 80.0,
+      "avg_games": 3593,
+      "avg_diff_when_pos": 151,
+      "pick_day_rate": 95.6,
       "is_old_event": true
     },
     {
       "ending": 2,
       "label": "2のつく日",
-      "days": 9,
-      "positive_days": 2,
-      "positive_rate": 22.2,
-      "avg_games": 2217,
-      "avg_diff_when_pos": 72,
-      "pick_day_rate": 77.8,
+      "days": 34,
+      "positive_days": 16,
+      "positive_rate": 47.1,
+      "avg_games": 2541,
+      "avg_diff_when_pos": 57,
+      "pick_day_rate": 88.2,
       "is_old_event": false
     },
     {
       "ending": 3,
       "label": "3のつく日",
-      "days": 11,
-      "positive_days": 5,
-      "positive_rate": 45.5,
-      "avg_games": 2260,
-      "avg_diff_when_pos": 51,
-      "pick_day_rate": 90.9,
+      "days": 36,
+      "positive_days": 16,
+      "positive_rate": 44.4,
+      "avg_games": 2403,
+      "avg_diff_when_pos": 66,
+      "pick_day_rate": 77.8,
       "is_old_event": false
     },
     {
       "ending": 4,
       "label": "4のつく日",
-      "days": 11,
-      "positive_days": 3,
-      "positive_rate": 27.3,
-      "avg_games": 2012,
-      "avg_diff_when_pos": 28,
-      "pick_day_rate": 81.8,
+      "days": 37,
+      "positive_days": 12,
+      "positive_rate": 32.4,
+      "avg_games": 2343,
+      "avg_diff_when_pos": 99,
+      "pick_day_rate": 75.7,
       "is_old_event": false
     },
     {
       "ending": 5,
       "label": "5のつく日",
-      "days": 11,
-      "positive_days": 4,
-      "positive_rate": 36.4,
-      "avg_games": 2143,
-      "avg_diff_when_pos": 94,
-      "pick_day_rate": 63.6,
+      "days": 38,
+      "positive_days": 18,
+      "positive_rate": 47.4,
+      "avg_games": 2269,
+      "avg_diff_when_pos": 67,
+      "pick_day_rate": 57.9,
       "is_old_event": false
     },
     {
       "ending": 6,
       "label": "6のつく日",
-      "days": 10,
-      "positive_days": 5,
-      "positive_rate": 50.0,
-      "avg_games": 1866,
-      "avg_diff_when_pos": 58,
-      "pick_day_rate": 80.0,
+      "days": 36,
+      "positive_days": 20,
+      "positive_rate": 55.6,
+      "avg_games": 2028,
+      "avg_diff_when_pos": 46,
+      "pick_day_rate": 86.1,
       "is_old_event": false
     },
     {
       "ending": 7,
       "label": "7のつく日",
-      "days": 9,
-      "positive_days": 8,
-      "positive_rate": 88.9,
-      "avg_games": 3666,
-      "avg_diff_when_pos": 116,
+      "days": 36,
+      "positive_days": 28,
+      "positive_rate": 77.8,
+      "avg_games": 4057,
+      "avg_diff_when_pos": 107,
       "pick_day_rate": 100.0,
       "is_old_event": true
     },
     {
       "ending": 8,
       "label": "8のつく日",
-      "days": 9,
-      "positive_days": 3,
-      "positive_rate": 33.3,
-      "avg_games": 1911,
-      "avg_diff_when_pos": 86,
-      "pick_day_rate": 66.7,
+      "days": 33,
+      "positive_days": 12,
+      "positive_rate": 36.4,
+      "avg_games": 2224,
+      "avg_diff_when_pos": 79,
+      "pick_day_rate": 81.8,
       "is_old_event": false
     },
     {
       "ending": 9,
       "label": "9のつく日",
-      "days": 8,
-      "positive_days": 3,
-      "positive_rate": 37.5,
-      "avg_games": 2029,
-      "avg_diff_when_pos": 118,
-      "pick_day_rate": 50.0,
+      "days": 31,
+      "positive_days": 16,
+      "positive_rate": 51.6,
+      "avg_games": 2337,
+      "avg_diff_when_pos": 110,
+      "pick_day_rate": 61.3,
       "is_old_event": false
     }
   ],
   "dow_stats": [
     {
       "dow": "日",
-      "days": 15,
-      "positive_days": 3,
-      "positive_rate": 20.0,
-      "avg_games": 2783
+      "days": 53,
+      "positive_days": 23,
+      "positive_rate": 43.4,
+      "avg_games": 3141
     },
     {
       "dow": "月",
-      "days": 14,
-      "positive_days": 6,
-      "positive_rate": 42.9,
-      "avg_games": 2793
+      "days": 54,
+      "positive_days": 27,
+      "positive_rate": 50.0,
+      "avg_games": 2854
     },
     {
       "dow": "火",
-      "days": 14,
-      "positive_days": 6,
-      "positive_rate": 42.9,
-      "avg_games": 1966
+      "days": 46,
+      "positive_days": 25,
+      "positive_rate": 54.3,
+      "avg_games": 2292
     },
     {
       "dow": "水",
-      "days": 12,
-      "positive_days": 6,
+      "days": 46,
+      "positive_days": 23,
       "positive_rate": 50.0,
-      "avg_games": 2155
+      "avg_games": 2458
     },
     {
       "dow": "木",
-      "days": 15,
-      "positive_days": 8,
-      "positive_rate": 53.3,
-      "avg_games": 1731
+      "days": 54,
+      "positive_days": 33,
+      "positive_rate": 61.1,
+      "avg_games": 2067
     },
     {
       "dow": "金",
-      "days": 15,
-      "positive_days": 10,
-      "positive_rate": 66.7,
-      "avg_games": 1742
+      "days": 54,
+      "positive_days": 32,
+      "positive_rate": 59.3,
+      "avg_games": 2092
     },
     {
       "dow": "土",
-      "days": 15,
-      "positive_days": 7,
-      "positive_rate": 46.7,
-      "avg_games": 2885
+      "days": 54,
+      "positive_days": 27,
+      "positive_rate": 50.0,
+      "avg_games": 3313
     }
   ],
   "user_notes": [
