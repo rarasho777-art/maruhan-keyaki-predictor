@@ -3,29 +3,30 @@
   "era_start_date": "2025-12-01",
   "era_label": "マルハン水戸けやき台店（2025-12-01〜実測）",
   "target_date": "2026-12-18",
-  "generated_at": "2026-12-18 05:40:07",
+  "generated_at": "2026-12-18 21:57:25",
   "coverage": {
-    "era_hall_days": 361,
-    "era_unit_days": 361,
+    "era_hall_days": 362,
+    "era_unit_days": 362,
     "era_x_posts": 8,
     "era_manager_posts": 4,
     "era_urajima_posts": 4,
     "era_line_messages": 0,
-    "era_line_target_days": 362,
+    "era_line_target_days": 363,
     "oldest_date": "2025-12-01",
-    "latest_date": "2026-12-15"
+    "latest_date": "2026-12-17"
   },
   "today_judgement": {
     "date": "2026-12-18",
     "dow": "金",
     "ending": 8,
-    "score": 43.4,
-    "verdict": "CAUTION",
-    "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
-    "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
+    "score": 38.4,
+    "verdict": "SKIP",
+    "verdict_jp": "🛑 見送り推奨（SKIP）",
+    "advice": "過去12/1〜実測で回収傾向が強い日。無理に打たず温存を推奨。",
     "reasons": [
       "8のつく日（対象平均-28.4枚・店舗勝率36.4%・平均2224G）",
-      "金曜日（対象平均+31.8枚・店舗勝率59.3%・平均2092G）"
+      "金曜日（対象平均+31.8枚・店舗勝率59.3%・平均2092G）",
+      "前日対象機種大幅プラス(+404.9枚)の反動注意"
     ]
   },
   "forecast_7d": [
@@ -33,13 +34,14 @@
       "date": "2026-12-18",
       "dow": "金",
       "ending": 8,
-      "score": 43.4,
-      "verdict": "CAUTION",
-      "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
-      "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
+      "score": 38.4,
+      "verdict": "SKIP",
+      "verdict_jp": "🛑 見送り推奨（SKIP）",
+      "advice": "過去12/1〜実測で回収傾向が強い日。無理に打たず温存を推奨。",
       "reasons": [
         "8のつく日（対象平均-28.4枚・店舗勝率36.4%・平均2224G）",
-        "金曜日（対象平均+31.8枚・店舗勝率59.3%・平均2092G）"
+        "金曜日（対象平均+31.8枚・店舗勝率59.3%・平均2092G）",
+        "前日対象機種大幅プラス(+404.9枚)の反動注意"
       ]
     },
     {
@@ -113,13 +115,13 @@
       "date": "2026-12-24",
       "dow": "木",
       "ending": 4,
-      "score": 53.7,
-      "verdict": "CAUTION",
-      "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
-      "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
+      "score": 54.1,
+      "verdict": "PLAY",
+      "verdict_jp": "✅ 厳選狙い（PLAY）",
+      "advice": "戦える水準。本命1〜3位の根拠が明確な台番に絞って勝負推奨。",
       "reasons": [
         "4のつく日（対象平均+25.9枚・店舗勝率32.4%・平均2343G）",
-        "木曜日（対象平均+56.6枚・店舗勝率61.1%・平均2067G）",
+        "木曜日（対象平均+62.9枚・店舗勝率60.0%・平均2103G）",
         "4のつく日（相撲デザイン・4台並び注目）"
       ]
     }
@@ -127,14 +129,14 @@
   "best_conditions": [
     {
       "label": "7のつく日",
-      "days_hall": 36,
-      "days_unit": 36,
-      "hall_pos_rate": 77.8,
+      "days_hall": 37,
+      "days_unit": 37,
+      "hall_pos_rate": 75.7,
       "hall_avg_games": 4057,
-      "focus_avg_diff": 195.9,
-      "focus_pos_rate": 91.7,
-      "focus_high_rate": 21.0,
-      "strength_score": 83.9,
+      "focus_avg_diff": 201.5,
+      "focus_pos_rate": 91.9,
+      "focus_high_rate": 21.2,
+      "strength_score": 84.4,
       "ending": 7
     },
     {
@@ -174,16 +176,16 @@
       "dow": "火"
     },
     {
-      "label": "3のつく日",
-      "days_hall": 36,
-      "days_unit": 36,
-      "hall_pos_rate": 44.4,
-      "hall_avg_games": 2403,
-      "focus_avg_diff": 76.0,
-      "focus_pos_rate": 58.3,
-      "focus_high_rate": 12.9,
-      "strength_score": 57.1,
-      "ending": 3
+      "label": "木曜日",
+      "days_hall": 55,
+      "days_unit": 55,
+      "hall_pos_rate": 60.0,
+      "hall_avg_games": 2103,
+      "focus_avg_diff": 62.9,
+      "focus_pos_rate": 63.6,
+      "focus_high_rate": 11.2,
+      "strength_score": 57.9,
+      "dow": "木"
     }
   ],
   "worst_conditions": [
@@ -299,14 +301,14 @@
     },
     {
       "label": "木曜日",
-      "days_hall": 54,
-      "days_unit": 54,
-      "hall_pos_rate": 61.1,
-      "hall_avg_games": 2067,
-      "focus_avg_diff": 56.6,
-      "focus_pos_rate": 63.0,
-      "focus_high_rate": 10.9,
-      "strength_score": 57.0,
+      "days_hall": 55,
+      "days_unit": 55,
+      "hall_pos_rate": 60.0,
+      "hall_avg_games": 2103,
+      "focus_avg_diff": 62.9,
+      "focus_pos_rate": 63.6,
+      "focus_high_rate": 11.2,
+      "strength_score": 57.9,
       "dow": "木"
     },
     {
@@ -421,14 +423,14 @@
     },
     {
       "label": "7のつく日",
-      "days_hall": 36,
-      "days_unit": 36,
-      "hall_pos_rate": 77.8,
+      "days_hall": 37,
+      "days_unit": 37,
+      "hall_pos_rate": 75.7,
       "hall_avg_games": 4057,
-      "focus_avg_diff": 195.9,
-      "focus_pos_rate": 91.7,
-      "focus_high_rate": 21.0,
-      "strength_score": 83.9,
+      "focus_avg_diff": 201.5,
+      "focus_pos_rate": 91.9,
+      "focus_high_rate": 21.2,
+      "strength_score": 84.4,
       "ending": 7
     },
     {
@@ -458,6 +460,19 @@
   ],
   "x_signal_stats_era": [
     {
+      "label": "公式LINE配信なし",
+      "days_hall": 362,
+      "days_unit": 362,
+      "hall_pos_rate": 52.5,
+      "hall_avg_games": 2615,
+      "focus_avg_diff": 34.2,
+      "focus_pos_rate": 53.6,
+      "focus_high_rate": 11.9,
+      "strength_score": 52.8,
+      "key": "line_none",
+      "source": "LINE"
+    },
+    {
       "label": "参考X投稿なしの翌日",
       "days_hall": 359,
       "days_unit": 359,
@@ -471,17 +486,82 @@
       "source": "X"
     },
     {
-      "label": "公式LINE配信なし",
-      "days_hall": 361,
-      "days_unit": 361,
-      "hall_pos_rate": 52.6,
-      "hall_avg_games": 2611,
-      "focus_avg_diff": 33.1,
-      "focus_pos_rate": 53.5,
-      "focus_high_rate": 11.8,
-      "strength_score": 52.6,
-      "key": "line_none",
-      "source": "LINE"
+      "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
+      "days_hall": 2,
+      "days_unit": 2,
+      "hall_pos_rate": 0.0,
+      "hall_avg_games": 2867,
+      "focus_avg_diff": 239.2,
+      "focus_pos_rate": 100.0,
+      "focus_high_rate": 20.0,
+      "strength_score": 44.1,
+      "key": "x_shindai",
+      "source": "X"
+    },
+    {
+      "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
+      "days_hall": 2,
+      "days_unit": 2,
+      "hall_pos_rate": 0.0,
+      "hall_avg_games": 2867,
+      "focus_avg_diff": 239.2,
+      "focus_pos_rate": 100.0,
+      "focus_high_rate": 20.0,
+      "strength_score": 44.1,
+      "key": "x_nasp_narabi",
+      "source": "X"
+    },
+    {
+      "label": "店長X「全身全霊 / 充電完了」翌日",
+      "days_hall": 1,
+      "days_unit": 1,
+      "hall_pos_rate": 0.0,
+      "hall_avg_games": 4072,
+      "focus_avg_diff": 404.9,
+      "focus_pos_rate": 100.0,
+      "focus_high_rate": 28.1,
+      "strength_score": 43.5,
+      "key": "x_zenshin",
+      "source": "X"
+    },
+    {
+      "label": "参考X「ハナハナ / ジャグラー明言」翌日",
+      "days_hall": 3,
+      "days_unit": 3,
+      "hall_pos_rate": 0.0,
+      "hall_avg_games": 2588,
+      "focus_avg_diff": 157.4,
+      "focus_pos_rate": 66.7,
+      "focus_high_rate": 15.4,
+      "strength_score": 39.6,
+      "key": "x_hanahana_jug",
+      "source": "X"
+    },
+    {
+      "label": "参考X「周年月間 / オススメ」翌日",
+      "days_hall": 3,
+      "days_unit": 3,
+      "hall_pos_rate": 0.0,
+      "hall_avg_games": 2588,
+      "focus_avg_diff": 157.4,
+      "focus_pos_rate": 66.7,
+      "focus_high_rate": 15.4,
+      "strength_score": 39.6,
+      "key": "x_anniv",
+      "source": "X"
+    },
+    {
+      "label": "参考X投稿あり(全体)の翌日",
+      "days_hall": 3,
+      "days_unit": 3,
+      "hall_pos_rate": 0.0,
+      "hall_avg_games": 2588,
+      "focus_avg_diff": 157.4,
+      "focus_pos_rate": 66.7,
+      "focus_high_rate": 15.4,
+      "strength_score": 39.6,
+      "key": "x_any_next",
+      "source": "X"
     },
     {
       "label": "店長X「ﾄﾞｽｺｲ✋ / 白軍手」翌日",
@@ -494,84 +574,6 @@
       "focus_high_rate": 9.1,
       "strength_score": 20.4,
       "key": "x_sumo_gunte",
-      "source": "X"
-    },
-    {
-      "label": "参考X「ハナハナ / ジャグラー明言」翌日",
-      "days_hall": 2,
-      "days_unit": 2,
-      "hall_pos_rate": 0.0,
-      "hall_avg_games": 1846,
-      "focus_avg_diff": 33.6,
-      "focus_pos_rate": 50.0,
-      "focus_high_rate": 9.1,
-      "strength_score": 20.4,
-      "key": "x_hanahana_jug",
-      "source": "X"
-    },
-    {
-      "label": "参考X「周年月間 / オススメ」翌日",
-      "days_hall": 2,
-      "days_unit": 2,
-      "hall_pos_rate": 0.0,
-      "hall_avg_games": 1846,
-      "focus_avg_diff": 33.6,
-      "focus_pos_rate": 50.0,
-      "focus_high_rate": 9.1,
-      "strength_score": 20.4,
-      "key": "x_anniv",
-      "source": "X"
-    },
-    {
-      "label": "参考X投稿あり(全体)の翌日",
-      "days_hall": 2,
-      "days_unit": 2,
-      "hall_pos_rate": 0.0,
-      "hall_avg_games": 1846,
-      "focus_avg_diff": 33.6,
-      "focus_pos_rate": 50.0,
-      "focus_high_rate": 9.1,
-      "strength_score": 20.4,
-      "key": "x_any_next",
-      "source": "X"
-    },
-    {
-      "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
-      "days_hall": 1,
-      "days_unit": 1,
-      "hall_pos_rate": 0.0,
-      "hall_avg_games": 1661,
-      "focus_avg_diff": 73.4,
-      "focus_pos_rate": 100.0,
-      "focus_high_rate": 11.8,
-      "strength_score": 16.8,
-      "key": "x_shindai",
-      "source": "X"
-    },
-    {
-      "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
-      "days_hall": 1,
-      "days_unit": 1,
-      "hall_pos_rate": 0.0,
-      "hall_avg_games": 1661,
-      "focus_avg_diff": 73.4,
-      "focus_pos_rate": 100.0,
-      "focus_high_rate": 11.8,
-      "strength_score": 16.8,
-      "key": "x_nasp_narabi",
-      "source": "X"
-    },
-    {
-      "label": "店長X「全身全霊 / 充電完了」翌日",
-      "days_hall": 0,
-      "days_unit": 0,
-      "hall_pos_rate": 0.0,
-      "hall_avg_games": 0,
-      "focus_avg_diff": null,
-      "focus_pos_rate": null,
-      "focus_high_rate": null,
-      "strength_score": 5.0,
-      "key": "x_zenshin",
       "source": "X"
     },
     {
@@ -630,14 +632,14 @@
   "special_stats_era": {
     "post_closed": {
       "label": "店休明け",
-      "days_hall": 17,
-      "days_unit": 17,
-      "hall_pos_rate": 52.9,
-      "hall_avg_games": 2459,
-      "focus_avg_diff": 109.1,
-      "focus_pos_rate": 76.5,
-      "focus_high_rate": 13.3,
-      "strength_score": 64.8
+      "days_hall": 18,
+      "days_unit": 18,
+      "hall_pos_rate": 50.0,
+      "hall_avg_games": 2548,
+      "focus_avg_diff": 125.5,
+      "focus_pos_rate": 77.8,
+      "focus_high_rate": 14.1,
+      "strength_score": 66.7
     },
     "rebound_after_loss": {
       "label": "前日対象機種回収(-250枚以下)の翌日",
@@ -667,20 +669,21 @@
       "machine_name": "キングハナハナ-30",
       "short_name": "キンハナ",
       "category": "ハナハナ",
-      "sample_days": 361,
-      "unit_count": 52,
-      "note": "12/1〜361日実測（52台設置）",
+      "sample_days": 362,
+      "unit_count": 54,
+      "note": "12/1〜362日実測（54台設置）",
       "today_judgement": {
         "date": "2026-12-18",
         "dow": "金",
         "ending": 8,
-        "score": 50.3,
+        "score": 51.7,
         "verdict": "CAUTION",
         "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
         "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
         "reasons": [
           "8のつく日（平均-1.0枚・プラス率45.5%・33日）",
-          "金曜日（平均+47.4枚・プラス率57.4%・54日）"
+          "金曜日（平均+47.4枚・プラス率57.4%・54日）",
+          "前日当該機種回収(-213.0枚)の反動補正(+1.3点)"
         ]
       },
       "forecast_7d": [
@@ -688,13 +691,14 @@
           "date": "2026-12-18",
           "dow": "金",
           "ending": 8,
-          "score": 50.3,
+          "score": 51.7,
           "verdict": "CAUTION",
           "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
           "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
           "reasons": [
             "8のつく日（平均-1.0枚・プラス率45.5%・33日）",
-            "金曜日（平均+47.4枚・プラス率57.4%・54日）"
+            "金曜日（平均+47.4枚・プラス率57.4%・54日）",
+            "前日当該機種回収(-213.0枚)の反動補正(+1.3点)"
           ]
         },
         {
@@ -767,13 +771,13 @@
           "date": "2026-12-24",
           "dow": "木",
           "ending": 4,
-          "score": 53.4,
+          "score": 53.1,
           "verdict": "CAUTION",
           "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
           "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
           "reasons": [
             "4のつく日（平均-41.6枚・プラス率43.2%・37日）",
-            "木曜日（平均+130.9枚・プラス率68.5%・54日）"
+            "木曜日（平均+124.7枚・プラス率67.3%・55日）"
           ]
         }
       ],
@@ -802,12 +806,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 168.8,
-          "pos_rate": 69.4,
-          "high_rate": 19.6,
-          "avg_games": 5588,
-          "strength_score": 83.9,
+          "days": 37,
+          "avg_diff": 158.5,
+          "pos_rate": 67.6,
+          "high_rate": 19.5,
+          "avg_games": 5579,
+          "strength_score": 82.4,
           "blended_with_hall": false,
           "ending": 7
         },
@@ -938,12 +942,12 @@
         },
         {
           "label": "木曜日",
-          "days": 54,
-          "avg_diff": 130.9,
-          "pos_rate": 68.5,
+          "days": 55,
+          "avg_diff": 124.7,
+          "pos_rate": 67.3,
           "high_rate": 11.5,
-          "avg_games": 2619,
-          "strength_score": 67.3,
+          "avg_games": 2667,
+          "strength_score": 66.5,
           "blended_with_hall": false,
           "dow": "木"
         },
@@ -1050,12 +1054,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 168.8,
-          "pos_rate": 69.4,
-          "high_rate": 19.6,
-          "avg_games": 5588,
-          "strength_score": 83.9,
+          "days": 37,
+          "avg_diff": 158.5,
+          "pos_rate": 67.6,
+          "high_rate": 19.5,
+          "avg_games": 5579,
+          "strength_score": 82.4,
           "blended_with_hall": false,
           "ending": 7
         },
@@ -1085,12 +1089,12 @@
       "special_stats": {
         "post_closed": {
           "label": "店休明け",
-          "days": 17,
-          "avg_diff": 169.6,
-          "pos_rate": 64.7,
-          "high_rate": 16.7,
-          "avg_games": 3675,
-          "strength_score": 74.6,
+          "days": 18,
+          "avg_diff": 148.3,
+          "pos_rate": 61.1,
+          "high_rate": 16.6,
+          "avg_games": 3763,
+          "strength_score": 72.2,
           "blended_with_hall": false
         },
         "rebound_after_loss": {
@@ -1129,15 +1133,87 @@
         },
         {
           "label": "公式LINE配信なし",
-          "days": 361,
-          "avg_diff": 68.2,
-          "pos_rate": 58.2,
+          "days": 362,
+          "avg_diff": 67.5,
+          "pos_rate": 58.0,
           "high_rate": 12.2,
-          "avg_games": 3462,
-          "strength_score": 61.1,
+          "avg_games": 3467,
+          "strength_score": 61.0,
           "blended_with_hall": false,
           "key": "line_none",
           "source": "LINE"
+        },
+        {
+          "label": "店長X「全身全霊 / 充電完了」翌日",
+          "days": 1,
+          "avg_diff": -213.0,
+          "pos_rate": 0.0,
+          "high_rate": 14.8,
+          "avg_games": 5255,
+          "strength_score": 36.3,
+          "blended_with_hall": true,
+          "key": "x_zenshin",
+          "source": "X"
+        },
+        {
+          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
+          "days": 2,
+          "avg_diff": -148.8,
+          "pos_rate": 0.0,
+          "high_rate": 9.3,
+          "avg_games": 3019,
+          "strength_score": 31.2,
+          "blended_with_hall": true,
+          "key": "x_shindai",
+          "source": "X"
+        },
+        {
+          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
+          "days": 2,
+          "avg_diff": -148.8,
+          "pos_rate": 0.0,
+          "high_rate": 9.3,
+          "avg_games": 3019,
+          "strength_score": 31.2,
+          "blended_with_hall": true,
+          "key": "x_nasp_narabi",
+          "source": "X"
+        },
+        {
+          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
+          "days": 3,
+          "avg_diff": -120.4,
+          "pos_rate": 0.0,
+          "high_rate": 6.8,
+          "avg_games": 2696,
+          "strength_score": 27.0,
+          "blended_with_hall": false,
+          "key": "x_hanahana_jug",
+          "source": "X"
+        },
+        {
+          "label": "参考X「周年月間 / オススメ」翌日",
+          "days": 3,
+          "avg_diff": -120.4,
+          "pos_rate": 0.0,
+          "high_rate": 6.8,
+          "avg_games": 2696,
+          "strength_score": 27.0,
+          "blended_with_hall": false,
+          "key": "x_anniv",
+          "source": "X"
+        },
+        {
+          "label": "参考X投稿あり(全体)の翌日",
+          "days": 3,
+          "avg_diff": -120.4,
+          "pos_rate": 0.0,
+          "high_rate": 6.8,
+          "avg_games": 2696,
+          "strength_score": 27.0,
+          "blended_with_hall": false,
+          "key": "x_any_next",
+          "source": "X"
         },
         {
           "label": "店長X「ﾄﾞｽｺｲ✋ / 白軍手」翌日",
@@ -1149,78 +1225,6 @@
           "strength_score": 18.6,
           "blended_with_hall": true,
           "key": "x_sumo_gunte",
-          "source": "X"
-        },
-        {
-          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
-          "days": 2,
-          "avg_diff": -74.1,
-          "pos_rate": 0.0,
-          "high_rate": 2.8,
-          "avg_games": 1417,
-          "strength_score": 18.6,
-          "blended_with_hall": true,
-          "key": "x_hanahana_jug",
-          "source": "X"
-        },
-        {
-          "label": "参考X「周年月間 / オススメ」翌日",
-          "days": 2,
-          "avg_diff": -74.1,
-          "pos_rate": 0.0,
-          "high_rate": 2.8,
-          "avg_games": 1417,
-          "strength_score": 18.6,
-          "blended_with_hall": true,
-          "key": "x_anniv",
-          "source": "X"
-        },
-        {
-          "label": "参考X投稿あり(全体)の翌日",
-          "days": 2,
-          "avg_diff": -74.1,
-          "pos_rate": 0.0,
-          "high_rate": 2.8,
-          "avg_games": 1417,
-          "strength_score": 18.6,
-          "blended_with_hall": true,
-          "key": "x_any_next",
-          "source": "X"
-        },
-        {
-          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
-          "days": 1,
-          "avg_diff": -84.6,
-          "pos_rate": 0.0,
-          "high_rate": 3.8,
-          "avg_games": 783,
-          "strength_score": 16.1,
-          "blended_with_hall": true,
-          "key": "x_shindai",
-          "source": "X"
-        },
-        {
-          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
-          "days": 1,
-          "avg_diff": -84.6,
-          "pos_rate": 0.0,
-          "high_rate": 3.8,
-          "avg_games": 783,
-          "strength_score": 16.1,
-          "blended_with_hall": true,
-          "key": "x_nasp_narabi",
-          "source": "X"
-        },
-        {
-          "label": "店長X「全身全霊 / 充電完了」翌日",
-          "days": 0,
-          "avg_diff": null,
-          "pos_rate": null,
-          "high_rate": null,
-          "avg_games": 0,
-          "strength_score": 5.0,
-          "blended_with_hall": true,
-          "key": "x_zenshin",
           "source": "X"
         },
         {
@@ -1277,20 +1281,21 @@
       "machine_name": "ニューキングハナハナV-30",
       "short_name": "ニューキンV",
       "category": "ハナハナ",
-      "sample_days": 326,
-      "unit_count": 12,
-      "note": "1/7〜326日実測（12台設置）",
+      "sample_days": 327,
+      "unit_count": 14,
+      "note": "1/7〜327日実測（14台設置）",
       "today_judgement": {
         "date": "2026-12-18",
         "dow": "金",
         "ending": 8,
-        "score": 40.3,
+        "score": 38.8,
         "verdict": "SKIP",
         "verdict_jp": "🛑 見送り推奨（SKIP）",
         "advice": "過去12/1〜実測で回収傾向が強い日。無理に打たず温存を推奨。",
         "reasons": [
           "8のつく日（平均-69.2枚・プラス率30.0%・30日）",
-          "金曜日（平均+10.7枚・プラス率42.9%・49日）"
+          "金曜日（平均+10.7枚・プラス率42.9%・49日）",
+          "前日当該機種回収(-542.9枚)の反動補正(-1.5点)"
         ]
       },
       "forecast_7d": [
@@ -1298,13 +1303,14 @@
           "date": "2026-12-18",
           "dow": "金",
           "ending": 8,
-          "score": 40.3,
+          "score": 38.8,
           "verdict": "SKIP",
           "verdict_jp": "🛑 見送り推奨（SKIP）",
           "advice": "過去12/1〜実測で回収傾向が強い日。無理に打たず温存を推奨。",
           "reasons": [
             "8のつく日（平均-69.2枚・プラス率30.0%・30日）",
-            "金曜日（平均+10.7枚・プラス率42.9%・49日）"
+            "金曜日（平均+10.7枚・プラス率42.9%・49日）",
+            "前日当該機種回収(-542.9枚)の反動補正(-1.5点)"
           ]
         },
         {
@@ -1376,13 +1382,13 @@
           "date": "2026-12-24",
           "dow": "木",
           "ending": 4,
-          "score": 51.4,
+          "score": 51.0,
           "verdict": "CAUTION",
           "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
           "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
           "reasons": [
             "4のつく日（平均+23.0枚・プラス率45.5%・33日）",
-            "木曜日（平均+18.7枚・プラス率38.8%・49日）"
+            "木曜日（平均+7.5枚・プラス率38.0%・50日）"
           ]
         }
       ],
@@ -1433,12 +1439,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 33,
-          "avg_diff": 22.0,
-          "pos_rate": 51.5,
-          "high_rate": 13.1,
-          "avg_games": 5439,
-          "strength_score": 62.0,
+          "days": 34,
+          "avg_diff": 5.4,
+          "pos_rate": 50.0,
+          "high_rate": 13.4,
+          "avg_games": 5465,
+          "strength_score": 60.2,
           "blended_with_hall": false,
           "ending": 7
         }
@@ -1547,12 +1553,12 @@
         },
         {
           "label": "木曜日",
-          "days": 49,
-          "avg_diff": 18.7,
-          "pos_rate": 38.8,
-          "high_rate": 10.7,
-          "avg_games": 2961,
-          "strength_score": 48.0,
+          "days": 50,
+          "avg_diff": 7.5,
+          "pos_rate": 38.0,
+          "high_rate": 10.9,
+          "avg_games": 3027,
+          "strength_score": 47.1,
           "blended_with_hall": false,
           "dow": "木"
         },
@@ -1659,12 +1665,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 33,
-          "avg_diff": 22.0,
-          "pos_rate": 51.5,
-          "high_rate": 13.1,
-          "avg_games": 5439,
-          "strength_score": 62.0,
+          "days": 34,
+          "avg_diff": 5.4,
+          "pos_rate": 50.0,
+          "high_rate": 13.4,
+          "avg_games": 5465,
+          "strength_score": 60.2,
           "blended_with_hall": false,
           "ending": 7
         },
@@ -1694,12 +1700,12 @@
       "special_stats": {
         "post_closed": {
           "label": "店休明け",
-          "days": 15,
-          "avg_diff": 85.0,
-          "pos_rate": 46.7,
-          "high_rate": 14.4,
-          "avg_games": 3760,
-          "strength_score": 61.2,
+          "days": 16,
+          "avg_diff": 45.8,
+          "pos_rate": 43.8,
+          "high_rate": 14.9,
+          "avg_games": 3919,
+          "strength_score": 58.0,
           "blended_with_hall": false
         },
         "rebound_after_loss": {
@@ -1738,15 +1744,87 @@
         },
         {
           "label": "公式LINE配信なし",
-          "days": 326,
-          "avg_diff": 3.2,
-          "pos_rate": 43.9,
-          "high_rate": 10.4,
-          "avg_games": 3544,
-          "strength_score": 49.5,
+          "days": 327,
+          "avg_diff": 1.5,
+          "pos_rate": 43.7,
+          "high_rate": 10.5,
+          "avg_games": 3552,
+          "strength_score": 49.4,
           "blended_with_hall": false,
           "key": "line_none",
           "source": "LINE"
+        },
+        {
+          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
+          "days": 2,
+          "avg_diff": -254.8,
+          "pos_rate": 50.0,
+          "high_rate": 10.7,
+          "avg_games": 3680,
+          "strength_score": 36.4,
+          "blended_with_hall": true,
+          "key": "x_shindai",
+          "source": "X"
+        },
+        {
+          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
+          "days": 2,
+          "avg_diff": -254.8,
+          "pos_rate": 50.0,
+          "high_rate": 10.7,
+          "avg_games": 3680,
+          "strength_score": 36.4,
+          "blended_with_hall": true,
+          "key": "x_nasp_narabi",
+          "source": "X"
+        },
+        {
+          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
+          "days": 3,
+          "avg_diff": -208.8,
+          "pos_rate": 33.3,
+          "high_rate": 12.7,
+          "avg_games": 3943,
+          "strength_score": 33.2,
+          "blended_with_hall": false,
+          "key": "x_hanahana_jug",
+          "source": "X"
+        },
+        {
+          "label": "参考X「周年月間 / オススメ」翌日",
+          "days": 3,
+          "avg_diff": -208.8,
+          "pos_rate": 33.3,
+          "high_rate": 12.7,
+          "avg_games": 3943,
+          "strength_score": 33.2,
+          "blended_with_hall": false,
+          "key": "x_anniv",
+          "source": "X"
+        },
+        {
+          "label": "参考X投稿あり(全体)の翌日",
+          "days": 3,
+          "avg_diff": -208.8,
+          "pos_rate": 33.3,
+          "high_rate": 12.7,
+          "avg_games": 3943,
+          "strength_score": 33.2,
+          "blended_with_hall": false,
+          "key": "x_any_next",
+          "source": "X"
+        },
+        {
+          "label": "店長X「全身全霊 / 充電完了」翌日",
+          "days": 1,
+          "avg_diff": -542.9,
+          "pos_rate": 0.0,
+          "high_rate": 21.4,
+          "avg_games": 6301,
+          "strength_score": 32.7,
+          "blended_with_hall": true,
+          "key": "x_zenshin",
+          "source": "X"
         },
         {
           "label": "店長X「ﾄﾞｽｺｲ✋ / 白軍手」翌日",
@@ -1758,78 +1836,6 @@
           "strength_score": 32.3,
           "blended_with_hall": true,
           "key": "x_sumo_gunte",
-          "source": "X"
-        },
-        {
-          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
-          "days": 2,
-          "avg_diff": -41.7,
-          "pos_rate": 50.0,
-          "high_rate": 8.4,
-          "avg_games": 2764,
-          "strength_score": 32.3,
-          "blended_with_hall": true,
-          "key": "x_hanahana_jug",
-          "source": "X"
-        },
-        {
-          "label": "参考X「周年月間 / オススメ」翌日",
-          "days": 2,
-          "avg_diff": -41.7,
-          "pos_rate": 50.0,
-          "high_rate": 8.4,
-          "avg_games": 2764,
-          "strength_score": 32.3,
-          "blended_with_hall": true,
-          "key": "x_anniv",
-          "source": "X"
-        },
-        {
-          "label": "参考X投稿あり(全体)の翌日",
-          "days": 2,
-          "avg_diff": -41.7,
-          "pos_rate": 50.0,
-          "high_rate": 8.4,
-          "avg_games": 2764,
-          "strength_score": 32.3,
-          "blended_with_hall": true,
-          "key": "x_any_next",
-          "source": "X"
-        },
-        {
-          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
-          "days": 1,
-          "avg_diff": 33.3,
-          "pos_rate": 100.0,
-          "high_rate": 0.0,
-          "avg_games": 1059,
-          "strength_score": 30.9,
-          "blended_with_hall": true,
-          "key": "x_shindai",
-          "source": "X"
-        },
-        {
-          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
-          "days": 1,
-          "avg_diff": 33.3,
-          "pos_rate": 100.0,
-          "high_rate": 0.0,
-          "avg_games": 1059,
-          "strength_score": 30.9,
-          "blended_with_hall": true,
-          "key": "x_nasp_narabi",
-          "source": "X"
-        },
-        {
-          "label": "店長X「全身全霊 / 充電完了」翌日",
-          "days": 0,
-          "avg_diff": null,
-          "pos_rate": null,
-          "high_rate": null,
-          "avg_games": 0,
-          "strength_score": 5.0,
-          "blended_with_hall": true,
-          "key": "x_zenshin",
           "source": "X"
         },
         {
@@ -1886,20 +1892,21 @@
       "machine_name": "ドラゴンハナハナ～閃光～-30",
       "short_name": "ドラハナ閃光",
       "category": "ハナハナ",
-      "sample_days": 359,
-      "unit_count": 6,
-      "note": "12/1〜359日実測（6台設置）",
+      "sample_days": 360,
+      "unit_count": 4,
+      "note": "12/1〜360日実測（4台設置）",
       "today_judgement": {
         "date": "2026-12-18",
         "dow": "金",
         "ending": 8,
-        "score": 45.4,
-        "verdict": "CAUTION",
-        "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
-        "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
+        "score": 40.4,
+        "verdict": "SKIP",
+        "verdict_jp": "🛑 見送り推奨（SKIP）",
+        "advice": "過去12/1〜実測で回収傾向が強い日。無理に打たず温存を推奨。",
         "reasons": [
           "8のつく日（平均-65.1枚・プラス率45.5%・33日）",
-          "金曜日（平均+32.5枚・プラス率50.0%・54日）"
+          "金曜日（平均+32.5枚・プラス率50.0%・54日）",
+          "前日当該機種が大幅プラス(+900.0枚)のため反動注意(-5.0点)"
         ]
       },
       "forecast_7d": [
@@ -1907,13 +1914,14 @@
           "date": "2026-12-18",
           "dow": "金",
           "ending": 8,
-          "score": 45.4,
-          "verdict": "CAUTION",
-          "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
-          "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
+          "score": 40.4,
+          "verdict": "SKIP",
+          "verdict_jp": "🛑 見送り推奨（SKIP）",
+          "advice": "過去12/1〜実測で回収傾向が強い日。無理に打たず温存を推奨。",
           "reasons": [
             "8のつく日（平均-65.1枚・プラス率45.5%・33日）",
-            "金曜日（平均+32.5枚・プラス率50.0%・54日）"
+            "金曜日（平均+32.5枚・プラス率50.0%・54日）",
+            "前日当該機種が大幅プラス(+900.0枚)のため反動注意(-5.0点)"
           ]
         },
         {
@@ -1985,13 +1993,13 @@
           "date": "2026-12-24",
           "dow": "木",
           "ending": 4,
-          "score": 58.9,
+          "score": 59.9,
           "verdict": "PLAY",
           "verdict_jp": "✅ 厳選狙い（PLAY）",
           "advice": "戦える水準。本命1〜3位の根拠が明確な台番に絞って勝負推奨。",
           "reasons": [
             "4のつく日（平均+115.1枚・プラス率56.8%・37日）",
-            "木曜日（平均+70.9枚・プラス率55.6%・54日）"
+            "木曜日（平均+86.0枚・プラス率56.4%・55日）"
           ]
         }
       ],
@@ -2009,12 +2017,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 269.0,
-          "pos_rate": 58.3,
-          "high_rate": 24.9,
-          "avg_games": 5624,
-          "strength_score": 91.6,
+          "days": 37,
+          "avg_diff": 286.0,
+          "pos_rate": 59.5,
+          "high_rate": 25.5,
+          "avg_games": 5662,
+          "strength_score": 93.8,
           "blended_with_hall": false,
           "ending": 7
         },
@@ -2156,12 +2164,12 @@
         },
         {
           "label": "木曜日",
-          "days": 54,
-          "avg_diff": 70.9,
-          "pos_rate": 55.6,
-          "high_rate": 10.5,
-          "avg_games": 2483,
-          "strength_score": 56.8,
+          "days": 55,
+          "avg_diff": 86.0,
+          "pos_rate": 56.4,
+          "high_rate": 11.2,
+          "avg_games": 2566,
+          "strength_score": 59.0,
           "blended_with_hall": false,
           "dow": "木"
         },
@@ -2268,12 +2276,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 269.0,
-          "pos_rate": 58.3,
-          "high_rate": 24.9,
-          "avg_games": 5624,
-          "strength_score": 91.6,
+          "days": 37,
+          "avg_diff": 286.0,
+          "pos_rate": 59.5,
+          "high_rate": 25.5,
+          "avg_games": 5662,
+          "strength_score": 93.8,
           "blended_with_hall": false,
           "ending": 7
         },
@@ -2303,12 +2311,12 @@
       "special_stats": {
         "post_closed": {
           "label": "店休明け",
-          "days": 17,
-          "avg_diff": 159.6,
-          "pos_rate": 64.7,
-          "high_rate": 13.0,
-          "avg_games": 3557,
-          "strength_score": 71.7,
+          "days": 18,
+          "avg_diff": 200.7,
+          "pos_rate": 66.7,
+          "high_rate": 15.1,
+          "avg_games": 3750,
+          "strength_score": 77.4,
           "blended_with_hall": false
         },
         "rebound_after_loss": {
@@ -2334,6 +2342,90 @@
       },
       "signal_stats": [
         {
+          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
+          "days": 2,
+          "avg_diff": 475.0,
+          "pos_rate": 100.0,
+          "high_rate": 25.0,
+          "avg_games": 3602,
+          "strength_score": 78.6,
+          "blended_with_hall": true,
+          "key": "x_shindai",
+          "source": "X"
+        },
+        {
+          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
+          "days": 2,
+          "avg_diff": 475.0,
+          "pos_rate": 100.0,
+          "high_rate": 25.0,
+          "avg_games": 3602,
+          "strength_score": 78.6,
+          "blended_with_hall": true,
+          "key": "x_nasp_narabi",
+          "source": "X"
+        },
+        {
+          "label": "店長X「全身全霊 / 充電完了」翌日",
+          "days": 1,
+          "avg_diff": 900.0,
+          "pos_rate": 100.0,
+          "high_rate": 50.0,
+          "avg_games": 7027,
+          "strength_score": 73.0,
+          "blended_with_hall": true,
+          "key": "x_zenshin",
+          "source": "X"
+        },
+        {
+          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
+          "days": 3,
+          "avg_diff": 316.7,
+          "pos_rate": 66.7,
+          "high_rate": 16.7,
+          "avg_games": 3113,
+          "strength_score": 68.8,
+          "blended_with_hall": false,
+          "key": "x_hanahana_jug",
+          "source": "X"
+        },
+        {
+          "label": "参考X「周年月間 / オススメ」翌日",
+          "days": 3,
+          "avg_diff": 316.7,
+          "pos_rate": 66.7,
+          "high_rate": 16.7,
+          "avg_games": 3113,
+          "strength_score": 68.8,
+          "blended_with_hall": false,
+          "key": "x_anniv",
+          "source": "X"
+        },
+        {
+          "label": "参考X投稿あり(全体)の翌日",
+          "days": 3,
+          "avg_diff": 316.7,
+          "pos_rate": 66.7,
+          "high_rate": 16.7,
+          "avg_games": 3113,
+          "strength_score": 68.8,
+          "blended_with_hall": false,
+          "key": "x_any_next",
+          "source": "X"
+        },
+        {
+          "label": "公式LINE配信なし",
+          "days": 360,
+          "avg_diff": 52.1,
+          "pos_rate": 47.2,
+          "high_rate": 13.2,
+          "avg_games": 3171,
+          "strength_score": 55.6,
+          "blended_with_hall": false,
+          "key": "line_none",
+          "source": "LINE"
+        },
+        {
           "label": "参考X投稿なしの翌日",
           "days": 357,
           "avg_diff": 49.9,
@@ -2346,42 +2438,6 @@
           "source": "X"
         },
         {
-          "label": "公式LINE配信なし",
-          "days": 359,
-          "avg_diff": 49.7,
-          "pos_rate": 47.1,
-          "high_rate": 13.1,
-          "avg_games": 3161,
-          "strength_score": 55.2,
-          "blended_with_hall": false,
-          "key": "line_none",
-          "source": "LINE"
-        },
-        {
-          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
-          "days": 1,
-          "avg_diff": 50.0,
-          "pos_rate": 100.0,
-          "high_rate": 0.0,
-          "avg_games": 176,
-          "strength_score": 30.9,
-          "blended_with_hall": true,
-          "key": "x_shindai",
-          "source": "X"
-        },
-        {
-          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
-          "days": 1,
-          "avg_diff": 50.0,
-          "pos_rate": 100.0,
-          "high_rate": 0.0,
-          "avg_games": 176,
-          "strength_score": 30.9,
-          "blended_with_hall": true,
-          "key": "x_nasp_narabi",
-          "source": "X"
-        },
-        {
           "label": "店長X「ﾄﾞｽｺｲ✋ / 白軍手」翌日",
           "days": 2,
           "avg_diff": 25.0,
@@ -2391,54 +2447,6 @@
           "strength_score": 30.7,
           "blended_with_hall": true,
           "key": "x_sumo_gunte",
-          "source": "X"
-        },
-        {
-          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
-          "days": 2,
-          "avg_diff": 25.0,
-          "pos_rate": 50.0,
-          "high_rate": 0.0,
-          "avg_games": 1156,
-          "strength_score": 30.7,
-          "blended_with_hall": true,
-          "key": "x_hanahana_jug",
-          "source": "X"
-        },
-        {
-          "label": "参考X「周年月間 / オススメ」翌日",
-          "days": 2,
-          "avg_diff": 25.0,
-          "pos_rate": 50.0,
-          "high_rate": 0.0,
-          "avg_games": 1156,
-          "strength_score": 30.7,
-          "blended_with_hall": true,
-          "key": "x_anniv",
-          "source": "X"
-        },
-        {
-          "label": "参考X投稿あり(全体)の翌日",
-          "days": 2,
-          "avg_diff": 25.0,
-          "pos_rate": 50.0,
-          "high_rate": 0.0,
-          "avg_games": 1156,
-          "strength_score": 30.7,
-          "blended_with_hall": true,
-          "key": "x_any_next",
-          "source": "X"
-        },
-        {
-          "label": "店長X「全身全霊 / 充電完了」翌日",
-          "days": 0,
-          "avg_diff": null,
-          "pos_rate": null,
-          "high_rate": null,
-          "avg_games": 0,
-          "strength_score": 5.0,
-          "blended_with_hall": true,
-          "key": "x_zenshin",
           "source": "X"
         },
         {
@@ -2657,7 +2665,7 @@
           "pos_rate": 35.5,
           "high_rate": 16.1,
           "avg_games": 2012,
-          "strength_score": 56.1,
+          "strength_score": 56.2,
           "blended_with_hall": false,
           "dow": "木"
         }
@@ -2771,7 +2779,7 @@
           "pos_rate": 35.5,
           "high_rate": 16.1,
           "avg_games": 2012,
-          "strength_score": 56.1,
+          "strength_score": 56.2,
           "blended_with_hall": false,
           "dow": "木"
         },
@@ -2918,7 +2926,7 @@
           "pos_rate": 40.0,
           "high_rate": 20.0,
           "avg_games": 2865,
-          "strength_score": 83.5,
+          "strength_score": 83.8,
           "blended_with_hall": false
         },
         "rebound_after_loss": {
@@ -2968,15 +2976,15 @@
           "source": "LINE"
         },
         {
-          "label": "店長X「ﾄﾞｽｺｲ✋ / 白軍手」翌日",
-          "days": 2,
-          "avg_diff": 100.0,
-          "pos_rate": 50.0,
-          "high_rate": 0.0,
-          "avg_games": 844,
-          "strength_score": 33.7,
+          "label": "店長X「全身全霊 / 充電完了」翌日",
+          "days": 0,
+          "avg_diff": null,
+          "pos_rate": null,
+          "high_rate": null,
+          "avg_games": 0,
+          "strength_score": 43.5,
           "blended_with_hall": true,
-          "key": "x_sumo_gunte",
+          "key": "x_zenshin",
           "source": "X"
         },
         {
@@ -2986,7 +2994,7 @@
           "pos_rate": 50.0,
           "high_rate": 0.0,
           "avg_games": 844,
-          "strength_score": 33.7,
+          "strength_score": 43.3,
           "blended_with_hall": true,
           "key": "x_hanahana_jug",
           "source": "X"
@@ -2998,7 +3006,7 @@
           "pos_rate": 50.0,
           "high_rate": 0.0,
           "avg_games": 844,
-          "strength_score": 33.7,
+          "strength_score": 43.3,
           "blended_with_hall": true,
           "key": "x_anniv",
           "source": "X"
@@ -3010,7 +3018,7 @@
           "pos_rate": 50.0,
           "high_rate": 0.0,
           "avg_games": 844,
-          "strength_score": 33.7,
+          "strength_score": 43.3,
           "blended_with_hall": true,
           "key": "x_any_next",
           "source": "X"
@@ -3022,7 +3030,7 @@
           "pos_rate": 0.0,
           "high_rate": 0.0,
           "avg_games": 293,
-          "strength_score": 17.7,
+          "strength_score": 35.9,
           "blended_with_hall": true,
           "key": "x_shindai",
           "source": "X"
@@ -3034,21 +3042,21 @@
           "pos_rate": 0.0,
           "high_rate": 0.0,
           "avg_games": 293,
-          "strength_score": 17.7,
+          "strength_score": 35.9,
           "blended_with_hall": true,
           "key": "x_nasp_narabi",
           "source": "X"
         },
         {
-          "label": "店長X「全身全霊 / 充電完了」翌日",
-          "days": 0,
-          "avg_diff": null,
-          "pos_rate": null,
-          "high_rate": null,
-          "avg_games": 0,
-          "strength_score": 5.0,
+          "label": "店長X「ﾄﾞｽｺｲ✋ / 白軍手」翌日",
+          "days": 2,
+          "avg_diff": 100.0,
+          "pos_rate": 50.0,
+          "high_rate": 0.0,
+          "avg_games": 844,
+          "strength_score": 33.7,
           "blended_with_hall": true,
-          "key": "x_zenshin",
+          "key": "x_sumo_gunte",
           "source": "X"
         },
         {
@@ -3105,9 +3113,9 @@
       "machine_name": "ハッピージャグラーVIII",
       "short_name": "ハッピーVIII",
       "category": "ジャグラー",
-      "sample_days": 361,
+      "sample_days": 362,
       "unit_count": 12,
-      "note": "12/1〜361日実測（12台設置）",
+      "note": "12/1〜362日実測（12台設置）",
       "today_judgement": {
         "date": "2026-12-18",
         "dow": "金",
@@ -3210,7 +3218,7 @@
           "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
           "reasons": [
             "4のつく日（平均-18.2枚・プラス率48.6%・37日）",
-            "木曜日（平均-2.2枚・プラス率53.7%・54日）"
+            "木曜日（平均-2.7枚・プラス率52.7%・55日）"
           ]
         }
       ],
@@ -3228,12 +3236,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 9.0,
-          "pos_rate": 55.6,
-          "high_rate": 17.8,
-          "avg_games": 3999,
-          "strength_score": 60.8,
+          "days": 37,
+          "avg_diff": 7.9,
+          "pos_rate": 54.1,
+          "high_rate": 18.0,
+          "avg_games": 4003,
+          "strength_score": 60.3,
           "blended_with_hall": false,
           "ending": 7
         },
@@ -3375,11 +3383,11 @@
         },
         {
           "label": "木曜日",
-          "days": 54,
-          "avg_diff": -2.2,
-          "pos_rate": 53.7,
-          "high_rate": 6.5,
-          "avg_games": 1867,
+          "days": 55,
+          "avg_diff": -2.7,
+          "pos_rate": 52.7,
+          "high_rate": 6.8,
+          "avg_games": 1908,
           "strength_score": 45.9,
           "blended_with_hall": false,
           "dow": "木"
@@ -3487,12 +3495,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 9.0,
-          "pos_rate": 55.6,
-          "high_rate": 17.8,
-          "avg_games": 3999,
-          "strength_score": 60.8,
+          "days": 37,
+          "avg_diff": 7.9,
+          "pos_rate": 54.1,
+          "high_rate": 18.0,
+          "avg_games": 4003,
+          "strength_score": 60.3,
           "blended_with_hall": false,
           "ending": 7
         },
@@ -3522,12 +3530,12 @@
       "special_stats": {
         "post_closed": {
           "label": "店休明け",
-          "days": 17,
-          "avg_diff": 37.2,
-          "pos_rate": 70.6,
-          "high_rate": 7.8,
-          "avg_games": 2112,
-          "strength_score": 57.3,
+          "days": 18,
+          "avg_diff": 33.3,
+          "pos_rate": 66.7,
+          "high_rate": 8.8,
+          "avg_games": 2225,
+          "strength_score": 56.7,
           "blended_with_hall": false
         },
         "rebound_after_loss": {
@@ -3553,16 +3561,64 @@
       },
       "signal_stats": [
         {
-          "label": "公式LINE配信なし",
-          "days": 361,
-          "avg_diff": 0.6,
-          "pos_rate": 47.4,
-          "high_rate": 9.5,
-          "avg_games": 2506,
-          "strength_score": 47.1,
+          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
+          "days": 2,
+          "avg_diff": 83.4,
+          "pos_rate": 50.0,
+          "high_rate": 25.0,
+          "avg_games": 4120,
+          "strength_score": 56.4,
+          "blended_with_hall": true,
+          "key": "x_shindai",
+          "source": "X"
+        },
+        {
+          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
+          "days": 2,
+          "avg_diff": 83.4,
+          "pos_rate": 50.0,
+          "high_rate": 25.0,
+          "avg_games": 4120,
+          "strength_score": 56.4,
+          "blended_with_hall": true,
+          "key": "x_nasp_narabi",
+          "source": "X"
+        },
+        {
+          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
+          "days": 3,
+          "avg_diff": 47.2,
+          "pos_rate": 33.3,
+          "high_rate": 19.4,
+          "avg_games": 3121,
+          "strength_score": 48.0,
           "blended_with_hall": false,
-          "key": "line_none",
-          "source": "LINE"
+          "key": "x_hanahana_jug",
+          "source": "X"
+        },
+        {
+          "label": "参考X「周年月間 / オススメ」翌日",
+          "days": 3,
+          "avg_diff": 47.2,
+          "pos_rate": 33.3,
+          "high_rate": 19.4,
+          "avg_games": 3121,
+          "strength_score": 48.0,
+          "blended_with_hall": false,
+          "key": "x_anniv",
+          "source": "X"
+        },
+        {
+          "label": "参考X投稿あり(全体)の翌日",
+          "days": 3,
+          "avg_diff": 47.2,
+          "pos_rate": 33.3,
+          "high_rate": 19.4,
+          "avg_games": 3121,
+          "strength_score": 48.0,
+          "blended_with_hall": false,
+          "key": "x_any_next",
+          "source": "X"
         },
         {
           "label": "参考X投稿なしの翌日",
@@ -3577,27 +3633,27 @@
           "source": "X"
         },
         {
-          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
-          "days": 1,
-          "avg_diff": 200.0,
-          "pos_rate": 100.0,
-          "high_rate": 25.0,
-          "avg_games": 4094,
-          "strength_score": 43.4,
-          "blended_with_hall": true,
-          "key": "x_shindai",
-          "source": "X"
+          "label": "公式LINE配信なし",
+          "days": 362,
+          "avg_diff": 0.5,
+          "pos_rate": 47.2,
+          "high_rate": 9.5,
+          "avg_games": 2511,
+          "strength_score": 47.0,
+          "blended_with_hall": false,
+          "key": "line_none",
+          "source": "LINE"
         },
         {
-          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
+          "label": "店長X「全身全霊 / 充電完了」翌日",
           "days": 1,
-          "avg_diff": 200.0,
-          "pos_rate": 100.0,
+          "avg_diff": -33.3,
+          "pos_rate": 0.0,
           "high_rate": 25.0,
-          "avg_games": 4094,
-          "strength_score": 43.4,
+          "avg_games": 4146,
+          "strength_score": 42.5,
           "blended_with_hall": true,
-          "key": "x_nasp_narabi",
+          "key": "x_zenshin",
           "source": "X"
         },
         {
@@ -3610,54 +3666,6 @@
           "strength_score": 40.3,
           "blended_with_hall": true,
           "key": "x_sumo_gunte",
-          "source": "X"
-        },
-        {
-          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
-          "days": 2,
-          "avg_diff": 87.5,
-          "pos_rate": 50.0,
-          "high_rate": 16.7,
-          "avg_games": 2609,
-          "strength_score": 40.3,
-          "blended_with_hall": true,
-          "key": "x_hanahana_jug",
-          "source": "X"
-        },
-        {
-          "label": "参考X「周年月間 / オススメ」翌日",
-          "days": 2,
-          "avg_diff": 87.5,
-          "pos_rate": 50.0,
-          "high_rate": 16.7,
-          "avg_games": 2609,
-          "strength_score": 40.3,
-          "blended_with_hall": true,
-          "key": "x_anniv",
-          "source": "X"
-        },
-        {
-          "label": "参考X投稿あり(全体)の翌日",
-          "days": 2,
-          "avg_diff": 87.5,
-          "pos_rate": 50.0,
-          "high_rate": 16.7,
-          "avg_games": 2609,
-          "strength_score": 40.3,
-          "blended_with_hall": true,
-          "key": "x_any_next",
-          "source": "X"
-        },
-        {
-          "label": "店長X「全身全霊 / 充電完了」翌日",
-          "days": 0,
-          "avg_diff": null,
-          "pos_rate": null,
-          "high_rate": null,
-          "avg_games": 0,
-          "strength_score": 5.0,
-          "blended_with_hall": true,
-          "key": "x_zenshin",
           "source": "X"
         },
         {
@@ -3714,20 +3722,21 @@
       "machine_name": "ファンキージャグラー2KT",
       "short_name": "ファンキー2",
       "category": "ジャグラー",
-      "sample_days": 361,
+      "sample_days": 362,
       "unit_count": 12,
-      "note": "12/1〜361日実測（12台設置）",
+      "note": "12/1〜362日実測（12台設置）",
       "today_judgement": {
         "date": "2026-12-18",
         "dow": "金",
         "ending": 8,
-        "score": 41.8,
+        "score": 36.8,
         "verdict": "SKIP",
         "verdict_jp": "🛑 見送り推奨（SKIP）",
         "advice": "過去12/1〜実測で回収傾向が強い日。無理に打たず温存を推奨。",
         "reasons": [
           "8のつく日（平均-43.9枚・プラス率42.4%・33日）",
-          "金曜日（平均+10.6枚・プラス率44.4%・54日）"
+          "金曜日（平均+10.6枚・プラス率44.4%・54日）",
+          "前日当該機種が大幅プラス(+550.0枚)のため反動注意(-5.0点)"
         ]
       },
       "forecast_7d": [
@@ -3735,13 +3744,14 @@
           "date": "2026-12-18",
           "dow": "金",
           "ending": 8,
-          "score": 41.8,
+          "score": 36.8,
           "verdict": "SKIP",
           "verdict_jp": "🛑 見送り推奨（SKIP）",
           "advice": "過去12/1〜実測で回収傾向が強い日。無理に打たず温存を推奨。",
           "reasons": [
             "8のつく日（平均-43.9枚・プラス率42.4%・33日）",
-            "金曜日（平均+10.6枚・プラス率44.4%・54日）"
+            "金曜日（平均+10.6枚・プラス率44.4%・54日）",
+            "前日当該機種が大幅プラス(+550.0枚)のため反動注意(-5.0点)"
           ]
         },
         {
@@ -3814,13 +3824,13 @@
           "date": "2026-12-24",
           "dow": "木",
           "ending": 4,
-          "score": 49.9,
+          "score": 50.5,
           "verdict": "CAUTION",
           "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
           "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
           "reasons": [
             "4のつく日（平均+22.1枚・プラス率48.6%・37日）",
-            "木曜日（平均+30.3枚・プラス率46.3%・54日）"
+            "木曜日（平均+39.7枚・プラス率47.3%・55日）"
           ]
         }
       ],
@@ -3837,6 +3847,17 @@
           "ending": 5
         },
         {
+          "label": "7のつく日",
+          "days": 37,
+          "avg_diff": 108.3,
+          "pos_rate": 70.3,
+          "high_rate": 17.1,
+          "avg_games": 4345,
+          "strength_score": 74.8,
+          "blended_with_hall": false,
+          "ending": 7
+        },
+        {
           "label": "1のつく日",
           "days": 45,
           "avg_diff": 144.1,
@@ -3846,17 +3867,6 @@
           "strength_score": 73.5,
           "blended_with_hall": false,
           "ending": 1
-        },
-        {
-          "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 96.1,
-          "pos_rate": 69.4,
-          "high_rate": 17.1,
-          "avg_games": 4336,
-          "strength_score": 73.4,
-          "blended_with_hall": false,
-          "ending": 7
         },
         {
           "label": "土曜日",
@@ -3985,12 +3995,12 @@
         },
         {
           "label": "木曜日",
-          "days": 54,
-          "avg_diff": 30.3,
-          "pos_rate": 46.3,
-          "high_rate": 9.4,
-          "avg_games": 2396,
-          "strength_score": 49.3,
+          "days": 55,
+          "avg_diff": 39.7,
+          "pos_rate": 47.3,
+          "high_rate": 9.5,
+          "avg_games": 2437,
+          "strength_score": 50.6,
           "blended_with_hall": false,
           "dow": "木"
         },
@@ -4097,12 +4107,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 96.1,
-          "pos_rate": 69.4,
+          "days": 37,
+          "avg_diff": 108.3,
+          "pos_rate": 70.3,
           "high_rate": 17.1,
-          "avg_games": 4336,
-          "strength_score": 73.4,
+          "avg_games": 4345,
+          "strength_score": 74.8,
           "blended_with_hall": false,
           "ending": 7
         },
@@ -4132,12 +4142,12 @@
       "special_stats": {
         "post_closed": {
           "label": "店休明け",
-          "days": 17,
-          "avg_diff": -29.9,
-          "pos_rate": 47.1,
-          "high_rate": 10.8,
-          "avg_games": 2457,
-          "strength_score": 46.9,
+          "days": 18,
+          "avg_diff": 2.3,
+          "pos_rate": 50.0,
+          "high_rate": 11.1,
+          "avg_games": 2579,
+          "strength_score": 51.0,
           "blended_with_hall": false
         },
         "rebound_after_loss": {
@@ -4163,6 +4173,90 @@
       },
       "signal_stats": [
         {
+          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
+          "days": 2,
+          "avg_diff": 337.5,
+          "pos_rate": 100.0,
+          "high_rate": 12.5,
+          "avg_games": 4189,
+          "strength_score": 73.3,
+          "blended_with_hall": true,
+          "key": "x_shindai",
+          "source": "X"
+        },
+        {
+          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
+          "days": 2,
+          "avg_diff": 337.5,
+          "pos_rate": 100.0,
+          "high_rate": 12.5,
+          "avg_games": 4189,
+          "strength_score": 73.3,
+          "blended_with_hall": true,
+          "key": "x_nasp_narabi",
+          "source": "X"
+        },
+        {
+          "label": "店長X「全身全霊 / 充電完了」翌日",
+          "days": 1,
+          "avg_diff": 550.0,
+          "pos_rate": 100.0,
+          "high_rate": 16.7,
+          "avg_games": 4654,
+          "strength_score": 66.2,
+          "blended_with_hall": true,
+          "key": "x_zenshin",
+          "source": "X"
+        },
+        {
+          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
+          "days": 3,
+          "avg_diff": 155.6,
+          "pos_rate": 66.7,
+          "high_rate": 8.3,
+          "avg_games": 3192,
+          "strength_score": 57.4,
+          "blended_with_hall": false,
+          "key": "x_hanahana_jug",
+          "source": "X"
+        },
+        {
+          "label": "参考X「周年月間 / オススメ」翌日",
+          "days": 3,
+          "avg_diff": 155.6,
+          "pos_rate": 66.7,
+          "high_rate": 8.3,
+          "avg_games": 3192,
+          "strength_score": 57.4,
+          "blended_with_hall": false,
+          "key": "x_anniv",
+          "source": "X"
+        },
+        {
+          "label": "参考X投稿あり(全体)の翌日",
+          "days": 3,
+          "avg_diff": 155.6,
+          "pos_rate": 66.7,
+          "high_rate": 8.3,
+          "avg_games": 3192,
+          "strength_score": 57.4,
+          "blended_with_hall": false,
+          "key": "x_any_next",
+          "source": "X"
+        },
+        {
+          "label": "公式LINE配信なし",
+          "days": 362,
+          "avg_diff": 23.7,
+          "pos_rate": 49.2,
+          "high_rate": 10.2,
+          "avg_games": 2895,
+          "strength_score": 51.3,
+          "blended_with_hall": false,
+          "key": "line_none",
+          "source": "LINE"
+        },
+        {
           "label": "参考X投稿なしの翌日",
           "days": 359,
           "avg_diff": 22.6,
@@ -4175,42 +4269,6 @@
           "source": "X"
         },
         {
-          "label": "公式LINE配信なし",
-          "days": 361,
-          "avg_diff": 22.3,
-          "pos_rate": 49.0,
-          "high_rate": 10.2,
-          "avg_games": 2890,
-          "strength_score": 51.1,
-          "blended_with_hall": false,
-          "key": "line_none",
-          "source": "LINE"
-        },
-        {
-          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
-          "days": 1,
-          "avg_diff": 125.0,
-          "pos_rate": 100.0,
-          "high_rate": 8.3,
-          "avg_games": 3723,
-          "strength_score": 37.7,
-          "blended_with_hall": true,
-          "key": "x_shindai",
-          "source": "X"
-        },
-        {
-          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
-          "days": 1,
-          "avg_diff": 125.0,
-          "pos_rate": 100.0,
-          "high_rate": 8.3,
-          "avg_games": 3723,
-          "strength_score": 37.7,
-          "blended_with_hall": true,
-          "key": "x_nasp_narabi",
-          "source": "X"
-        },
-        {
           "label": "店長X「ﾄﾞｽｺｲ✋ / 白軍手」翌日",
           "days": 2,
           "avg_diff": -41.7,
@@ -4220,54 +4278,6 @@
           "strength_score": 30.7,
           "blended_with_hall": true,
           "key": "x_sumo_gunte",
-          "source": "X"
-        },
-        {
-          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
-          "days": 2,
-          "avg_diff": -41.7,
-          "pos_rate": 50.0,
-          "high_rate": 4.2,
-          "avg_games": 2462,
-          "strength_score": 30.7,
-          "blended_with_hall": true,
-          "key": "x_hanahana_jug",
-          "source": "X"
-        },
-        {
-          "label": "参考X「周年月間 / オススメ」翌日",
-          "days": 2,
-          "avg_diff": -41.7,
-          "pos_rate": 50.0,
-          "high_rate": 4.2,
-          "avg_games": 2462,
-          "strength_score": 30.7,
-          "blended_with_hall": true,
-          "key": "x_anniv",
-          "source": "X"
-        },
-        {
-          "label": "参考X投稿あり(全体)の翌日",
-          "days": 2,
-          "avg_diff": -41.7,
-          "pos_rate": 50.0,
-          "high_rate": 4.2,
-          "avg_games": 2462,
-          "strength_score": 30.7,
-          "blended_with_hall": true,
-          "key": "x_any_next",
-          "source": "X"
-        },
-        {
-          "label": "店長X「全身全霊 / 充電完了」翌日",
-          "days": 0,
-          "avg_diff": null,
-          "pos_rate": null,
-          "high_rate": null,
-          "avg_games": 0,
-          "strength_score": 5.0,
-          "blended_with_hall": true,
-          "key": "x_zenshin",
           "source": "X"
         },
         {
@@ -4324,9 +4334,9 @@
       "machine_name": "マイジャグラーVI",
       "short_name": "マイジャグVI",
       "category": "ジャグラー",
-      "sample_days": 46,
+      "sample_days": 47,
       "unit_count": 12,
-      "note": "10/29〜46日実測（12台設置）",
+      "note": "10/29〜47日実測（12台設置）",
       "today_judgement": {
         "date": "2026-12-18",
         "dow": "金",
@@ -4423,17 +4433,28 @@
           "date": "2026-12-24",
           "dow": "木",
           "ending": 4,
-          "score": 55.4,
+          "score": 58.2,
           "verdict": "PLAY",
           "verdict_jp": "✅ 厳選狙い（PLAY）",
           "advice": "戦える水準。本命1〜3位の根拠が明確な台番に絞って勝負推奨。",
           "reasons": [
             "4のつく日（平均+17.3枚・プラス率60.0%・5日）",
-            "木曜日（平均+3.1枚・プラス率42.9%・7日）"
+            "木曜日（平均+35.0枚・プラス率50.0%・8日）"
           ]
         }
       ],
       "best_conditions": [
+        {
+          "label": "7のつく日",
+          "days": 5,
+          "avg_diff": 91.3,
+          "pos_rate": 80.0,
+          "high_rate": 13.0,
+          "avg_games": 6224,
+          "strength_score": 79.0,
+          "blended_with_hall": false,
+          "ending": 7
+        },
         {
           "label": "土曜日",
           "days": 7,
@@ -4444,17 +4465,6 @@
           "strength_score": 77.3,
           "blended_with_hall": false,
           "dow": "土"
-        },
-        {
-          "label": "7のつく日",
-          "days": 4,
-          "avg_diff": 49.6,
-          "pos_rate": 75.0,
-          "high_rate": 10.0,
-          "avg_games": 6069,
-          "strength_score": 74.4,
-          "blended_with_hall": false,
-          "ending": 7
         },
         {
           "label": "3のつく日",
@@ -4536,15 +4546,15 @@
           "dow": "月"
         },
         {
-          "label": "6のつく日",
+          "label": "9のつく日",
           "days": 4,
-          "avg_diff": 12.1,
+          "avg_diff": -83.3,
           "pos_rate": 25.0,
-          "high_rate": 7.1,
-          "avg_games": 4100,
+          "high_rate": 2.5,
+          "avg_games": 4399,
           "strength_score": 38.3,
           "blended_with_hall": false,
-          "ending": 6
+          "ending": 9
         }
       ],
       "dow_stats": [
@@ -4594,12 +4604,12 @@
         },
         {
           "label": "木曜日",
-          "days": 7,
-          "avg_diff": 3.1,
-          "pos_rate": 42.9,
-          "high_rate": 5.0,
-          "avg_games": 4359,
-          "strength_score": 50.4,
+          "days": 8,
+          "avg_diff": 35.0,
+          "pos_rate": 50.0,
+          "high_rate": 7.5,
+          "avg_games": 4670,
+          "strength_score": 56.5,
           "blended_with_hall": false,
           "dow": "木"
         },
@@ -4706,12 +4716,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 4,
-          "avg_diff": 49.6,
-          "pos_rate": 75.0,
-          "high_rate": 10.0,
-          "avg_games": 6069,
-          "strength_score": 74.4,
+          "days": 5,
+          "avg_diff": 91.3,
+          "pos_rate": 80.0,
+          "high_rate": 13.0,
+          "avg_games": 6224,
+          "strength_score": 79.0,
           "blended_with_hall": false,
           "ending": 7
         },
@@ -4741,12 +4751,12 @@
       "special_stats": {
         "post_closed": {
           "label": "店休明け",
-          "days": 3,
-          "avg_diff": 270.6,
-          "pos_rate": 66.7,
-          "high_rate": 15.0,
-          "avg_games": 5463,
-          "strength_score": 79.7,
+          "days": 4,
+          "avg_diff": 267.5,
+          "pos_rate": 75.0,
+          "high_rate": 17.5,
+          "avg_games": 5808,
+          "strength_score": 84.7,
           "blended_with_hall": false
         },
         "rebound_after_loss": {
@@ -4772,6 +4782,78 @@
       },
       "signal_stats": [
         {
+          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
+          "days": 3,
+          "avg_diff": 230.5,
+          "pos_rate": 100.0,
+          "high_rate": 27.8,
+          "avg_games": 6402,
+          "strength_score": 78.7,
+          "blended_with_hall": false,
+          "key": "x_hanahana_jug",
+          "source": "X"
+        },
+        {
+          "label": "参考X「周年月間 / オススメ」翌日",
+          "days": 3,
+          "avg_diff": 230.5,
+          "pos_rate": 100.0,
+          "high_rate": 27.8,
+          "avg_games": 6402,
+          "strength_score": 78.7,
+          "blended_with_hall": false,
+          "key": "x_anniv",
+          "source": "X"
+        },
+        {
+          "label": "参考X投稿あり(全体)の翌日",
+          "days": 3,
+          "avg_diff": 230.5,
+          "pos_rate": 100.0,
+          "high_rate": 27.8,
+          "avg_games": 6402,
+          "strength_score": 78.7,
+          "blended_with_hall": false,
+          "key": "x_any_next",
+          "source": "X"
+        },
+        {
+          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
+          "days": 2,
+          "avg_diff": 308.3,
+          "pos_rate": 100.0,
+          "high_rate": 29.2,
+          "avg_games": 6833,
+          "strength_score": 78.3,
+          "blended_with_hall": true,
+          "key": "x_shindai",
+          "source": "X"
+        },
+        {
+          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
+          "days": 2,
+          "avg_diff": 308.3,
+          "pos_rate": 100.0,
+          "high_rate": 29.2,
+          "avg_games": 6833,
+          "strength_score": 78.3,
+          "blended_with_hall": true,
+          "key": "x_nasp_narabi",
+          "source": "X"
+        },
+        {
+          "label": "店長X「全身全霊 / 充電完了」翌日",
+          "days": 1,
+          "avg_diff": 258.3,
+          "pos_rate": 100.0,
+          "high_rate": 25.0,
+          "avg_games": 6843,
+          "strength_score": 64.2,
+          "blended_with_hall": true,
+          "key": "x_zenshin",
+          "source": "X"
+        },
+        {
           "label": "店長X「ﾄﾞｽｺｲ✋ / 白軍手」翌日",
           "days": 2,
           "avg_diff": 216.7,
@@ -4784,49 +4866,13 @@
           "source": "X"
         },
         {
-          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
-          "days": 2,
-          "avg_diff": 216.7,
-          "pos_rate": 100.0,
-          "high_rate": 29.2,
-          "avg_games": 6182,
-          "strength_score": 62.3,
-          "blended_with_hall": true,
-          "key": "x_hanahana_jug",
-          "source": "X"
-        },
-        {
-          "label": "参考X「周年月間 / オススメ」翌日",
-          "days": 2,
-          "avg_diff": 216.7,
-          "pos_rate": 100.0,
-          "high_rate": 29.2,
-          "avg_games": 6182,
-          "strength_score": 62.3,
-          "blended_with_hall": true,
-          "key": "x_anniv",
-          "source": "X"
-        },
-        {
-          "label": "参考X投稿あり(全体)の翌日",
-          "days": 2,
-          "avg_diff": 216.7,
-          "pos_rate": 100.0,
-          "high_rate": 29.2,
-          "avg_games": 6182,
-          "strength_score": 62.3,
-          "blended_with_hall": true,
-          "key": "x_any_next",
-          "source": "X"
-        },
-        {
           "label": "公式LINE配信なし",
-          "days": 46,
-          "avg_diff": -14.9,
-          "pos_rate": 50.0,
-          "high_rate": 11.6,
-          "avg_games": 4900,
-          "strength_score": 54.5,
+          "days": 47,
+          "avg_diff": -9.1,
+          "pos_rate": 51.1,
+          "high_rate": 11.8,
+          "avg_games": 4941,
+          "strength_score": 55.6,
           "blended_with_hall": false,
           "key": "line_none",
           "source": "LINE"
@@ -4841,42 +4887,6 @@
           "strength_score": 52.2,
           "blended_with_hall": false,
           "key": "x_no_post",
-          "source": "X"
-        },
-        {
-          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
-          "days": 1,
-          "avg_diff": 358.3,
-          "pos_rate": 100.0,
-          "high_rate": 33.3,
-          "avg_games": 6822,
-          "strength_score": 51.0,
-          "blended_with_hall": true,
-          "key": "x_shindai",
-          "source": "X"
-        },
-        {
-          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
-          "days": 1,
-          "avg_diff": 358.3,
-          "pos_rate": 100.0,
-          "high_rate": 33.3,
-          "avg_games": 6822,
-          "strength_score": 51.0,
-          "blended_with_hall": true,
-          "key": "x_nasp_narabi",
-          "source": "X"
-        },
-        {
-          "label": "店長X「全身全霊 / 充電完了」翌日",
-          "days": 0,
-          "avg_diff": null,
-          "pos_rate": null,
-          "high_rate": null,
-          "avg_games": 0,
-          "strength_score": 5.0,
-          "blended_with_hall": true,
-          "key": "x_zenshin",
           "source": "X"
         },
         {
@@ -4933,20 +4943,21 @@
       "machine_name": "ゴーゴージャグラー3",
       "short_name": "ゴージャグ3",
       "category": "ジャグラー",
-      "sample_days": 361,
+      "sample_days": 362,
       "unit_count": 9,
-      "note": "12/1〜361日実測（9台設置）",
+      "note": "12/1〜362日実測（9台設置）",
       "today_judgement": {
         "date": "2026-12-18",
         "dow": "金",
         "ending": 8,
-        "score": 58.0,
-        "verdict": "PLAY",
-        "verdict_jp": "✅ 厳選狙い（PLAY）",
-        "advice": "戦える水準。本命1〜3位の根拠が明確な台番に絞って勝負推奨。",
+        "score": 53.0,
+        "verdict": "CAUTION",
+        "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
+        "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
         "reasons": [
           "8のつく日（平均+86.9枚・プラス率57.6%・33日）",
-          "金曜日（平均+69.7枚・プラス率46.3%・54日）"
+          "金曜日（平均+69.7枚・プラス率46.3%・54日）",
+          "前日当該機種が大幅プラス(+644.4枚)のため反動注意(-5.0点)"
         ]
       },
       "forecast_7d": [
@@ -4954,13 +4965,14 @@
           "date": "2026-12-18",
           "dow": "金",
           "ending": 8,
-          "score": 58.0,
-          "verdict": "PLAY",
-          "verdict_jp": "✅ 厳選狙い（PLAY）",
-          "advice": "戦える水準。本命1〜3位の根拠が明確な台番に絞って勝負推奨。",
+          "score": 53.0,
+          "verdict": "CAUTION",
+          "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
+          "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
           "reasons": [
             "8のつく日（平均+86.9枚・プラス率57.6%・33日）",
-            "金曜日（平均+69.7枚・プラス率46.3%・54日）"
+            "金曜日（平均+69.7枚・プラス率46.3%・54日）",
+            "前日当該機種が大幅プラス(+644.4枚)のため反動注意(-5.0点)"
           ]
         },
         {
@@ -5033,13 +5045,13 @@
           "date": "2026-12-24",
           "dow": "木",
           "ending": 4,
-          "score": 45.6,
+          "score": 46.2,
           "verdict": "CAUTION",
           "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
           "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
           "reasons": [
             "4のつく日（平均-79.9枚・プラス率27.0%・37日）",
-            "木曜日（平均+61.7枚・プラス率55.6%・54日）"
+            "木曜日（平均+72.3枚・プラス率56.4%・55日）"
           ]
         }
       ],
@@ -5057,12 +5069,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 214.8,
-          "pos_rate": 55.6,
-          "high_rate": 22.5,
-          "avg_games": 5518,
-          "strength_score": 84.8,
+          "days": 37,
+          "avg_diff": 226.4,
+          "pos_rate": 56.8,
+          "high_rate": 22.2,
+          "avg_games": 5528,
+          "strength_score": 86.0,
           "blended_with_hall": false,
           "ending": 7
         },
@@ -5090,12 +5102,12 @@
         },
         {
           "label": "木曜日",
-          "days": 54,
-          "avg_diff": 61.7,
-          "pos_rate": 55.6,
+          "days": 55,
+          "avg_diff": 72.3,
+          "pos_rate": 56.4,
           "high_rate": 12.1,
-          "avg_games": 3066,
-          "strength_score": 58.5,
+          "avg_games": 3117,
+          "strength_score": 59.8,
           "blended_with_hall": false,
           "dow": "木"
         }
@@ -5204,12 +5216,12 @@
         },
         {
           "label": "木曜日",
-          "days": 54,
-          "avg_diff": 61.7,
-          "pos_rate": 55.6,
+          "days": 55,
+          "avg_diff": 72.3,
+          "pos_rate": 56.4,
           "high_rate": 12.1,
-          "avg_games": 3066,
-          "strength_score": 58.5,
+          "avg_games": 3117,
+          "strength_score": 59.8,
           "blended_with_hall": false,
           "dow": "木"
         },
@@ -5316,12 +5328,12 @@
         },
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 214.8,
-          "pos_rate": 55.6,
-          "high_rate": 22.5,
-          "avg_games": 5518,
-          "strength_score": 84.8,
+          "days": 37,
+          "avg_diff": 226.4,
+          "pos_rate": 56.8,
+          "high_rate": 22.2,
+          "avg_games": 5528,
+          "strength_score": 86.0,
           "blended_with_hall": false,
           "ending": 7
         },
@@ -5351,12 +5363,12 @@
       "special_stats": {
         "post_closed": {
           "label": "店休明け",
-          "days": 17,
-          "avg_diff": 169.9,
-          "pos_rate": 70.6,
-          "high_rate": 15.0,
-          "avg_games": 3367,
-          "strength_score": 74.9,
+          "days": 18,
+          "avg_diff": 196.3,
+          "pos_rate": 72.2,
+          "high_rate": 14.8,
+          "avg_games": 3506,
+          "strength_score": 78.0,
           "blended_with_hall": false
         },
         "rebound_after_loss": {
@@ -5382,6 +5394,42 @@
       },
       "signal_stats": [
         {
+          "label": "店長X「全身全霊 / 充電完了」翌日",
+          "days": 1,
+          "avg_diff": 644.4,
+          "pos_rate": 100.0,
+          "high_rate": 11.1,
+          "avg_games": 5876,
+          "strength_score": 65.9,
+          "blended_with_hall": true,
+          "key": "x_zenshin",
+          "source": "X"
+        },
+        {
+          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
+          "days": 2,
+          "avg_diff": 227.8,
+          "pos_rate": 50.0,
+          "high_rate": 16.7,
+          "avg_games": 5495,
+          "strength_score": 62.5,
+          "blended_with_hall": true,
+          "key": "x_shindai",
+          "source": "X"
+        },
+        {
+          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
+          "days": 2,
+          "avg_diff": 227.8,
+          "pos_rate": 50.0,
+          "high_rate": 16.7,
+          "avg_games": 5495,
+          "strength_score": 62.5,
+          "blended_with_hall": true,
+          "key": "x_nasp_narabi",
+          "source": "X"
+        },
+        {
           "label": "参考X投稿なしの翌日",
           "days": 359,
           "avg_diff": 24.4,
@@ -5395,38 +5443,50 @@
         },
         {
           "label": "公式LINE配信なし",
-          "days": 361,
-          "avg_diff": 23.1,
-          "pos_rate": 43.2,
+          "days": 362,
+          "avg_diff": 24.8,
+          "pos_rate": 43.4,
           "high_rate": 11.7,
-          "avg_games": 3559,
-          "strength_score": 51.8,
+          "avg_games": 3565,
+          "strength_score": 52.1,
           "blended_with_hall": false,
           "key": "line_none",
           "source": "LINE"
         },
         {
-          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
-          "days": 1,
-          "avg_diff": -188.9,
-          "pos_rate": 0.0,
-          "high_rate": 22.2,
-          "avg_games": 5113,
-          "strength_score": 20.4,
-          "blended_with_hall": true,
-          "key": "x_shindai",
+          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
+          "days": 3,
+          "avg_diff": 81.5,
+          "pos_rate": 33.3,
+          "high_rate": 11.1,
+          "avg_games": 4673,
+          "strength_score": 49.8,
+          "blended_with_hall": false,
+          "key": "x_hanahana_jug",
           "source": "X"
         },
         {
-          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
-          "days": 1,
-          "avg_diff": -188.9,
-          "pos_rate": 0.0,
-          "high_rate": 22.2,
-          "avg_games": 5113,
-          "strength_score": 20.4,
-          "blended_with_hall": true,
-          "key": "x_nasp_narabi",
+          "label": "参考X「周年月間 / オススメ」翌日",
+          "days": 3,
+          "avg_diff": 81.5,
+          "pos_rate": 33.3,
+          "high_rate": 11.1,
+          "avg_games": 4673,
+          "strength_score": 49.8,
+          "blended_with_hall": false,
+          "key": "x_anniv",
+          "source": "X"
+        },
+        {
+          "label": "参考X投稿あり(全体)の翌日",
+          "days": 3,
+          "avg_diff": 81.5,
+          "pos_rate": 33.3,
+          "high_rate": 11.1,
+          "avg_games": 4673,
+          "strength_score": 49.8,
+          "blended_with_hall": false,
+          "key": "x_any_next",
           "source": "X"
         },
         {
@@ -5439,54 +5499,6 @@
           "strength_score": 19.0,
           "blended_with_hall": true,
           "key": "x_sumo_gunte",
-          "source": "X"
-        },
-        {
-          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
-          "days": 2,
-          "avg_diff": -200.0,
-          "pos_rate": 0.0,
-          "high_rate": 11.1,
-          "avg_games": 4072,
-          "strength_score": 19.0,
-          "blended_with_hall": true,
-          "key": "x_hanahana_jug",
-          "source": "X"
-        },
-        {
-          "label": "参考X「周年月間 / オススメ」翌日",
-          "days": 2,
-          "avg_diff": -200.0,
-          "pos_rate": 0.0,
-          "high_rate": 11.1,
-          "avg_games": 4072,
-          "strength_score": 19.0,
-          "blended_with_hall": true,
-          "key": "x_anniv",
-          "source": "X"
-        },
-        {
-          "label": "参考X投稿あり(全体)の翌日",
-          "days": 2,
-          "avg_diff": -200.0,
-          "pos_rate": 0.0,
-          "high_rate": 11.1,
-          "avg_games": 4072,
-          "strength_score": 19.0,
-          "blended_with_hall": true,
-          "key": "x_any_next",
-          "source": "X"
-        },
-        {
-          "label": "店長X「全身全霊 / 充電完了」翌日",
-          "days": 0,
-          "avg_diff": null,
-          "pos_rate": null,
-          "high_rate": null,
-          "avg_games": 0,
-          "strength_score": 5.0,
-          "blended_with_hall": true,
-          "key": "x_zenshin",
           "source": "X"
         },
         {
@@ -5543,20 +5555,21 @@
       "machine_name": "マイジャグラーV",
       "short_name": "マイジャグV",
       "category": "ジャグラー",
-      "sample_days": 361,
+      "sample_days": 362,
       "unit_count": 8,
-      "note": "12/1〜361日実測（8台設置）",
+      "note": "12/1〜362日実測（8台設置）",
       "today_judgement": {
         "date": "2026-12-18",
         "dow": "金",
         "ending": 8,
-        "score": 51.5,
+        "score": 46.5,
         "verdict": "CAUTION",
         "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
         "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
         "reasons": [
           "8のつく日（平均+1.2枚・プラス率45.5%・33日）",
-          "金曜日（平均+16.4枚・プラス率46.3%・54日）"
+          "金曜日（平均+16.4枚・プラス率46.3%・54日）",
+          "前日当該機種が大幅プラス(+1837.5枚)のため反動注意(-5.0点)"
         ]
       },
       "forecast_7d": [
@@ -5564,13 +5577,14 @@
           "date": "2026-12-18",
           "dow": "金",
           "ending": 8,
-          "score": 51.5,
+          "score": 46.5,
           "verdict": "CAUTION",
           "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
           "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
           "reasons": [
             "8のつく日（平均+1.2枚・プラス率45.5%・33日）",
-            "金曜日（平均+16.4枚・プラス率46.3%・54日）"
+            "金曜日（平均+16.4枚・プラス率46.3%・54日）",
+            "前日当該機種が大幅プラス(+1837.5枚)のため反動注意(-5.0点)"
           ]
         },
         {
@@ -5642,17 +5656,28 @@
           "date": "2026-12-24",
           "dow": "木",
           "ending": 4,
-          "score": 70.9,
+          "score": 72.7,
           "verdict": "GO",
           "verdict_jp": "🔥 勝負日（GO）",
           "advice": "過去12/1〜実測で明確に強い狙い日。上位台番で積極的に攻めたい1日。",
           "reasons": [
             "4のつく日（平均+162.3枚・プラス率73.0%・37日）",
-            "木曜日（平均+58.5枚・プラス率55.6%・54日）"
+            "木曜日（平均+90.8枚・プラス率56.4%・55日）"
           ]
         }
       ],
       "best_conditions": [
+        {
+          "label": "7のつく日",
+          "days": 37,
+          "avg_diff": 357.3,
+          "pos_rate": 73.0,
+          "high_rate": 23.0,
+          "avg_games": 6482,
+          "strength_score": 98.0,
+          "blended_with_hall": false,
+          "ending": 7
+        },
         {
           "label": "5のつく日",
           "days": 38,
@@ -5663,17 +5688,6 @@
           "strength_score": 98.0,
           "blended_with_hall": false,
           "ending": 5
-        },
-        {
-          "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 316.2,
-          "pos_rate": 72.2,
-          "high_rate": 21.6,
-          "avg_games": 6413,
-          "strength_score": 98.0,
-          "blended_with_hall": false,
-          "ending": 7
         },
         {
           "label": "土曜日",
@@ -5813,12 +5827,12 @@
         },
         {
           "label": "木曜日",
-          "days": 54,
-          "avg_diff": 58.5,
-          "pos_rate": 55.6,
-          "high_rate": 12.2,
-          "avg_games": 4094,
-          "strength_score": 61.1,
+          "days": 55,
+          "avg_diff": 90.8,
+          "pos_rate": 56.4,
+          "high_rate": 13.4,
+          "avg_games": 4183,
+          "strength_score": 65.1,
           "blended_with_hall": false,
           "dow": "木"
         },
@@ -5925,11 +5939,11 @@
         },
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 316.2,
-          "pos_rate": 72.2,
-          "high_rate": 21.6,
-          "avg_games": 6413,
+          "days": 37,
+          "avg_diff": 357.3,
+          "pos_rate": 73.0,
+          "high_rate": 23.0,
+          "avg_games": 6482,
           "strength_score": 98.0,
           "blended_with_hall": false,
           "ending": 7
@@ -5960,12 +5974,12 @@
       "special_stats": {
         "post_closed": {
           "label": "店休明け",
-          "days": 17,
-          "avg_diff": 44.4,
-          "pos_rate": 64.7,
-          "high_rate": 12.9,
-          "avg_games": 4310,
-          "strength_score": 64.2,
+          "days": 18,
+          "avg_diff": 144.0,
+          "pos_rate": 66.7,
+          "high_rate": 16.4,
+          "avg_games": 4568,
+          "strength_score": 75.5,
           "blended_with_hall": false
         },
         "rebound_after_loss": {
@@ -5991,13 +6005,85 @@
       },
       "signal_stats": [
         {
+          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
+          "days": 3,
+          "avg_diff": 779.2,
+          "pos_rate": 100.0,
+          "high_rate": 37.5,
+          "avg_games": 6626,
+          "strength_score": 90.9,
+          "blended_with_hall": false,
+          "key": "x_hanahana_jug",
+          "source": "X"
+        },
+        {
+          "label": "参考X「周年月間 / オススメ」翌日",
+          "days": 3,
+          "avg_diff": 779.2,
+          "pos_rate": 100.0,
+          "high_rate": 37.5,
+          "avg_games": 6626,
+          "strength_score": 90.9,
+          "blended_with_hall": false,
+          "key": "x_anniv",
+          "source": "X"
+        },
+        {
+          "label": "参考X投稿あり(全体)の翌日",
+          "days": 3,
+          "avg_diff": 779.2,
+          "pos_rate": 100.0,
+          "high_rate": 37.5,
+          "avg_games": 6626,
+          "strength_score": 90.9,
+          "blended_with_hall": false,
+          "key": "x_any_next",
+          "source": "X"
+        },
+        {
+          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
+          "days": 2,
+          "avg_diff": 975.0,
+          "pos_rate": 100.0,
+          "high_rate": 50.0,
+          "avg_games": 8141,
+          "strength_score": 88.0,
+          "blended_with_hall": true,
+          "key": "x_shindai",
+          "source": "X"
+        },
+        {
+          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
+          "days": 2,
+          "avg_diff": 975.0,
+          "pos_rate": 100.0,
+          "high_rate": 50.0,
+          "avg_games": 8141,
+          "strength_score": 88.0,
+          "blended_with_hall": true,
+          "key": "x_nasp_narabi",
+          "source": "X"
+        },
+        {
+          "label": "店長X「全身全霊 / 充電完了」翌日",
+          "days": 1,
+          "avg_diff": 1837.5,
+          "pos_rate": 100.0,
+          "high_rate": 75.0,
+          "avg_games": 8953,
+          "strength_score": 77.6,
+          "blended_with_hall": true,
+          "key": "x_zenshin",
+          "source": "X"
+        },
+        {
           "label": "公式LINE配信なし",
-          "days": 361,
-          "avg_diff": 59.2,
-          "pos_rate": 50.7,
-          "high_rate": 13.6,
-          "avg_games": 4626,
-          "strength_score": 61.8,
+          "days": 362,
+          "avg_diff": 64.1,
+          "pos_rate": 50.8,
+          "high_rate": 13.8,
+          "avg_games": 4638,
+          "strength_score": 62.4,
           "blended_with_hall": false,
           "key": "line_none",
           "source": "LINE"
@@ -6024,78 +6110,6 @@
           "strength_score": 61.0,
           "blended_with_hall": true,
           "key": "x_sumo_gunte",
-          "source": "X"
-        },
-        {
-          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
-          "days": 2,
-          "avg_diff": 250.0,
-          "pos_rate": 100.0,
-          "high_rate": 18.8,
-          "avg_games": 5463,
-          "strength_score": 61.0,
-          "blended_with_hall": true,
-          "key": "x_hanahana_jug",
-          "source": "X"
-        },
-        {
-          "label": "参考X「周年月間 / オススメ」翌日",
-          "days": 2,
-          "avg_diff": 250.0,
-          "pos_rate": 100.0,
-          "high_rate": 18.8,
-          "avg_games": 5463,
-          "strength_score": 61.0,
-          "blended_with_hall": true,
-          "key": "x_anniv",
-          "source": "X"
-        },
-        {
-          "label": "参考X投稿あり(全体)の翌日",
-          "days": 2,
-          "avg_diff": 250.0,
-          "pos_rate": 100.0,
-          "high_rate": 18.8,
-          "avg_games": 5463,
-          "strength_score": 61.0,
-          "blended_with_hall": true,
-          "key": "x_any_next",
-          "source": "X"
-        },
-        {
-          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
-          "days": 1,
-          "avg_diff": 112.5,
-          "pos_rate": 100.0,
-          "high_rate": 25.0,
-          "avg_games": 7328,
-          "strength_score": 42.0,
-          "blended_with_hall": true,
-          "key": "x_shindai",
-          "source": "X"
-        },
-        {
-          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
-          "days": 1,
-          "avg_diff": 112.5,
-          "pos_rate": 100.0,
-          "high_rate": 25.0,
-          "avg_games": 7328,
-          "strength_score": 42.0,
-          "blended_with_hall": true,
-          "key": "x_nasp_narabi",
-          "source": "X"
-        },
-        {
-          "label": "店長X「全身全霊 / 充電完了」翌日",
-          "days": 0,
-          "avg_diff": null,
-          "pos_rate": null,
-          "high_rate": null,
-          "avg_games": 0,
-          "strength_score": 5.0,
-          "blended_with_hall": true,
-          "key": "x_zenshin",
           "source": "X"
         },
         {
@@ -6152,9 +6166,9 @@
       "machine_name": "ジャグラーガールズSS",
       "short_name": "ガールズSS",
       "category": "ジャグラー",
-      "sample_days": 361,
+      "sample_days": 362,
       "unit_count": 7,
-      "note": "12/1〜361日実測（7台設置）",
+      "note": "12/1〜362日実測（7台設置）",
       "today_judgement": {
         "date": "2026-12-18",
         "dow": "金",
@@ -6252,24 +6266,24 @@
           "date": "2026-12-24",
           "dow": "木",
           "ending": 4,
-          "score": 52.4,
+          "score": 52.8,
           "verdict": "CAUTION",
           "verdict_jp": "⚠️ 慎重・様子見（CAUTION）",
           "advice": "過去実測上は中立〜やや弱め。小役優秀不発や強いX示唆がある場合のみ軽めに。",
           "reasons": [
             "4のつく日（平均+57.5枚・プラス率45.9%・37日）",
-            "木曜日（平均+24.3枚・プラス率44.4%・54日）"
+            "木曜日（平均+28.3枚・プラス率45.5%・55日）"
           ]
         }
       ],
       "best_conditions": [
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 295.2,
-          "pos_rate": 63.9,
-          "high_rate": 27.8,
-          "avg_games": 5563,
+          "days": 37,
+          "avg_diff": 293.8,
+          "pos_rate": 64.9,
+          "high_rate": 27.4,
+          "avg_games": 5535,
           "strength_score": 97.2,
           "blended_with_hall": false,
           "ending": 7
@@ -6423,12 +6437,12 @@
         },
         {
           "label": "木曜日",
-          "days": 54,
-          "avg_diff": 24.3,
-          "pos_rate": 44.4,
-          "high_rate": 10.6,
-          "avg_games": 2663,
-          "strength_score": 49.5,
+          "days": 55,
+          "avg_diff": 28.3,
+          "pos_rate": 45.5,
+          "high_rate": 10.7,
+          "avg_games": 2697,
+          "strength_score": 50.4,
           "blended_with_hall": false,
           "dow": "木"
         },
@@ -6535,11 +6549,11 @@
         },
         {
           "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 295.2,
-          "pos_rate": 63.9,
-          "high_rate": 27.8,
-          "avg_games": 5563,
+          "days": 37,
+          "avg_diff": 293.8,
+          "pos_rate": 64.9,
+          "high_rate": 27.4,
+          "avg_games": 5535,
           "strength_score": 97.2,
           "blended_with_hall": false,
           "ending": 7
@@ -6570,12 +6584,12 @@
       "special_stats": {
         "post_closed": {
           "label": "店休明け",
-          "days": 17,
-          "avg_diff": -55.5,
-          "pos_rate": 41.2,
-          "high_rate": 8.4,
-          "avg_games": 2766,
-          "strength_score": 42.5,
+          "days": 18,
+          "avg_diff": -38.9,
+          "pos_rate": 44.4,
+          "high_rate": 8.7,
+          "avg_games": 2864,
+          "strength_score": 45.4,
           "blended_with_hall": false
         },
         "rebound_after_loss": {
@@ -6601,6 +6615,54 @@
       },
       "signal_stats": [
         {
+          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
+          "days": 2,
+          "avg_diff": 185.8,
+          "pos_rate": 100.0,
+          "high_rate": 7.2,
+          "avg_games": 3812,
+          "strength_score": 64.4,
+          "blended_with_hall": true,
+          "key": "x_shindai",
+          "source": "X"
+        },
+        {
+          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
+          "days": 2,
+          "avg_diff": 185.8,
+          "pos_rate": 100.0,
+          "high_rate": 7.2,
+          "avg_games": 3812,
+          "strength_score": 64.4,
+          "blended_with_hall": true,
+          "key": "x_nasp_narabi",
+          "source": "X"
+        },
+        {
+          "label": "店長X「全身全霊 / 充電完了」翌日",
+          "days": 1,
+          "avg_diff": 242.9,
+          "pos_rate": 100.0,
+          "high_rate": 14.3,
+          "avg_games": 4528,
+          "strength_score": 61.0,
+          "blended_with_hall": true,
+          "key": "x_zenshin",
+          "source": "X"
+        },
+        {
+          "label": "公式LINE配信なし",
+          "days": 362,
+          "avg_diff": 32.6,
+          "pos_rate": 46.4,
+          "high_rate": 13.3,
+          "avg_games": 3435,
+          "strength_score": 54.3,
+          "blended_with_hall": false,
+          "key": "line_none",
+          "source": "LINE"
+        },
+        {
           "label": "参考X投稿なしの翌日",
           "days": 359,
           "avg_diff": 32.1,
@@ -6613,39 +6675,39 @@
           "source": "X"
         },
         {
-          "label": "公式LINE配信なし",
-          "days": 361,
-          "avg_diff": 32.0,
-          "pos_rate": 46.3,
-          "high_rate": 13.3,
-          "avg_games": 3432,
-          "strength_score": 54.2,
+          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
+          "days": 3,
+          "avg_diff": 90.5,
+          "pos_rate": 66.7,
+          "high_rate": 4.8,
+          "avg_games": 3360,
+          "strength_score": 52.9,
           "blended_with_hall": false,
-          "key": "line_none",
-          "source": "LINE"
-        },
-        {
-          "label": "店長X「新台入替 / 大型設備変更 / 増台」翌日",
-          "days": 1,
-          "avg_diff": 128.6,
-          "pos_rate": 100.0,
-          "high_rate": 0.0,
-          "avg_games": 3096,
-          "strength_score": 35.7,
-          "blended_with_hall": true,
-          "key": "x_shindai",
+          "key": "x_hanahana_jug",
           "source": "X"
         },
         {
-          "label": "ナスP X「全台系 / 3台並び / 4台並び考察」翌日",
-          "days": 1,
-          "avg_diff": 128.6,
-          "pos_rate": 100.0,
-          "high_rate": 0.0,
-          "avg_games": 3096,
-          "strength_score": 35.7,
-          "blended_with_hall": true,
-          "key": "x_nasp_narabi",
+          "label": "参考X「周年月間 / オススメ」翌日",
+          "days": 3,
+          "avg_diff": 90.5,
+          "pos_rate": 66.7,
+          "high_rate": 4.8,
+          "avg_games": 3360,
+          "strength_score": 52.9,
+          "blended_with_hall": false,
+          "key": "x_anniv",
+          "source": "X"
+        },
+        {
+          "label": "参考X投稿あり(全体)の翌日",
+          "days": 3,
+          "avg_diff": 90.5,
+          "pos_rate": 66.7,
+          "high_rate": 4.8,
+          "avg_games": 3360,
+          "strength_score": 52.9,
+          "blended_with_hall": false,
+          "key": "x_any_next",
           "source": "X"
         },
         {
@@ -6658,54 +6720,6 @@
           "strength_score": 32.6,
           "blended_with_hall": true,
           "key": "x_sumo_gunte",
-          "source": "X"
-        },
-        {
-          "label": "参考X「ハナハナ / ジャグラー明言」翌日",
-          "days": 2,
-          "avg_diff": 14.3,
-          "pos_rate": 50.0,
-          "high_rate": 0.0,
-          "avg_games": 2776,
-          "strength_score": 32.6,
-          "blended_with_hall": true,
-          "key": "x_hanahana_jug",
-          "source": "X"
-        },
-        {
-          "label": "参考X「周年月間 / オススメ」翌日",
-          "days": 2,
-          "avg_diff": 14.3,
-          "pos_rate": 50.0,
-          "high_rate": 0.0,
-          "avg_games": 2776,
-          "strength_score": 32.6,
-          "blended_with_hall": true,
-          "key": "x_anniv",
-          "source": "X"
-        },
-        {
-          "label": "参考X投稿あり(全体)の翌日",
-          "days": 2,
-          "avg_diff": 14.3,
-          "pos_rate": 50.0,
-          "high_rate": 0.0,
-          "avg_games": 2776,
-          "strength_score": 32.6,
-          "blended_with_hall": true,
-          "key": "x_any_next",
-          "source": "X"
-        },
-        {
-          "label": "店長X「全身全霊 / 充電完了」翌日",
-          "days": 0,
-          "avg_diff": null,
-          "pos_rate": null,
-          "high_rate": null,
-          "avg_games": 0,
-          "strength_score": 5.0,
-          "blended_with_hall": true,
-          "key": "x_zenshin",
           "source": "X"
         },
         {
