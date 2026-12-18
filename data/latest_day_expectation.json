@@ -3,7 +3,7 @@
   "era_start_date": "2025-12-01",
   "era_label": "マルハン水戸けやき台店（2025-12-01〜実測）",
   "target_date": "2026-12-18",
-  "generated_at": "2026-12-18 08:43:08",
+  "generated_at": "2026-12-18 05:40:07",
   "coverage": {
     "era_hall_days": 361,
     "era_unit_days": 361,
@@ -4536,15 +4536,15 @@
           "dow": "月"
         },
         {
-          "label": "9のつく日",
+          "label": "6のつく日",
           "days": 4,
-          "avg_diff": -83.3,
+          "avg_diff": 12.1,
           "pos_rate": 25.0,
-          "high_rate": 2.5,
-          "avg_games": 4399,
+          "high_rate": 7.1,
+          "avg_games": 4100,
           "strength_score": 38.3,
           "blended_with_hall": false,
-          "ending": 9
+          "ending": 6
         }
       ],
       "dow_stats": [
@@ -5654,17 +5654,6 @@
       ],
       "best_conditions": [
         {
-          "label": "7のつく日",
-          "days": 36,
-          "avg_diff": 316.2,
-          "pos_rate": 72.2,
-          "high_rate": 21.6,
-          "avg_games": 6413,
-          "strength_score": 98.0,
-          "blended_with_hall": false,
-          "ending": 7
-        },
-        {
           "label": "5のつく日",
           "days": 38,
           "avg_diff": 301.7,
@@ -5674,6 +5663,17 @@
           "strength_score": 98.0,
           "blended_with_hall": false,
           "ending": 5
+        },
+        {
+          "label": "7のつく日",
+          "days": 36,
+          "avg_diff": 316.2,
+          "pos_rate": 72.2,
+          "high_rate": 21.6,
+          "avg_games": 6413,
+          "strength_score": 98.0,
+          "blended_with_hall": false,
+          "ending": 7
         },
         {
           "label": "土曜日",

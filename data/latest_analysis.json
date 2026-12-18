@@ -45,7 +45,7 @@
     "ハナハナ",
     "ジャグラー"
   ],
-  "generated_at": "2026-12-18 08:43:07",
+  "generated_at": "2026-12-18 05:40:03",
   "target_date": "2026-12-18",
   "target_dow": "金",
   "target_day_ending": 8,
@@ -7443,6 +7443,3016 @@
       "avg_games": 1546,
       "raw_picks": "◯LBパチスロ ヱヴァンゲリヲン～約束の扉～ ▲スマスロ獣王",
       "report_url": "https://min-repo.com/3408847/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-10-12",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2135,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ◯スマスロ ハナビ",
+      "report_url": "https://min-repo.com/3406489/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-10-11",
+      "dow": "日",
+      "total_diff": 32600,
+      "avg_diff": 73,
+      "avg_games": 3719,
+      "raw_picks": "☆戦国コレクション6 ▲チバリヨ2 ▲L青春ブタ野郎はバニーガール先輩の夢を見ない ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION ▲Lパチスロ彼女、お借りします ▲Lパチスロ炎炎ノ消防隊2",
+      "report_url": "https://min-repo.com/3403530/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-10-10",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3377,
+      "raw_picks": "▲スロット ソードアート・オンラインⅡ ▲スターハナハナ-30",
+      "report_url": "https://min-repo.com/3401466/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-10-09",
+      "dow": "金",
+      "total_diff": 42600,
+      "avg_diff": 95,
+      "avg_games": 1592,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3399880/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-10-08",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1576,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3398421/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-10-07",
+      "dow": "水",
+      "total_diff": 80500,
+      "avg_diff": 180,
+      "avg_games": 2956,
+      "raw_picks": "▲スマスロ獣王",
+      "report_url": "https://min-repo.com/3396878/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-10-06",
+      "dow": "火",
+      "total_diff": 46600,
+      "avg_diff": 104,
+      "avg_games": 1381,
+      "raw_picks": "▲スマスロ モンスターハンターライズ",
+      "report_url": "https://min-repo.com/3395363/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-10-05",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3117,
+      "raw_picks": "☆戦国コレクション6 ▲スロット ソードアート・オンラインⅡ",
+      "report_url": "https://min-repo.com/3393631/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-10-04",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2506,
+      "raw_picks": "◯戦国コレクション6 ◯ゴーゴージャグラー３ ▲スマスロ とある魔術の禁書目録2 ▲チバリヨ2 ▲L青春ブタ野郎はバニーガール先輩の夢を見ない",
+      "report_url": "https://min-repo.com/3391758/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-10-03",
+      "dow": "土",
+      "total_diff": 7000,
+      "avg_diff": 16,
+      "avg_games": 2584,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3389720/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-10-02",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1474,
+      "raw_picks": "▲Lパチスロ彼女、お借りします",
+      "report_url": "https://min-repo.com/3387847/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-10-01",
+      "dow": "木",
+      "total_diff": 13900,
+      "avg_diff": 31,
+      "avg_games": 2481,
+      "raw_picks": "☆アレックス ブライト ☆パチスロ　ディスクアップ２ ☆Lパチスロ かぐや様は告らせたい",
+      "report_url": "https://min-repo.com/3385806/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-30",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1760,
+      "raw_picks": "◯スマスロ ハナビ",
+      "report_url": "https://min-repo.com/3383841/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-28",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1777,
+      "raw_picks": "◯新ハナビ",
+      "report_url": "https://min-repo.com/3379800/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-27",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 4195,
+      "raw_picks": "☆新ハナビ ▲戦国コレクション6 ▲Lアズールレーン THE ANIMATION ▲スマスロ化物語",
+      "report_url": "https://min-repo.com/3377810/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-26",
+      "dow": "土",
+      "total_diff": 26200,
+      "avg_diff": 58,
+      "avg_games": 2533,
+      "raw_picks": "☆スマスロ タコスロ ☆パチスロ　ディスクアップ２ ◎スロット ソードアート・オンラインⅡ ◯スマスロケロット5BT ▲真打 吉宗 ▲L戦国乙女5 業火を穿つ宿焔の双刃",
+      "report_url": "https://min-repo.com/3375845/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-25",
+      "dow": "金",
+      "total_diff": 3900,
+      "avg_diff": 9,
+      "avg_games": 1765,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3373717/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-24",
+      "dow": "木",
+      "total_diff": 33200,
+      "avg_diff": 74,
+      "avg_games": 1565,
+      "raw_picks": "▲スロット ソードアート・オンラインⅡ",
+      "report_url": "https://min-repo.com/3371825/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-23",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2466,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ▲チバリヨ2 ▲スロット ソードアート・オンラインⅡ ▲スマスロ タコスロ",
+      "report_url": "https://min-repo.com/3369783/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-22",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2579,
+      "raw_picks": "◯パチスロ　ディスクアップ２",
+      "report_url": "https://min-repo.com/3367783/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-21",
+      "dow": "月",
+      "total_diff": 65200,
+      "avg_diff": 146,
+      "avg_games": 3381,
+      "raw_picks": "☆戦国コレクション6 ◯パチスロ　ディスクアップ２ ▲チバリヨ2 ▲スマスロ やじきた道中記参る！ ▲アレックス ブライト ▲スマスロモンキーターンV ▲L東京喰種 ▲クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver. ▲スマスロ タコスロ ◎末尾9",
+      "report_url": "https://min-repo.com/3365803/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-20",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2462,
+      "raw_picks": "☆スマスロ ハナビ ▲スロット ソードアート・オンラインⅡ ▲沖ドキ！BLACK",
+      "report_url": "https://min-repo.com/3363810/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-19",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2516,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3361792/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-18",
+      "dow": "金",
+      "total_diff": 24300,
+      "avg_diff": 54,
+      "avg_games": 1532,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3359753/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-17",
+      "dow": "木",
+      "total_diff": 59300,
+      "avg_diff": 132,
+      "avg_games": 2933,
+      "raw_picks": "◯ジャグラーガールズSS ▲Lパチスロ炎炎ノ消防隊2 ▲Lパチスロ彼女、お借りします ▲スマスロ ミリオンゴッド-神々の軌跡- ▲L東京喰種",
+      "report_url": "https://min-repo.com/3357985/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-09-16",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1480,
+      "raw_picks": "☆SHAKE BONUS TRIGGER ▲アレックス ブライト",
+      "report_url": "https://min-repo.com/3355854/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-15",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1836,
+      "raw_picks": "▲スロット ワールドダイスター",
+      "report_url": "https://min-repo.com/3353882/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-14",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2716,
+      "raw_picks": "◎スロット ソードアート・オンラインⅡ ▲Lパチスロ かぐや様は告らせたい",
+      "report_url": "https://min-repo.com/3351936/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-13",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2687,
+      "raw_picks": "◯SHAKE BONUS TRIGGER ◯パチスロ　ディスクアップ２ ▲スマスロ リコリス・リコイル",
+      "report_url": "https://min-repo.com/3349921/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-12",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2672,
+      "raw_picks": "☆SHAKE BONUS TRIGGER ▲スマスロ ハナビ ▲スロット ソードアート・オンラインⅡ ▲真打 吉宗",
+      "report_url": "https://min-repo.com/3347983/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-11",
+      "dow": "金",
+      "total_diff": 45800,
+      "avg_diff": 102,
+      "avg_games": 2982,
+      "raw_picks": "☆SHAKE BONUS TRIGGER ☆ハイビリターン-30 ▲Lパチスロ彼女、お借りします ▲L青春ブタ野郎はバニーガール先輩の夢を見ない ▲Lパチスロ炎炎ノ消防隊2 ◯末尾7",
+      "report_url": "https://min-repo.com/3345823/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-10",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1664,
+      "raw_picks": "▲Lパチスロ彼女、お借りします",
+      "report_url": "https://min-repo.com/3343954/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-09",
+      "dow": "水",
+      "total_diff": 93300,
+      "avg_diff": 208,
+      "avg_games": 2910,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ◯スマスロ ハナビ ▲いざ！番長 ▲Lパチスロ彼女、お借りします ▲スロット ソードアート・オンラインⅡ",
+      "report_url": "https://min-repo.com/3341919/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-08",
+      "dow": "火",
+      "total_diff": 82400,
+      "avg_diff": 184,
+      "avg_games": 2173,
+      "raw_picks": "◯新ハナビ ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION ▲末尾2",
+      "report_url": "https://min-repo.com/3340005/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-07",
+      "dow": "月",
+      "total_diff": 10400,
+      "avg_diff": 23,
+      "avg_games": 5156,
+      "raw_picks": "☆チバリヨ2 ◯スターハナハナ-30 ◯スロット ワールドダイスター ▲L戦国乙女４　戦乱に閃く炯眼の軍師 ▲スマスロ とある魔術の禁書目録2 ▲真打 吉宗 ▲Lパチスロ革命機ヴァルヴレイヴ2 ▲スマスロ ハナビ ▲Lアズールレーン THE ANIMATION",
+      "report_url": "https://min-repo.com/3338147/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-09-06",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2494,
+      "raw_picks": "☆スマスロ モンスターハンターライズ ☆戦国コレクション6 ▲いざ！番長",
+      "report_url": "https://min-repo.com/3336158/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-05",
+      "dow": "土",
+      "total_diff": 66800,
+      "avg_diff": 149,
+      "avg_games": 2671,
+      "raw_picks": "☆戦国コレクション6 ☆アレックス ブライト ▲スマスロ モンスターハンターライズ",
+      "report_url": "https://min-repo.com/3334160/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-04",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1624,
+      "raw_picks": "▲L無職転生～異世界行ったら本気だす～",
+      "report_url": "https://min-repo.com/3332115/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-09-03",
+      "dow": "木",
+      "total_diff": 4200,
+      "avg_diff": 9,
+      "avg_games": 2076,
+      "raw_picks": "◯スターハナハナ-30 ▲スマスロ とある魔術の禁書目録2",
+      "report_url": "https://min-repo.com/3330172/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-09-01",
+      "dow": "火",
+      "total_diff": 52600,
+      "avg_diff": 117,
+      "avg_games": 2372,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3326295/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-31",
+      "dow": "月",
+      "total_diff": 54000,
+      "avg_diff": 121,
+      "avg_games": 2641,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ▲スマスロモンキーターンV ▲新ハナビ ◯末尾ゾロ目",
+      "report_url": "https://min-repo.com/3324327/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-30",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2518,
+      "raw_picks": "◯SHAKE BONUS TRIGGER ◯スマスロ ハナビ ▲スマスロ やじきた道中記参る！ ▲Lパチスロ炎炎ノ消防隊2",
+      "report_url": "https://min-repo.com/3322340/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-29",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3178,
+      "raw_picks": "☆いざ！番長 ▲L戦国乙女5 業火を穿つ宿焔の双刃",
+      "report_url": "https://min-repo.com/3320309/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-28",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1459,
+      "raw_picks": "▲SHAKE BONUS TRIGGER",
+      "report_url": "https://min-repo.com/3318000/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-27",
+      "dow": "木",
+      "total_diff": 25500,
+      "avg_diff": 57,
+      "avg_games": 3354,
+      "raw_picks": "☆スターハナハナ-30 ▲スロット ワールドダイスター",
+      "report_url": "https://min-repo.com/3315822/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-08-26",
+      "dow": "水",
+      "total_diff": 10300,
+      "avg_diff": 23,
+      "avg_games": 1364,
+      "raw_picks": "▲スマスロ スーパーリオエース2",
+      "report_url": "https://min-repo.com/3314244/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-25",
+      "dow": "火",
+      "total_diff": 15000,
+      "avg_diff": 33,
+      "avg_games": 1674,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3312140/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-24",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1611,
+      "raw_picks": "▲スロット ソードアート・オンラインⅡ",
+      "report_url": "https://min-repo.com/3310106/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-23",
+      "dow": "日",
+      "total_diff": 51000,
+      "avg_diff": 114,
+      "avg_games": 2848,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3308371/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-22",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3236,
+      "raw_picks": "▲真打 吉宗",
+      "report_url": "https://min-repo.com/3306297/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-21",
+      "dow": "金",
+      "total_diff": 17200,
+      "avg_diff": 38,
+      "avg_games": 2400,
+      "raw_picks": "☆チバリヨ2",
+      "report_url": "https://min-repo.com/3304145/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-20",
+      "dow": "木",
+      "total_diff": 51100,
+      "avg_diff": 114,
+      "avg_games": 1227,
+      "raw_picks": "▲スマスロ とある魔術の禁書目録2",
+      "report_url": "https://min-repo.com/3302128/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-19",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1833,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3300197/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-18",
+      "dow": "火",
+      "total_diff": 10700,
+      "avg_diff": 24,
+      "avg_games": 1435,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3298129/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-17",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 4548,
+      "raw_picks": "◯スターハナハナ-30 ◯SHAKE BONUS TRIGGER ▲スマスロ化物語",
+      "report_url": "https://min-repo.com/3296124/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-08-16",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2523,
+      "raw_picks": "☆新ハナビ ▲チバリヨ2",
+      "report_url": "https://min-repo.com/3294127/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-15",
+      "dow": "土",
+      "total_diff": 53200,
+      "avg_diff": 119,
+      "avg_games": 2715,
+      "raw_picks": "☆スマスロ とある魔術の禁書目録2 ☆パチスロ　ディスクアップ２ ◎L戦国乙女5 業火を穿つ宿焔の双刃 ◯SHAKE BONUS TRIGGER ◯アレックス ブライト ◯戦国コレクション6 ▲スマスロ ミリオンゴッド-神々の軌跡-",
+      "report_url": "https://min-repo.com/3292132/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-14",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2404,
+      "raw_picks": "▲スロット ワールドダイスター ▲スマスロモンキーターンV",
+      "report_url": "https://min-repo.com/3290217/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-13",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2763,
+      "raw_picks": "◯パチスロ　ディスクアップ２",
+      "report_url": "https://min-repo.com/3288041/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-12",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2772,
+      "raw_picks": "☆SHAKE BONUS TRIGGER ◯スターハナハナ-30 ▲真打 吉宗 ▲L戦国乙女４　戦乱に閃く炯眼の軍師",
+      "report_url": "https://min-repo.com/3286167/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-08-11",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3868,
+      "raw_picks": "◯新ハナビ ▲Lパチスロ炎炎ノ消防隊2 ▲スマスロ スーパーブラックジャック",
+      "report_url": "https://min-repo.com/3284105/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-10",
+      "dow": "月",
+      "total_diff": 18300,
+      "avg_diff": 41,
+      "avg_games": 2310,
+      "raw_picks": "☆SHAKE BONUS TRIGGER ◯パチスロ　ディスクアップ２ ▲スマスロ とある魔術の禁書目録2 ▲A-SLOT+異世界かるてっとBT",
+      "report_url": "https://min-repo.com/3282090/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-08",
+      "dow": "土",
+      "total_diff": 77300,
+      "avg_diff": 173,
+      "avg_games": 3624,
+      "raw_picks": "☆スマスロ スーパーリオエース2 ◎Lパチスロ炎炎ノ消防隊2 ◯スマスロ ハナビ ◯パチスロ　ディスクアップ２ ▲スマスロ シャーマンキング ▲スマスロ 甲鉄城のカバネリ 海門決戦 ▲スマスロ やじきた道中記参る！ ▲L東京喰種",
+      "report_url": "https://min-repo.com/3278041/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-07",
+      "dow": "金",
+      "total_diff": 44400,
+      "avg_diff": 99,
+      "avg_games": 3945,
+      "raw_picks": "☆スマスロ シャーマンキング ▲チバリヨ2",
+      "report_url": "https://min-repo.com/3276107/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-06",
+      "dow": "木",
+      "total_diff": 28500,
+      "avg_diff": 64,
+      "avg_games": 1392,
+      "raw_picks": "☆チバリヨ2 ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION",
+      "report_url": "https://min-repo.com/3274091/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-05",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1892,
+      "raw_picks": "▲スマスロ やじきた道中記参る！",
+      "report_url": "https://min-repo.com/3272059/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-03",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3379,
+      "raw_picks": "◯クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver. ▲スマート沖スロ ダークハイビ ▲スターハナハナ-30 ▲L無職転生～異世界行ったら本気だす～ ▲L南国育ち SPECIAL",
+      "report_url": "https://min-repo.com/3268171/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-08-02",
+      "dow": "日",
+      "total_diff": 8000,
+      "avg_diff": 18,
+      "avg_games": 2868,
+      "raw_picks": "☆Lアズールレーン THE ANIMATION ◯バーサスリヴァイズ ▲スマスロ ミリオンゴッド-神々の軌跡- ▲Lパチスロ かぐや様は告らせたい",
+      "report_url": "https://min-repo.com/3266351/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-08-01",
+      "dow": "土",
+      "total_diff": 83800,
+      "avg_diff": 187,
+      "avg_games": 3919,
+      "raw_picks": "☆戦国コレクション6 ◎Lパチスロ かぐや様は告らせたい ▲スマスロ 沖ドキ!DUO アンコール ▲いざ！番長 ▲Lパチスロからくりサーカス ▲スマスロ北斗の拳 転生の章2 ▲Lパチスロ革命機ヴァルヴレイヴ2",
+      "report_url": "https://min-repo.com/3264319/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-31",
+      "dow": "金",
+      "total_diff": 73900,
+      "avg_diff": 165,
+      "avg_games": 2258,
+      "raw_picks": "◯末尾1",
+      "report_url": "https://min-repo.com/3262333/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-30",
+      "dow": "木",
+      "total_diff": 25700,
+      "avg_diff": 57,
+      "avg_games": 1219,
+      "raw_picks": "▲真打 吉宗",
+      "report_url": "https://min-repo.com/3260325/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-29",
+      "dow": "水",
+      "total_diff": 60800,
+      "avg_diff": 136,
+      "avg_games": 1468,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3258259/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-28",
+      "dow": "火",
+      "total_diff": 28700,
+      "avg_diff": 64,
+      "avg_games": 1594,
+      "raw_picks": "☆SHAKE BONUS TRIGGER ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
+      "report_url": "https://min-repo.com/3256190/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-27",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 4463,
+      "raw_picks": "☆L戦国乙女４　戦乱に閃く炯眼の軍師 ☆スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 ☆ハイビリターン-30 ◯パチスロ　ディスクアップ２ ▲スマスロ ミリオンゴッド-神々の軌跡- ▲スターハナハナ-30",
+      "report_url": "https://min-repo.com/3254168/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-07-26",
+      "dow": "日",
+      "total_diff": 19200,
+      "avg_diff": 43,
+      "avg_games": 2626,
+      "raw_picks": "☆Lパチスロ革命機ヴァルヴレイヴ ☆スマスロ痛いのは嫌なので防御力に極振りしたいと思います。 ◎スマスロ モンスターハンターライズ",
+      "report_url": "https://min-repo.com/3252094/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-25",
+      "dow": "土",
+      "total_diff": 60900,
+      "avg_diff": 136,
+      "avg_games": 2921,
+      "raw_picks": "☆スマスロBIRDIE WING-Golf Girls’ Story- ◯パチスロ　ディスクアップ２ ◯スマスロ ハナビ ▲Lアズールレーン THE ANIMATION",
+      "report_url": "https://min-repo.com/3250059/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-24",
+      "dow": "金",
+      "total_diff": 5300,
+      "avg_diff": 12,
+      "avg_games": 1701,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3248082/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-23",
+      "dow": "木",
+      "total_diff": 12500,
+      "avg_diff": 28,
+      "avg_games": 1332,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3246021/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-22",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2010,
+      "raw_picks": "▲スマスロ ハナビ ▲LBパチスロ ヱヴァンゲリヲン～約束の扉～",
+      "report_url": "https://min-repo.com/3244014/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-21",
+      "dow": "火",
+      "total_diff": 38400,
+      "avg_diff": 86,
+      "avg_games": 2362,
+      "raw_picks": "☆戦国コレクション6 ▲スマスロ 甲鉄城のカバネリ 海門決戦 ▲L戦国乙女5 業火を穿つ宿焔の双刃",
+      "report_url": "https://min-repo.com/3241849/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-20",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2673,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3239958/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-19",
+      "dow": "日",
+      "total_diff": 19900,
+      "avg_diff": 44,
+      "avg_games": 3052,
+      "raw_picks": "☆スマスロ 甲鉄城のカバネリ 海門決戦",
+      "report_url": "https://min-repo.com/3238065/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-18",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2805,
+      "raw_picks": "☆戦国コレクション6 ◎スロット ソードアート・オンラインⅡ ▲A-SLOT+異世界かるてっとBT",
+      "report_url": "https://min-repo.com/3235836/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-17",
+      "dow": "金",
+      "total_diff": 11800,
+      "avg_diff": 26,
+      "avg_games": 3240,
+      "raw_picks": "☆戦国コレクション6 ☆スマスロケロット5BT ▲スマスロ モンスターハンターライズ ▲真打 吉宗",
+      "report_url": "https://min-repo.com/3233750/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-16",
+      "dow": "木",
+      "total_diff": 22400,
+      "avg_diff": 50,
+      "avg_games": 1394,
+      "raw_picks": "☆A-SLOT+異世界かるてっとBT ▲Lパチスロからくりサーカス",
+      "report_url": "https://min-repo.com/3231710/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-15",
+      "dow": "水",
+      "total_diff": 13700,
+      "avg_diff": 31,
+      "avg_games": 1689,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3229626/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-14",
+      "dow": "火",
+      "total_diff": 6400,
+      "avg_diff": 14,
+      "avg_games": 1825,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3227829/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-13",
+      "dow": "月",
+      "total_diff": 400,
+      "avg_diff": 1,
+      "avg_games": 1869,
+      "raw_picks": "▲スマスロケロット5BT ▲スマスロ ハナビ",
+      "report_url": "https://min-repo.com/3225631/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-12",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2533,
+      "raw_picks": "☆戦国コレクション6",
+      "report_url": "https://min-repo.com/3223546/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-11",
+      "dow": "土",
+      "total_diff": 141600,
+      "avg_diff": 316,
+      "avg_games": 4738,
+      "raw_picks": "☆L ToLOVEるダークネス TRANCE ver.8.7 ☆L南国育ち SPECIAL ◯SHAKE BONUS TRIGGER ◯Lパチスロ革命機ヴァルヴレイヴ ◯パチスロ　ディスクアップ２ ▲パチスロ　甲鉄城のカバネリ ▲Lパチスロ革命機ヴァルヴレイヴ2 ◎末尾5",
+      "report_url": "https://min-repo.com/3221436/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-10",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1558,
+      "raw_picks": "▲スロット ソードアート・オンラインⅡ",
+      "report_url": "https://min-repo.com/3219379/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-09",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1872,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3217320/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-07",
+      "dow": "火",
+      "total_diff": 31100,
+      "avg_diff": 69,
+      "avg_games": 5344,
+      "raw_picks": "☆スターハナハナ-30 ◯スマスロ ハナビ ◯マイジャグラーV ▲スマート沖スロ ダークハイビ ▲Lパチスロからくりサーカス ▲スマスロ新鬼武者3 ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION",
+      "report_url": "https://min-repo.com/3213395/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-07-06",
+      "dow": "月",
+      "total_diff": 1000,
+      "avg_diff": 2,
+      "avg_games": 2867,
+      "raw_picks": "◯パチスロ　甲鉄城のカバネリ ▲真打 吉宗 ▲スマスロBIRDIE WING-Golf Girls’ Story- ▲スマスロ スーパーリオエース2 ▲スマスロ ビッグドリーム THE GOLDEN PUSHER",
+      "report_url": "https://min-repo.com/3211269/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-05",
+      "dow": "日",
+      "total_diff": 24900,
+      "avg_diff": 56,
+      "avg_games": 2702,
+      "raw_picks": "▲L戦国乙女４　戦乱に閃く炯眼の軍師",
+      "report_url": "https://min-repo.com/3209279/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-04",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2738,
+      "raw_picks": "◯スターハナハナ-30",
+      "report_url": "https://min-repo.com/3207373/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-07-03",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1503,
+      "raw_picks": "▲アレックス ブライト",
+      "report_url": "https://min-repo.com/3205416/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-02",
+      "dow": "木",
+      "total_diff": 10600,
+      "avg_diff": 24,
+      "avg_games": 1770,
+      "raw_picks": "▲スロット ソードアート・オンラインⅡ ▲スマスロ スーパーリオエース2",
+      "report_url": "https://min-repo.com/3203200/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-07-01",
+      "dow": "水",
+      "total_diff": 23600,
+      "avg_diff": 53,
+      "avg_games": 2809,
+      "raw_picks": "☆L戦国乙女４　戦乱に閃く炯眼の軍師 ◯スマスロ ハナビ ▲スマート沖スロ ダークハイビ ▲Lアズールレーン THE ANIMATION ▲L無職転生～異世界行ったら本気だす～ ▲スマスロ ミリオンゴッド-神々の軌跡- ◎末尾ゾロ目",
+      "report_url": "https://min-repo.com/3201203/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-30",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1471,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3199325/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-29",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1625,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3197090/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-28",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2609,
+      "raw_picks": "◯新ハナビ ◯バーサスリヴァイズ ▲L無職転生～異世界行ったら本気だす～ ▲真打 吉宗 ▲クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver.",
+      "report_url": "https://min-repo.com/3195123/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-27",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 4415,
+      "raw_picks": "☆L無職転生～異世界行ったら本気だす～ ☆バーサスリヴァイズ ▲スマスロ シャーマンキング ▲スマスロ スーパーリオエース2 ▲スマスロ バイオハザードRE:3",
+      "report_url": "https://min-repo.com/3193144/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-26",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1553,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3191024/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-25",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1726,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3189170/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-24",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2035,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3187040/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-23",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2439,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3184734/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-22",
+      "dow": "月",
+      "total_diff": 22700,
+      "avg_diff": 51,
+      "avg_games": 2577,
+      "raw_picks": "▲Lパチスロ炎炎ノ消防隊2 ▲末尾2",
+      "report_url": "https://min-repo.com/3182837/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-21",
+      "dow": "日",
+      "total_diff": 29700,
+      "avg_diff": 66,
+      "avg_games": 3641,
+      "raw_picks": "☆スマスロBIRDIE WING-Golf Girls’ Story-",
+      "report_url": "https://min-repo.com/3180846/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-20",
+      "dow": "土",
+      "total_diff": 33600,
+      "avg_diff": 75,
+      "avg_games": 2542,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3178727/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-19",
+      "dow": "金",
+      "total_diff": 26100,
+      "avg_diff": 58,
+      "avg_games": 1755,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3176811/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-18",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1691,
+      "raw_picks": "◯バーサスリヴァイズ",
+      "report_url": "https://min-repo.com/3174866/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-17",
+      "dow": "水",
+      "total_diff": 81900,
+      "avg_diff": 183,
+      "avg_games": 3146,
+      "raw_picks": "☆L戦国乙女４　戦乱に閃く炯眼の軍師 ☆パチスロ　ディスクアップ２ ◎スマスロ ミリオンゴッド-神々の軌跡- ◯アレックス ブライト ▲スマスロBIRDIE WING-Golf Girls’ Story- ▲L東京喰種",
+      "report_url": "https://min-repo.com/3172849/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-16",
+      "dow": "火",
+      "total_diff": 8300,
+      "avg_diff": 19,
+      "avg_games": 1377,
+      "raw_picks": "☆パチスロ　甲鉄城のカバネリ",
+      "report_url": "https://min-repo.com/3170597/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-15",
+      "dow": "月",
+      "total_diff": 27000,
+      "avg_diff": 60,
+      "avg_games": 1836,
+      "raw_picks": "◎L戦国乙女5 業火を穿つ宿焔の双刃",
+      "report_url": "https://min-repo.com/3168639/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-14",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2452,
+      "raw_picks": "▲SHAKE BONUS TRIGGER",
+      "report_url": "https://min-repo.com/3166677/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-13",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2824,
+      "raw_picks": "◯ドラゴンハナハナ～閃光～‐30",
+      "report_url": "https://min-repo.com/3164420/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-06-12",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1508,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3162423/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-11",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2550,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ◯アレックス ブライト ▲スマスロ北斗の拳 転生の章2",
+      "report_url": "https://min-repo.com/3160372/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-10",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2176,
+      "raw_picks": "☆アレックス ブライト ▲スターハナハナ-30",
+      "report_url": "https://min-repo.com/3158372/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-06-08",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3623,
+      "raw_picks": "☆真打 吉宗 ☆L戦国乙女４　戦乱に閃く炯眼の軍師 ◎スマスロ バイオハザードRE:3 ▲L無職転生～異世界行ったら本気だす～ ▲スマスロ 沖ドキ!DUO アンコール ▲ハイビリターン-30",
+      "report_url": "https://min-repo.com/3154265/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-07",
+      "dow": "日",
+      "total_diff": 86500,
+      "avg_diff": 193,
+      "avg_games": 4524,
+      "raw_picks": "☆スマスロ ゴブリンスレイヤーⅡ ☆新ハナビ ◎スマスロ ビッグドリーム THE GOLDEN PUSHER ▲吉宗 ▲スマスロ バイオハザードRE:3 ▲スマスロ化物語 ▲スマスロ新鬼武者3 ▲スマスロ モンスターハンターライズ ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION ▲スマスロ バイオハザード5",
+      "report_url": "https://min-repo.com/3152734/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-06",
+      "dow": "土",
+      "total_diff": 15300,
+      "avg_diff": 34,
+      "avg_games": 3474,
+      "raw_picks": "☆スマスロ スーパーリオエース2 ☆LBパチスロ ヱヴァンゲリヲン～約束の扉～ ▲スマスロ痛いのは嫌なので防御力に極振りしたいと思います。 ▲スマスロ 甲鉄城のカバネリ 海門決戦 ▲Lパチスロ革命機ヴァルヴレイヴ ▲L無職転生～異世界行ったら本気だす～ ◯末尾ゾロ目",
+      "report_url": "https://min-repo.com/3150369/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-05",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1544,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3148310/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-04",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1730,
+      "raw_picks": "▲Lパチスロ炎炎ノ消防隊2",
+      "report_url": "https://min-repo.com/3146312/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-03",
+      "dow": "水",
+      "total_diff": 25700,
+      "avg_diff": 57,
+      "avg_games": 1974,
+      "raw_picks": "▲スマスロ ビッグドリーム THE GOLDEN PUSHER",
+      "report_url": "https://min-repo.com/3144516/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-02",
+      "dow": "火",
+      "total_diff": 36400,
+      "avg_diff": 81,
+      "avg_games": 1582,
+      "raw_picks": "☆スマスロ スーパーリオエース2 ▲クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver. ▲パチスロ　ディスクアップ２",
+      "report_url": "https://min-repo.com/3142264/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-06-01",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2954,
+      "raw_picks": "☆Lアズールレーン THE ANIMATION ☆L ToLOVEるダークネス TRANCE ver.8.7 ◯パチスロ　ディスクアップ２ ▲スマスロ 東京リベンジャーズ ▲クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver.",
+      "report_url": "https://min-repo.com/3140064/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-31",
+      "dow": "日",
+      "total_diff": 84900,
+      "avg_diff": 190,
+      "avg_games": 3941,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ▲スマスロ ミリオンゴッド-神々の軌跡- ▲スマスロ 甲鉄城のカバネリ 海門決戦 ▲Lパチスロ革命機ヴァルヴレイヴ2 ▲L戦国乙女４　戦乱に閃く炯眼の軍師 ◯末尾4",
+      "report_url": "https://min-repo.com/3138178/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-30",
+      "dow": "土",
+      "total_diff": 1200,
+      "avg_diff": 3,
+      "avg_games": 2305,
+      "raw_picks": "▲スマスロ バイオハザードRE:3",
+      "report_url": "https://min-repo.com/3136149/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-29",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1827,
+      "raw_picks": "▲スマスロ ビッグドリーム THE GOLDEN PUSHER",
+      "report_url": "https://min-repo.com/3134039/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-28",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1376,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3131931/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-27",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3301,
+      "raw_picks": "☆Lアズールレーン THE ANIMATION ☆SHAKE BONUS TRIGGER ◯LBパチスロ ヱヴァンゲリヲン～約束の扉～ ▲クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver.",
+      "report_url": "https://min-repo.com/3129890/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-26",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1481,
+      "raw_picks": "☆SHAKE BONUS TRIGGER ☆パチスロ　甲鉄城のカバネリ ▲Lアズールレーン THE ANIMATION",
+      "report_url": "https://min-repo.com/3128175/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-25",
+      "dow": "月",
+      "total_diff": 16300,
+      "avg_diff": 36,
+      "avg_games": 1692,
+      "raw_picks": "▲真打 吉宗",
+      "report_url": "https://min-repo.com/3125444/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-24",
+      "dow": "日",
+      "total_diff": 2700,
+      "avg_diff": 6,
+      "avg_games": 2642,
+      "raw_picks": "◯ドラゴンハナハナ～閃光～‐30",
+      "report_url": "https://min-repo.com/3124049/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-05-23",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3194,
+      "raw_picks": "◯ジャグラーガールズSS ◯バーサスリヴァイズ ▲L戦国乙女４　戦乱に閃く炯眼の軍師",
+      "report_url": "https://min-repo.com/3121872/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-05-22",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2683,
+      "raw_picks": "☆SHAKE BONUS TRIGGER",
+      "report_url": "https://min-repo.com/3119750/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-21",
+      "dow": "木",
+      "total_diff": 44200,
+      "avg_diff": 99,
+      "avg_games": 3194,
+      "raw_picks": "☆スマスロ 東京リベンジャーズ ☆バーサスリヴァイズ ◯パチスロ　ディスクアップ２",
+      "report_url": "https://min-repo.com/3117979/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-20",
+      "dow": "水",
+      "total_diff": 1500,
+      "avg_diff": 3,
+      "avg_games": 1434,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3115976/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-19",
+      "dow": "火",
+      "total_diff": 56800,
+      "avg_diff": 127,
+      "avg_games": 1696,
+      "raw_picks": "☆スターハナハナ-30 ☆スマスロ ハナビ ▲パチスロ　ディスクアップ２ ▲アレックス ブライト",
+      "report_url": "https://min-repo.com/3113937/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-05-18",
+      "dow": "月",
+      "total_diff": 48600,
+      "avg_diff": 108,
+      "avg_games": 2055,
+      "raw_picks": "◯アレックス ブライト",
+      "report_url": "https://min-repo.com/3111616/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-17",
+      "dow": "日",
+      "total_diff": 7100,
+      "avg_diff": 16,
+      "avg_games": 4451,
+      "raw_picks": "☆アレックス ブライト ◎スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 ◯ドラゴンハナハナ～閃光～‐30 ◯A-SLOT+異世界かるてっとBT ▲プリズムナナ ▲スマスロ スーパーリオエース2 ▲L島娘 ▲バーサスリヴァイズ ▲スマスロヨルムンガンド",
+      "report_url": "https://min-repo.com/3109608/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-05-16",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2288,
+      "raw_picks": "▲スマスロ スーパーブラックジャック ▲真打 吉宗 ▲末尾8",
+      "report_url": "https://min-repo.com/3107508/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-15",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1909,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3105682/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-14",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1607,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3103642/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-13",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2406,
+      "raw_picks": "◯スターハナハナ-30 ◯A-SLOT+異世界かるてっとBT ▲スマスロ ミリオンゴッド-神々の軌跡-",
+      "report_url": "https://min-repo.com/3101385/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-05-11",
+      "dow": "月",
+      "total_diff": 59400,
+      "avg_diff": 133,
+      "avg_games": 3778,
+      "raw_picks": "▲スマスロ ゴッドイーター リザレクション ▲Lパチスロ革命機ヴァルヴレイヴ ◯末尾ゾロ目",
+      "report_url": "https://min-repo.com/3097493/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-10",
+      "dow": "日",
+      "total_diff": 129000,
+      "avg_diff": 288,
+      "avg_games": 2941,
+      "raw_picks": "☆クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver. ◯スマスロ化物語 ▲チバリヨ2 ▲真打 吉宗 ▲L東京喰種 ▲Lアズールレーン THE ANIMATION ▲スマスロ北斗の拳 転生の章2 ▲末尾0",
+      "report_url": "https://min-repo.com/3095498/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-09",
+      "dow": "土",
+      "total_diff": 52900,
+      "avg_diff": 118,
+      "avg_games": 3243,
+      "raw_picks": "☆真打 吉宗 ▲スマスロ ミリオンゴッド-神々の軌跡- ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
+      "report_url": "https://min-repo.com/3093375/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-08",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1666,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ◯クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver.",
+      "report_url": "https://min-repo.com/3091304/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-07",
+      "dow": "木",
+      "total_diff": 28200,
+      "avg_diff": 63,
+      "avg_games": 3236,
+      "raw_picks": "◎スマスロ モンスターハンターライズ ◯新ハナビ ▲真打 吉宗 ▲Lパチスロ炎炎ノ消防隊2 ▲沖ドキ！BLACK",
+      "report_url": "https://min-repo.com/3089343/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-06",
+      "dow": "水",
+      "total_diff": 2400,
+      "avg_diff": 5,
+      "avg_games": 2423,
+      "raw_picks": "▲スマスロ痛いのは嫌なので防御力に極振りしたいと思います。",
+      "report_url": "https://min-repo.com/3087243/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-05",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 4535,
+      "raw_picks": "☆プリズムナナ ◯ゴーゴージャグラー３ ▲スマスロ 沖ドキ!DUO アンコール ▲Lアズールレーン THE ANIMATION ▲スマスロ スーパーブラックジャック ▲スマスロ鉄拳6 ▲パチスロ　ディスクアップ２",
+      "report_url": "https://min-repo.com/3085418/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-05-04",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2649,
+      "raw_picks": "▲Lアズールレーン THE ANIMATION ▲スマスロ 沖ドキ!DUO アンコール",
+      "report_url": "https://min-repo.com/3083407/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-03",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2790,
+      "raw_picks": "☆ハイビリターン-30",
+      "report_url": "https://min-repo.com/3080918/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-02",
+      "dow": "土",
+      "total_diff": 28300,
+      "avg_diff": 63,
+      "avg_games": 2798,
+      "raw_picks": "▲スマスロ 甲鉄城のカバネリ 海門決戦 ▲L無職転生～異世界行ったら本気だす～",
+      "report_url": "https://min-repo.com/3079260/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-05-01",
+      "dow": "金",
+      "total_diff": 84200,
+      "avg_diff": 188,
+      "avg_games": 4017,
+      "raw_picks": "◎スマスロ鉄拳6 ◯SHAKE BONUS TRIGGER ◯パチスロ　ディスクアップ２ ▲スマスロ スーパーブラックジャック ▲スマスロ北斗の拳 転生の章2 ▲スマスロ 東京リベンジャーズ ▲スマスロ ゴッドイーター リザレクション ◯末尾0",
+      "report_url": "https://min-repo.com/3076770/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-30",
+      "dow": "木",
+      "total_diff": 13200,
+      "avg_diff": 29,
+      "avg_games": 1790,
+      "raw_picks": "☆チバリヨ2 ▲真打 吉宗",
+      "report_url": "https://min-repo.com/3074671/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-29",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2891,
+      "raw_picks": "▲Lパチスロ炎炎ノ消防隊2",
+      "report_url": "https://min-repo.com/3072772/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-28",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1564,
+      "raw_picks": "◯アレックス ブライト",
+      "report_url": "https://min-repo.com/3070809/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-27",
+      "dow": "月",
+      "total_diff": 55600,
+      "avg_diff": 124,
+      "avg_games": 4343,
+      "raw_picks": "☆スマスロ スーパーブラックジャック ☆スマスロ バイオハザード5 ☆アレックス ブライト ◎スマスロ 甲鉄城のカバネリ 海門決戦 ◯SHAKE BONUS TRIGGER ▲プリズムナナ ▲Lパチスロからくりサーカス",
+      "report_url": "https://min-repo.com/3068974/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-26",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2338,
+      "raw_picks": "◯バーサスリヴァイズ ▲真打 吉宗",
+      "report_url": "https://min-repo.com/3066883/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-25",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2854,
+      "raw_picks": "☆SHAKE BONUS TRIGGER ▲真打 吉宗",
+      "report_url": "https://min-repo.com/3064627/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-24",
+      "dow": "金",
+      "total_diff": 84500,
+      "avg_diff": 189,
+      "avg_games": 1922,
+      "raw_picks": "◎スマスロ ミリオンゴッド-神々の軌跡- ◯ジャグラーガールズSS ◯クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver. ▲L ToLOVEるダークネス TRANCE ver.8.7 ▲スマスロ北斗の拳 転生の章2",
+      "report_url": "https://min-repo.com/3062815/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-04-23",
+      "dow": "木",
+      "total_diff": 69600,
+      "avg_diff": 155,
+      "avg_games": 2535,
+      "raw_picks": "◯ニューキングハナハナV‐30 ◯スマスロ痛いのは嫌なので防御力に極振りしたいと思います。",
+      "report_url": "https://min-repo.com/3060604/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-04-21",
+      "dow": "火",
+      "total_diff": 36300,
+      "avg_diff": 87,
+      "avg_games": 3187,
+      "raw_picks": "▲Lアズールレーン THE ANIMATION ▲スマスロ北斗の拳 転生の章2 ◯末尾4",
+      "report_url": "https://min-repo.com/3056669/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-20",
+      "dow": "月",
+      "total_diff": 8400,
+      "avg_diff": 20,
+      "avg_games": 2881,
+      "raw_picks": "☆プリズムナナ ▲L ToLOVEるダークネス TRANCE ver.8.7 ▲スマスロヨルムンガンド",
+      "report_url": "https://min-repo.com/3054744/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-19",
+      "dow": "日",
+      "total_diff": 3700,
+      "avg_diff": 9,
+      "avg_games": 3157,
+      "raw_picks": "☆Lアズールレーン THE ANIMATION ☆真打 吉宗 ▲L ToLOVEるダークネス TRANCE ver.8.7",
+      "report_url": "https://min-repo.com/3053113/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-18",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2665,
+      "raw_picks": "◯新ハナビ ▲真打 吉宗",
+      "report_url": "https://min-repo.com/3050716/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-17",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3530,
+      "raw_picks": "◯チバリヨ2 ◯スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
+      "report_url": "https://min-repo.com/3048989/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-16",
+      "dow": "木",
+      "total_diff": 27700,
+      "avg_diff": 67,
+      "avg_games": 1570,
+      "raw_picks": "☆A-SLOT+異世界かるてっとBT ▲スマスロヨルムンガンド",
+      "report_url": "https://min-repo.com/3046698/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-15",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1822,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3044661/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-14",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1905,
+      "raw_picks": "▲スマスロ モンスターハンターライズ",
+      "report_url": "https://min-repo.com/3042893/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-13",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1989,
+      "raw_picks": "☆バーサスリヴァイズ ◯パチスロ　ディスクアップ２",
+      "report_url": "https://min-repo.com/3040731/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-12",
+      "dow": "日",
+      "total_diff": 61600,
+      "avg_diff": 148,
+      "avg_games": 2820,
+      "raw_picks": "☆L ToLOVEるダークネス TRANCE ver.8.7 ☆スマスロヨルムンガンド ☆スマスロ ハナビ ▲真打 吉宗 ▲スマスロ北斗の拳 転生の章2 ▲末尾0",
+      "report_url": "https://min-repo.com/3038788/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-11",
+      "dow": "土",
+      "total_diff": 110600,
+      "avg_diff": 266,
+      "avg_games": 4983,
+      "raw_picks": "☆スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 ☆L無職転生～異世界行ったら本気だす～ ☆スマスロ ハナビ ◎スマスロ化物語 ▲スマスロ シャーマンキング ▲Lパチスロ炎炎ノ消防隊2 ▲スマスロ デビルメイクライ5 スタイリッシュトライブ ▲Lパチスロからくりサーカス",
+      "report_url": "https://min-repo.com/3036513/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-10",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2055,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3034817/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-09",
+      "dow": "木",
+      "total_diff": 61700,
+      "avg_diff": 148,
+      "avg_games": 2216,
+      "raw_picks": "☆スマスロヨルムンガンド ▲LBパチスロ ヱヴァンゲリヲン～約束の扉～",
+      "report_url": "https://min-repo.com/3032443/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-07",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3794,
+      "raw_picks": "☆バーサスリヴァイズ ▲スマスロ新鬼武者3",
+      "report_url": "https://min-repo.com/3028516/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-06",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3245,
+      "raw_picks": "◯パチスロ　甲鉄城のカバネリ ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
+      "report_url": "https://min-repo.com/3026603/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-05",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2882,
+      "raw_picks": "▲ハイビリターン-30",
+      "report_url": "https://min-repo.com/3024547/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-04",
+      "dow": "土",
+      "total_diff": 152700,
+      "avg_diff": 367,
+      "avg_games": 4727,
+      "raw_picks": "☆スマスロ スーパーブラックジャック ☆LBパチスロ ヱヴァンゲリヲン～約束の扉～ ◯スマスロ 沖ドキ!DUO アンコール ▲スマスロ新鬼武者3 ▲スマスロ 甲鉄城のカバネリ 海門決戦 ▲スマスロモンキーターンV ▲スマスロ モンスターハンターライズ ▲Lアズールレーン THE ANIMATION ▲バーサスリヴァイズ ▲沖ドキ!ゴージャス 30Φ ☆末尾ゾロ目 ◯末尾8",
+      "report_url": "https://min-repo.com/3022794/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-03",
+      "dow": "金",
+      "total_diff": 34800,
+      "avg_diff": 84,
+      "avg_games": 1954,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3020419/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-02",
+      "dow": "木",
+      "total_diff": 31800,
+      "avg_diff": 76,
+      "avg_games": 1786,
+      "raw_picks": "▲パチスロ　ディスクアップ２",
+      "report_url": "https://min-repo.com/3018390/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-04-01",
+      "dow": "水",
+      "total_diff": 27000,
+      "avg_diff": 65,
+      "avg_games": 3093,
+      "raw_picks": "☆Lパチスロ炎炎ノ消防隊2 ☆L範馬刃牙 ▲L戦国乙女４　戦乱に閃く炯眼の軍師 ▲LBパチスロ ヱヴァンゲリヲン～約束の扉～ ◯末尾1",
+      "report_url": "https://min-repo.com/3016310/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-31",
+      "dow": "火",
+      "total_diff": 60200,
+      "avg_diff": 145,
+      "avg_games": 3286,
+      "raw_picks": "☆Lスマスロ　キン肉マン～７人の悪魔超人編～ ☆バーサスリヴァイズ ◯LBパチスロ ヱヴァンゲリヲン～約束の扉～ ▲L少女☆歌劇 レヴュースタァライト -The SLOT- ◎末尾3",
+      "report_url": "https://min-repo.com/3014290/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-30",
+      "dow": "月",
+      "total_diff": 27000,
+      "avg_diff": 65,
+      "avg_games": 1710,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3012743/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-29",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3004,
+      "raw_picks": "◯スマスロ ハナビ ▲スマスロ モンスターハンターライズ ▲L無職転生～異世界行ったら本気だす～ ▲SHAKE BONUS TRIGGER",
+      "report_url": "https://min-repo.com/3010234/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-28",
+      "dow": "土",
+      "total_diff": 24500,
+      "avg_diff": 59,
+      "avg_games": 2794,
+      "raw_picks": "☆Lパチスロ炎炎ノ消防隊 ▲スマスロ 東京リベンジャーズ ▲スマスロ北斗の拳 転生の章2",
+      "report_url": "https://min-repo.com/3008278/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-27",
+      "dow": "金",
+      "total_diff": 51400,
+      "avg_diff": 124,
+      "avg_games": 3729,
+      "raw_picks": "☆LBパチスロ ヱヴァンゲリヲン～約束の扉～ ▲スマスロ新鬼武者3 ▲Lパチスロ炎炎ノ消防隊 ◯末尾7",
+      "report_url": "https://min-repo.com/3006448/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-26",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1782,
+      "raw_picks": "▲スマスロ シャーマンキング",
+      "report_url": "https://min-repo.com/3004210/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-25",
+      "dow": "水",
+      "total_diff": 14000,
+      "avg_diff": 34,
+      "avg_games": 1896,
+      "raw_picks": "☆新ハナビ",
+      "report_url": "https://min-repo.com/3002097/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-24",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1674,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/3000309/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-23",
+      "dow": "月",
+      "total_diff": 8900,
+      "avg_diff": 21,
+      "avg_games": 1730,
+      "raw_picks": "▲スマスロ 甲鉄城のカバネリ 海門決戦",
+      "report_url": "https://min-repo.com/2998011/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-22",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2758,
+      "raw_picks": "☆L ToLOVEるダークネス TRANCE ver.8.7 ◯スマスロ ハナビ ▲スマスロ モンスターハンターライズ ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION ▲Lアズールレーン THE ANIMATION ▲スマスロ 沖ドキ!DUO アンコール",
+      "report_url": "https://min-repo.com/2996241/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-21",
+      "dow": "土",
+      "total_diff": 45700,
+      "avg_diff": 110,
+      "avg_games": 4004,
+      "raw_picks": "☆SHAKE BONUS TRIGGER ☆バーサスリヴァイズ ▲スマスロ バイオハザード5 ▲Lアズールレーン THE ANIMATION ▲スマスロ化物語 ▲スマスロ新鬼武者3 ▲いざ！番長 ◯末尾6",
+      "report_url": "https://min-repo.com/2994176/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-20",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2604,
+      "raw_picks": "☆Lスマスロ　キン肉マン～７人の悪魔超人編～ ▲Lパチスロ炎炎ノ消防隊2 ▲スマスロ 沖ドキ!DUO アンコール",
+      "report_url": "https://min-repo.com/2991960/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-19",
+      "dow": "木",
+      "total_diff": 9000,
+      "avg_diff": 22,
+      "avg_games": 2074,
+      "raw_picks": "☆パチスロ　ディスクアップ２",
+      "report_url": "https://min-repo.com/2989747/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-17",
+      "dow": "火",
+      "total_diff": 43800,
+      "avg_diff": 105,
+      "avg_games": 3382,
+      "raw_picks": "☆LBパチスロ ヱヴァンゲリヲン～約束の扉～ ◯Lスマスロ　キン肉マン～７人の悪魔超人編～ ◯スマスロ秘宝伝 ▲プリズムナナ ▲L戦国乙女４　戦乱に閃く炯眼の軍師 ▲ファミスタ回胴版！！",
+      "report_url": "https://min-repo.com/2985643/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-16",
+      "dow": "月",
+      "total_diff": 4000,
+      "avg_diff": 10,
+      "avg_games": 3069,
+      "raw_picks": "☆スマスロ スーパーブラックジャック ☆パチスロ　甲鉄城のカバネリ ☆SHAKE BONUS TRIGGER ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
+      "report_url": "https://min-repo.com/2983670/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-15",
+      "dow": "日",
+      "total_diff": 500,
+      "avg_diff": 1,
+      "avg_games": 2730,
+      "raw_picks": "☆L ToLOVEるダークネス TRANCE ver.8.7 ▲L戦国乙女４　戦乱に閃く炯眼の軍師 ▲SHAKE BONUS TRIGGER",
+      "report_url": "https://min-repo.com/2981577/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-14",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2759,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2979817/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-13",
+      "dow": "金",
+      "total_diff": 300,
+      "avg_diff": 1,
+      "avg_games": 1907,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2977509/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-12",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1633,
+      "raw_picks": "▲スマスロ痛いのは嫌なので防御力に極振りしたいと思います。",
+      "report_url": "https://min-repo.com/2975519/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-11",
+      "dow": "水",
+      "total_diff": 94200,
+      "avg_diff": 226,
+      "avg_games": 3021,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ▲スマスロ化物語 ◎末尾5",
+      "report_url": "https://min-repo.com/2973711/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-10",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1609,
+      "raw_picks": "◎スマスロ 沖ドキ!DUO アンコール",
+      "report_url": "https://min-repo.com/2971709/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-09",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2357,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2969454/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-08",
+      "dow": "日",
+      "total_diff": 24700,
+      "avg_diff": 59,
+      "avg_games": 2523,
+      "raw_picks": "◯吉宗 ▲Lアズールレーン THE ANIMATION ▲スマスロ北斗の拳 転生の章2",
+      "report_url": "https://min-repo.com/2967426/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-07",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 4663,
+      "raw_picks": "☆L無職転生～異世界行ったら本気だす～ ☆パチスロ　ディスクアップ２ ◯ファミスタ回胴版！！ ▲L主役は銭形5",
+      "report_url": "https://min-repo.com/2965186/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-06",
+      "dow": "金",
+      "total_diff": 25300,
+      "avg_diff": 61,
+      "avg_games": 1670,
+      "raw_picks": "▲スマスロ痛いのは嫌なので防御力に極振りしたいと思います。 ▲パチスロ　甲鉄城のカバネリ",
+      "report_url": "https://min-repo.com/2963449/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-05",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1683,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2961347/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-04",
+      "dow": "水",
+      "total_diff": 20900,
+      "avg_diff": 50,
+      "avg_games": 2424,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ▲Lアズールレーン THE ANIMATION",
+      "report_url": "https://min-repo.com/2959245/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-02",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3763,
+      "raw_picks": "◯Lスマスロ　キン肉マン～７人の悪魔超人編～ ▲L戦国乙女４　戦乱に閃く炯眼の軍師 ▲L東京喰種 ▲プリズムナナ ▲スマスロ鉄拳6",
+      "report_url": "https://min-repo.com/2955210/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-03-01",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 4529,
+      "raw_picks": "☆SHAKE BONUS TRIGGER ▲スマスロ化物語 ▲スマスロ 沖ドキ!DUO アンコール",
+      "report_url": "https://min-repo.com/2953151/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-28",
+      "dow": "土",
+      "total_diff": 42400,
+      "avg_diff": 102,
+      "avg_games": 2812,
+      "raw_picks": "☆Lスマスロ　キン肉マン～７人の悪魔超人編～ ☆スマスロ ハナビ ☆パチスロ　甲鉄城のカバネリ ☆Lアズールレーン THE ANIMATION",
+      "report_url": "https://min-repo.com/2951243/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-27",
+      "dow": "金",
+      "total_diff": 42400,
+      "avg_diff": 102,
+      "avg_games": 3476,
+      "raw_picks": "☆スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION ▲スマスロ化物語",
+      "report_url": "https://min-repo.com/2949207/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-26",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1569,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2947232/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-25",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2011,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2944979/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-24",
+      "dow": "火",
+      "total_diff": 35300,
+      "avg_diff": 85,
+      "avg_games": 1762,
+      "raw_picks": "◯ゴーゴージャグラー３",
+      "report_url": "https://min-repo.com/2942820/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-02-23",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3165,
+      "raw_picks": "☆Lパチスロ炎炎ノ消防隊 ▲ドラゴンハナハナ～閃光～‐30 ▲L無職転生～異世界行ったら本気だす～",
+      "report_url": "https://min-repo.com/2940634/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-02-22",
+      "dow": "日",
+      "total_diff": 9700,
+      "avg_diff": 23,
+      "avg_games": 4187,
+      "raw_picks": "☆L戦国乙女４　戦乱に閃く炯眼の軍師 ▲チバリヨ2 ▲スマスロ 東京リベンジャーズ",
+      "report_url": "https://min-repo.com/2938577/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-21",
+      "dow": "土",
+      "total_diff": 59800,
+      "avg_diff": 144,
+      "avg_games": 4009,
+      "raw_picks": "☆バーサスリヴァイズ ☆L範馬刃牙 ◎スマスロ ゴブリンスレイヤーⅡ ◯スマスロ ハナビ ▲スマスロ モンスターハンターライズ ▲チバリヨ2 ▲Lパチスロ炎炎ノ消防隊 ▲スマスロ 沖ドキ!DUO アンコール ◯末尾8",
+      "report_url": "https://min-repo.com/2936501/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-20",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1411,
+      "raw_picks": "◯ゴーゴージャグラー３ ▲L無職転生～異世界行ったら本気だす～",
+      "report_url": "https://min-repo.com/2934489/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-02-19",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1861,
+      "raw_picks": "▲スマスロとある科学の超電磁砲2",
+      "report_url": "https://min-repo.com/2932756/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-18",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1790,
+      "raw_picks": "▲Lスマスロ　キン肉マン～７人の悪魔超人編～",
+      "report_url": "https://min-repo.com/2930531/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-17",
+      "dow": "火",
+      "total_diff": 14400,
+      "avg_diff": 35,
+      "avg_games": 3685,
+      "raw_picks": "☆L無職転生～異世界行ったら本気だす～ ☆L戦国乙女４　戦乱に閃く炯眼の軍師 ☆Lパチスロ炎炎ノ消防隊 ▲L少女☆歌劇 レヴュースタァライト -The SLOT- ▲パチスロ　甲鉄城のカバネリ",
+      "report_url": "https://min-repo.com/2928416/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-16",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2049,
+      "raw_picks": "▲Lスマスロ　キン肉マン～７人の悪魔超人編～",
+      "report_url": "https://min-repo.com/2926254/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-15",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2830,
+      "raw_picks": "▲Lスマスロ　キン肉マン～７人の悪魔超人編～",
+      "report_url": "https://min-repo.com/2923946/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-14",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2978,
+      "raw_picks": "☆チバリヨ2 ▲Lアズールレーン THE ANIMATION ▲スマスロ ゴブリンスレイヤーⅡ ▲スマスロ スーパーブラックジャック",
+      "report_url": "https://min-repo.com/2922216/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-13",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1818,
+      "raw_picks": "☆チバリヨ2",
+      "report_url": "https://min-repo.com/2919816/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-12",
+      "dow": "木",
+      "total_diff": 8100,
+      "avg_diff": 19,
+      "avg_games": 1995,
+      "raw_picks": "▲L無職転生～異世界行ったら本気だす～",
+      "report_url": "https://min-repo.com/2917763/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-11",
+      "dow": "水",
+      "total_diff": 81000,
+      "avg_diff": 195,
+      "avg_games": 4761,
+      "raw_picks": "☆スマスロ秘宝伝 ◎スマスロ 沖ドキ!DUO アンコール ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION ▲スマスロ バイオハザード5 ▲Lスマスロ　キン肉マン～７人の悪魔超人編～ ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 ▲スマスロ ゴッドイーター リザレクション ▲パチスロ　甲鉄城のカバネリ",
+      "report_url": "https://min-repo.com/2915927/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-10",
+      "dow": "火",
+      "total_diff": 2100,
+      "avg_diff": 5,
+      "avg_games": 1619,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2914104/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-09",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2201,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2912036/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-08",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2362,
+      "raw_picks": "▲スマスロ ゴブリンスレイヤーⅡ ▲チバリヨ2",
+      "report_url": "https://min-repo.com/2909706/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-07",
+      "dow": "土",
+      "total_diff": 7400,
+      "avg_diff": 18,
+      "avg_games": 5383,
+      "raw_picks": "☆L主役は銭形5 ☆ドラゴンハナハナ～閃光～‐30 ◯Lスマスロ北斗の拳 ◯バーサスリヴァイズ ▲L戦国乙女４　戦乱に閃く炯眼の軍師 ▲スマスロ ゴッドイーター リザレクション ▲スマスロ モンスターハンターライズ",
+      "report_url": "https://min-repo.com/2907597/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-02-06",
+      "dow": "金",
+      "total_diff": 24000,
+      "avg_diff": 58,
+      "avg_games": 1775,
+      "raw_picks": "☆Lパチスロ炎炎ノ消防隊 ▲いざ！番長",
+      "report_url": "https://min-repo.com/2905716/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-05",
+      "dow": "木",
+      "total_diff": 19700,
+      "avg_diff": 47,
+      "avg_games": 2912,
+      "raw_picks": "☆スマスロ痛いのは嫌なので防御力に極振りしたいと思います。 ▲L範馬刃牙",
+      "report_url": "https://min-repo.com/2903914/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-04",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3062,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ▲スマスロ ゴブリンスレイヤーⅡ ▲Lアズールレーン THE ANIMATION",
+      "report_url": "https://min-repo.com/2901355/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-03",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3191,
+      "raw_picks": "▲スロット Re:ゼロから始める異世界生活 season2",
+      "report_url": "https://min-repo.com/2899814/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-02",
+      "dow": "月",
+      "total_diff": 3800,
+      "avg_diff": 9,
+      "avg_games": 2758,
+      "raw_picks": "☆スマスロ秘宝伝 ▲スマスロ化物語 ▲L無職転生～異世界行ったら本気だす～",
+      "report_url": "https://min-repo.com/2897522/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-02-01",
+      "dow": "日",
+      "total_diff": 108900,
+      "avg_diff": 262,
+      "avg_games": 4961,
+      "raw_picks": "☆スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 ◯ハイビリターン-30 ▲Lパチスロ革命機ヴァルヴレイヴ2 ▲スマスロ秘宝伝 ▲パチスロ　甲鉄城のカバネリ ▲L無職転生～異世界行ったら本気だす～ ◯末尾5",
+      "report_url": "https://min-repo.com/2895870/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-31",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 4417,
+      "raw_picks": "☆ハイビリターン-30 ▲スマスロ バイオハザード5 ▲スマスロ スーパーブラックジャック",
+      "report_url": "https://min-repo.com/2893884/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-30",
+      "dow": "金",
+      "total_diff": 21300,
+      "avg_diff": 51,
+      "avg_games": 1626,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2891414/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-29",
+      "dow": "木",
+      "total_diff": 81600,
+      "avg_diff": 196,
+      "avg_games": 2391,
+      "raw_picks": "☆L主役は銭形5 ◯L少女☆歌劇 レヴュースタァライト -The SLOT- ▲いざ！番長 ◯末尾3",
+      "report_url": "https://min-repo.com/2889629/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-28",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1852,
+      "raw_picks": "◯Lアズールレーン THE ANIMATION",
+      "report_url": "https://min-repo.com/2887213/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-27",
+      "dow": "火",
+      "total_diff": 56700,
+      "avg_diff": 136,
+      "avg_games": 3878,
+      "raw_picks": "◯新ハナビ ▲いざ！番長 ▲L無職転生～異世界行ったら本気だす～ ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
+      "report_url": "https://min-repo.com/2885462/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-26",
+      "dow": "月",
+      "total_diff": 37600,
+      "avg_diff": 90,
+      "avg_games": 1845,
+      "raw_picks": "◯LBパチスロ ヱヴァンゲリヲン～約束の扉～ ▲パチスロ　甲鉄城のカバネリ ▲スマスロ化物語",
+      "report_url": "https://min-repo.com/2883369/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-25",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2982,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2881293/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-24",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3023,
+      "raw_picks": "☆Lアズールレーン THE ANIMATION ◯ドラゴンハナハナ～閃光～‐30",
+      "report_url": "https://min-repo.com/2879015/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-01-23",
+      "dow": "金",
+      "total_diff": 25000,
+      "avg_diff": 60,
+      "avg_games": 2002,
+      "raw_picks": "◎スマスロ鉄拳6 ▲L東京喰種",
+      "report_url": "https://min-repo.com/2877312/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-22",
+      "dow": "木",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3021,
+      "raw_picks": "☆Lアズールレーン THE ANIMATION ◎スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
+      "report_url": "https://min-repo.com/2874899/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-21",
+      "dow": "水",
+      "total_diff": 126100,
+      "avg_diff": 303,
+      "avg_games": 3521,
+      "raw_picks": "☆L無職転生～異世界行ったら本気だす～ ▲スマスロ ゴッドイーター リザレクション ◯末尾9 ▲末尾0 ▲末尾ゾロ目",
+      "report_url": "https://min-repo.com/2872884/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-20",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1576,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2870861/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-19",
+      "dow": "月",
+      "total_diff": 29800,
+      "avg_diff": 72,
+      "avg_games": 2536,
+      "raw_picks": "▲L無職転生～異世界行ったら本気だす～",
+      "report_url": "https://min-repo.com/2868892/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-18",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2755,
+      "raw_picks": "▲プリズムナナ",
+      "report_url": "https://min-repo.com/2866994/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-17",
+      "dow": "土",
+      "total_diff": 69000,
+      "avg_diff": 166,
+      "avg_games": 4935,
+      "raw_picks": "◯新ハナビ ▲L戦国乙女４　戦乱に閃く炯眼の軍師 ▲スマスロ モンスターハンターライズ ▲L少女☆歌劇 レヴュースタァライト -The SLOT- ▲スマスロ秘宝伝 ▲吉宗 ▲プリズムナナ",
+      "report_url": "https://min-repo.com/2864964/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-16",
+      "dow": "金",
+      "total_diff": 30800,
+      "avg_diff": 74,
+      "avg_games": 1980,
+      "raw_picks": "☆Lスマスロ北斗の拳 ▲スマスロ化物語",
+      "report_url": "https://min-repo.com/2862791/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-15",
+      "dow": "木",
+      "total_diff": 13600,
+      "avg_diff": 33,
+      "avg_games": 1833,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2860541/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-14",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1958,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2858438/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-13",
+      "dow": "火",
+      "total_diff": 37500,
+      "avg_diff": 90,
+      "avg_games": 1836,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2856462/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-12",
+      "dow": "月",
+      "total_diff": 15900,
+      "avg_diff": 38,
+      "avg_games": 2940,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2854412/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-11",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 5733,
+      "raw_picks": "☆Lアズールレーン THE ANIMATION ◯スマスロ デビルメイクライ5 スタイリッシュトライブ ▲スマスロ化物語",
+      "report_url": "https://min-repo.com/2852584/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-10",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2741,
+      "raw_picks": "▲スマスロ 沖ドキ!DUO アンコール",
+      "report_url": "https://min-repo.com/2850618/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-09",
+      "dow": "金",
+      "total_diff": 20000,
+      "avg_diff": 48,
+      "avg_games": 2155,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2848208/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-08",
+      "dow": "木",
+      "total_diff": 23700,
+      "avg_diff": 57,
+      "avg_games": 2742,
+      "raw_picks": "▲チバリヨ2",
+      "report_url": "https://min-repo.com/2846141/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-07",
+      "dow": "水",
+      "total_diff": 75700,
+      "avg_diff": 182,
+      "avg_games": 5149,
+      "raw_picks": "◯Lスマスロ北斗の拳 ▲スマスロ 東京リベンジャーズ ▲スマスロ ゴッドイーター リザレクション",
+      "report_url": "https://min-repo.com/2844188/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-05",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2470,
+      "raw_picks": "☆Lアズールレーン THE ANIMATION",
+      "report_url": "https://min-repo.com/2840180/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-04",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3210,
+      "raw_picks": "☆Lルパン三世 大航海者の秘宝 ☆パチスロ　ディスクアップ２ ▲スマスロとある科学の超電磁砲2 ▲L戦国乙女４　戦乱に閃く炯眼の軍師 ▲バーサスリヴァイズ",
+      "report_url": "https://min-repo.com/2838197/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-03",
+      "dow": "土",
+      "total_diff": 81000,
+      "avg_diff": 195,
+      "avg_games": 3921,
+      "raw_picks": "☆L無職転生～異世界行ったら本気だす～ ◯マイジャグラーV ▲Lパチスロ炎炎ノ消防隊 ▲チバリヨ2",
+      "report_url": "https://min-repo.com/2836057/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2026-01-02",
+      "dow": "金",
+      "total_diff": 21500,
+      "avg_diff": 52,
+      "avg_games": 3142,
+      "raw_picks": "☆Lアズールレーン THE ANIMATION ▲チバリヨ2 ▲L東京喰種",
+      "report_url": "https://min-repo.com/2834328/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2026-01-01",
+      "dow": "木",
+      "total_diff": 81600,
+      "avg_diff": 196,
+      "avg_games": 5120,
+      "raw_picks": "☆スマスロとある科学の超電磁砲2 ☆プリズムナナ ☆SHAKE BONUS TRIGGER ◯キングハナハナ-30 ◯スマスロ化物語 ◯スマスロネオプラネット ◯スマスロ スーパーブラックジャック ▲いざ！番長 ▲バーサスリヴァイズ",
+      "report_url": "https://min-repo.com/2831997/",
+      "has_focus_hit": true
+    },
+    {
+      "date": "2025-12-31",
+      "dow": "水",
+      "total_diff": 11600,
+      "avg_diff": 28,
+      "avg_games": 3022,
+      "raw_picks": "☆スマスロとある科学の超電磁砲2 ▲スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
+      "report_url": "https://min-repo.com/2830034/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-30",
+      "dow": "火",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2934,
+      "raw_picks": "☆Lパチスロ炎炎ノ消防隊 ▲チバリヨ2 ▲L戦国乙女４　戦乱に閃く炯眼の軍師 ▲プリズムナナ",
+      "report_url": "https://min-repo.com/2828196/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-29",
+      "dow": "月",
+      "total_diff": 162100,
+      "avg_diff": 390,
+      "avg_games": 5844,
+      "raw_picks": "☆Lルパン三世 大航海者の秘宝 ☆プリズムナナ ☆スマスロ デビルメイクライ5 スタイリッシュトライブ ◎スマスロ新鬼武者3 ◯L少女☆歌劇 レヴュースタァライト -The SLOT- ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION ▲Lダーリン・イン・ザ・フランキス ▲L東京喰種 ▲Lパチスロからくりサーカス ▲L主役は銭形5 ▲スマスロモンキーターンV ▲スマスロ シャーマンキング ◎末尾9",
+      "report_url": "https://min-repo.com/2826056/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-28",
+      "dow": "日",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2669,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2824083/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-27",
+      "dow": "土",
+      "total_diff": 4700,
+      "avg_diff": 11,
+      "avg_games": 5240,
+      "raw_picks": "☆L戦国乙女４　戦乱に閃く炯眼の軍師 ☆パチスロ　甲鉄城のカバネリ ◯スマスロとある科学の超電磁砲2 ▲スマスロ新鬼武者3 ▲スマスロ スーパーブラックジャック",
+      "report_url": "https://min-repo.com/2821670/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-26",
+      "dow": "金",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 1985,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2819752/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-25",
+      "dow": "木",
+      "total_diff": 46200,
+      "avg_diff": 111,
+      "avg_games": 1944,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2817458/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-24",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2995,
+      "raw_picks": "▲Lアズールレーン THE ANIMATION ▲スマスロ 沖ドキ!DUO アンコール ▲Lスマスロ　キン肉マン～７人の悪魔超人編～",
+      "report_url": "https://min-repo.com/2815499/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-22",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 4069,
+      "raw_picks": "☆L少女☆歌劇 レヴュースタァライト -The SLOT- ☆Lルパン三世 大航海者の秘宝 ▲Lパチスロ炎炎ノ消防隊",
+      "report_url": "https://min-repo.com/2811581/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-21",
+      "dow": "日",
+      "total_diff": 64100,
+      "avg_diff": 154,
+      "avg_games": 5424,
+      "raw_picks": "☆プリズムナナ ☆L少女☆歌劇 レヴュースタァライト -The SLOT- ☆パチスロ　甲鉄城のカバネリ ☆パチスロ　ディスクアップ２ ☆スマスロ痛いのは嫌なので防御力に極振りしたいと思います。 ◯沖ドキ!ゴージャス 30Φ ▲Lスマスロ　キン肉マン～７人の悪魔超人編～ ▲スマスロ聖戦士ダンバイン ▲Lルパン三世 大航海者の秘宝 ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION ◎末尾8",
+      "report_url": "https://min-repo.com/2809638/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-20",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3191,
+      "raw_picks": "◯新ハナビ ▲いざ！番長",
+      "report_url": "https://min-repo.com/2807562/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-19",
+      "dow": "金",
+      "total_diff": 18500,
+      "avg_diff": 44,
+      "avg_games": 1974,
+      "raw_picks": "☆プリズムナナ ☆Lアズールレーン THE ANIMATION",
+      "report_url": "https://min-repo.com/2805519/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-18",
+      "dow": "木",
+      "total_diff": 17700,
+      "avg_diff": 43,
+      "avg_games": 2062,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ◯L少女☆歌劇 レヴュースタァライト -The SLOT- ▲SHAKE BONUS TRIGGER ▲末尾1",
+      "report_url": "https://min-repo.com/2803424/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-17",
+      "dow": "水",
+      "total_diff": 111000,
+      "avg_diff": 267,
+      "avg_games": 4878,
+      "raw_picks": "☆パチスロ　ディスクアップ２ ☆スマスロ痛いのは嫌なので防御力に極振りしたいと思います。 ▲Lアズールレーン THE ANIMATION ▲パチスロ　甲鉄城のカバネリ ▲Lパチスロからくりサーカス ▲スマスロ聖戦士ダンバイン ◯末尾ゾロ目",
+      "report_url": "https://min-repo.com/2801433/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-16",
+      "dow": "火",
+      "total_diff": 12300,
+      "avg_diff": 30,
+      "avg_games": 2121,
+      "raw_picks": "☆Lパチスロ炎炎ノ消防隊 ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION ▲Lパチスロ革命機ヴァルヴレイヴ2",
+      "report_url": "https://min-repo.com/2799349/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-15",
+      "dow": "月",
+      "total_diff": 18700,
+      "avg_diff": 45,
+      "avg_games": 2781,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2797279/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-14",
+      "dow": "日",
+      "total_diff": 93600,
+      "avg_diff": 225,
+      "avg_games": 4214,
+      "raw_picks": "☆パチスロ　甲鉄城のカバネリ ▲チバリヨ2 ▲スマスロ スーパーブラックジャック ▲Lアズールレーン THE ANIMATION ▲Lルパン三世 大航海者の秘宝 ▲スマスロとある科学の超電磁砲2 ▲スマスロ新鬼武者3 ▲Lパチスロ かぐや様は告らせたい ▲SHAKE BONUS TRIGGER ▲L麻雀物語 ◯末尾4",
+      "report_url": "https://min-repo.com/2795324/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-13",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3992,
+      "raw_picks": "▲プリズムナナ",
+      "report_url": "https://min-repo.com/2793188/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-12",
+      "dow": "金",
+      "total_diff": 50700,
+      "avg_diff": 122,
+      "avg_games": 3021,
+      "raw_picks": "◯SHAKE BONUS TRIGGER ▲Lパチスロ炎炎ノ消防隊 ▲チバリヨ2 ◯末尾8",
+      "report_url": "https://min-repo.com/2791162/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-11",
+      "dow": "木",
+      "total_diff": 224700,
+      "avg_diff": 540,
+      "avg_games": 5117,
+      "raw_picks": "☆Lアズールレーン THE ANIMATION ☆スマスロ聖戦士ダンバイン ▲スマスロ モンスターハンターライズ ▲Lゴジラ ▲スマスロ デビルメイクライ5 スタイリッシュトライブ ▲スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION ▲スマスロ バイオハザード5 ▲L主役は銭形5 ◎末尾7",
+      "report_url": "https://min-repo.com/2789137/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-08",
+      "dow": "月",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 3660,
+      "raw_picks": "☆スマスロとある科学の超電磁砲2 ☆パチスロ　ディスクアップ２ ☆LBパチスロ ヱヴァンゲリヲン～約束の扉～ ◯Lアズールレーン THE ANIMATION",
+      "report_url": "https://min-repo.com/2783232/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-07",
+      "dow": "日",
+      "total_diff": 28900,
+      "avg_diff": 84,
+      "avg_games": 5014,
+      "raw_picks": "☆スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 ▲L ToLOVEるダークネス TRANCE ver.8.7",
+      "report_url": "https://min-repo.com/2781583/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-06",
+      "dow": "土",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2596,
+      "raw_picks": "☆パチスロ　甲鉄城のカバネリ ◯新ハナビ",
+      "report_url": "https://min-repo.com/2779207/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-05",
+      "dow": "金",
+      "total_diff": 30100,
+      "avg_diff": 88,
+      "avg_games": 2165,
+      "raw_picks": "▲Lアズールレーン THE ANIMATION ▲スマスロとある科学の超電磁砲2",
+      "report_url": "https://min-repo.com/2777097/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-04",
+      "dow": "木",
+      "total_diff": 52900,
+      "avg_diff": 154,
+      "avg_games": 2560,
+      "raw_picks": "◯末尾4 ▲末尾9",
+      "report_url": "https://min-repo.com/2775007/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-03",
+      "dow": "水",
+      "total_diff": null,
+      "avg_diff": null,
+      "avg_games": 2307,
+      "raw_picks": "",
+      "report_url": "https://min-repo.com/2773027/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-02",
+      "dow": "火",
+      "total_diff": 14600,
+      "avg_diff": 42,
+      "avg_games": 2223,
+      "raw_picks": "☆Lアズールレーン THE ANIMATION ◎スマスロ ゴッドイーター リザレクション",
+      "report_url": "https://min-repo.com/2771118/",
+      "has_focus_hit": false
+    },
+    {
+      "date": "2025-12-01",
+      "dow": "月",
+      "total_diff": 9600,
+      "avg_diff": 28,
+      "avg_games": 4439,
+      "raw_picks": "◎沖ドキ！ＧＯＬＤ-30 ▲Lスマスロ北斗の拳 ◎末尾6",
+      "report_url": "https://min-repo.com/2769109/",
       "has_focus_hit": false
     }
   ]

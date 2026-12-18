@@ -13,7 +13,8 @@ DB_PATH = File.join(DATA_DIR, "history.sqlite3")
 CONFIG = JSON.parse(File.read(File.join(ROOT, "config.json"), encoding: "UTF-8"))
 RULES = JSON.parse(File.read(File.join(DATA_DIR, "custom_rules.json"), encoding: "UTF-8"))
 
-ERA_START = CONFIG["era_start_date"] || "2026-09-01"
+WEB_MONTHS_DIR = File.join(ROOT, "web", "data", "months")
+ERA_START = CONFIG["era_start_date"] || "2025-12-01"
 ERA_SHORT = ERA_START.slice(5, 5).tr("-", "/").sub(/\A0/, "").gsub("/0", "/")
 TARGET_DATE = ARGV[0] ? Date.parse(ARGV[0]) : Date.today
 DOW_JP = %w[日 月 火 水 木 金 土].freeze
@@ -911,6 +912,7 @@ target_dow = DOW_JP[TARGET_DATE.wday]
 output_machines = {}
 all_eval_logs = []
 archive_by_machine = {}
+monthly_shards = Hash.new { |h, k| h[k] = { month: k, dates: [], machines: {} } }
 sql_lines = ["BEGIN TRANSACTION;"]
 
 focus_machines.each do |machine|
@@ -1345,11 +1347,11 @@ focus_machines.each do |machine|
   last30 = eval_records.last(30)
   last7_picks = last7.sum { |e| [e[:top3_units].size, 1].max }
   last30_picks = last30.sum { |e| [e[:top3_units].size, 1].max }
-  recent_unit_dates_set = m_rows_by_date.keys.sort.last(60).each_with_object({}) { |dk, h| h[dk] = true }
-  units_by_date_map = {}
+
+  # Build compact per-unit map for ALL dates (used for monthly JSON shards covering the entire 1-year period)
+  all_compact_units_by_date = {}
   m_rows_by_date.each do |d_k, d_rs|
-    next unless recent_unit_dates_set[d_k]
-    units_by_date_map[d_k] = d_rs.sort_by { |r| r["unit_no"].to_i }.map do |r|
+    all_compact_units_by_date[d_k] = d_rs.sort_by { |r| r["unit_no"].to_i }.map do |r|
       b = row_prob_bundle(r)
       {
         u: r["unit_no"].to_i,
@@ -1369,6 +1371,70 @@ focus_machines.each do |machine|
       }
     end
   end
+
+  # Populate monthly JSON shards for EVERY month this machine has data
+  sorted_m_dates = dates.sort
+  m_months = sorted_m_dates.map { |d| d[0, 7] }.uniq.sort.reverse
+  archive_days_by_ym = Hash.new { |h, k| h[k] = [] }
+  archive_days.each { |ad| archive_days_by_ym[ad[:date][0, 7]] << ad }
+
+  m_months.each do |ym|
+    ym_dates_asc = sorted_m_dates.select { |d| d.start_with?("#{ym}-") }
+    ym_dates_desc = ym_dates_asc.reverse
+    next if ym_dates_desc.empty?
+
+    # Include the single operating day immediately before the 1st operating day of this month
+    # so "前日全台(台番順)" works cleanly on the very first day of every month.
+    first_idx = sorted_m_dates.index(ym_dates_asc.first)
+    prev_op_date = (first_idx && first_idx > 0) ? sorted_m_dates[first_idx - 1] : nil
+    shard_unit_dates = prev_op_date ? (ym_dates_desc + [prev_op_date]) : ym_dates_desc
+    shard_units_map = {}
+    shard_unit_dates.each do |dk|
+      shard_units_map[dk] = all_compact_units_by_date[dk] if all_compact_units_by_date.key?(dk)
+    end
+
+    ym_units = ym_dates_asc.flat_map { |d| (m_rows_by_date[d] || []).map { |r| r["unit_no"].to_i } }.uniq.sort
+    ym_day_avg = ym_dates_desc.map do |d|
+      rs = m_rows_by_date[d]
+      rs.empty? ? nil : (rs.sum { |x| x["diff_medals"].to_f } / rs.size).round(0)
+    end
+    ym_day_pos = ym_dates_desc.map do |d|
+      rs = m_rows_by_date[d]
+      rs.empty? ? "-" : "#{rs.count { |x| x['diff_medals'].to_i > 0 }}/#{rs.size}"
+    end
+    ym_matrix_rows = ym_units.map do |u|
+      diffs_arr = ym_dates_desc.map { |d| m_grid.key?([d, u]) ? m_grid[[d, u]] : nil }
+      present = diffs_arr.compact
+      sum_p = present.sum
+      avg_p = present.empty? ? 0 : (sum_p.to_f / present.size).round(0)
+      pos_p = present.empty? ? 0.0 : (present.count { |v| v > 0 }.to_f / present.size * 100).round(1)
+      {
+        unit_no: u,
+        sum_all: sum_p,
+        avg_all: avg_p,
+        pos_rate: pos_p,
+        diffs: diffs_arr
+      }
+    end
+
+    monthly_shards[ym][:dates] |= ym_dates_desc
+    monthly_shards[ym][:machines][machine] = {
+      days: archive_days_by_ym[ym].reverse,
+      units_by_date: shard_units_map,
+      matrix: {
+        dates: ym_dates_desc,
+        dows: ym_dates_desc.map { |d| DOW_JP[Date.parse(d).wday] },
+        day_avg: ym_day_avg,
+        day_pos: ym_day_pos,
+        rows: ym_matrix_rows
+      }
+    }
+  end
+
+  # Inline ONLY the latest month in history_archive.json for ultra-fast initial mobile load;
+  # older months (back to 2025-12) are lazy-loaded on demand from /data/months/YYYY-MM.json!
+  latest_ym_m = m_months.first
+  inline_shard = latest_ym_m ? monthly_shards[latest_ym_m][:machines][machine] : nil
 
   archive_by_machine[machine] = {
     machine_name: machine,
@@ -1391,13 +1457,47 @@ focus_machines.each do |machine|
       last30_win_rate: last30_picks > 0 ? (last30.sum { |e| e[:top3_win_count] }.to_f / last30_picks * 100).round(1) : 0.0
     },
     cum_edge_curve: curve,
-    units_by_date: units_by_date_map,
-    days: archive_days.reverse.first(120)
+    eval_logs: eval_records.reverse,
+    units_by_date: inline_shard ? inline_shard[:units_by_date] : {},
+    days: inline_shard ? inline_shard[:days] : []
   }
 end
 
 sql_lines << "COMMIT;"
 run_sql(sql_lines.join("\n"))
+
+# Write monthly JSON shards under web/data/months/YYYY-MM.json + manifest index.json
+FileUtils.mkdir_p(WEB_MONTHS_DIR)
+available_months = []
+monthly_shards.keys.sort.reverse.each do |ym|
+  sh = monthly_shards[ym]
+  sh_dates = sh[:dates].uniq.sort.reverse
+  shard_out = {
+    month: ym,
+    generated_at: now_str,
+    dates: sh_dates,
+    machines: sh[:machines]
+  }
+  File.write(File.join(WEB_MONTHS_DIR, "#{ym}.json"), JSON.generate(shard_out))
+  available_months << {
+    month: ym,
+    days: sh_dates.size,
+    first_date: sh_dates.last,
+    last_date: sh_dates.first
+  }
+end
+# Clean up stale monthly files no longer in range
+Dir.glob(File.join(WEB_MONTHS_DIR, "*.json")).each do |fpath|
+  bname = File.basename(fpath)
+  next if bname == "index.json"
+  ym_name = bname.sub(/\.json\z/, "")
+  File.delete(fpath) unless monthly_shards.key?(ym_name)
+end
+File.write(
+  File.join(WEB_MONTHS_DIR, "index.json"),
+  JSON.generate({ generated_at: now_str, era_start_date: ERA_START, months: available_months })
+)
+inline_months_list = available_months.first ? [available_months.first[:month]] : []
 
 hall_latest_row = query_json("SELECT date, dow, total_diff, avg_diff FROM daily_results WHERE date >= '#{ERA_START}' ORDER BY date DESC LIMIT 1;").first
 x_latest_row = query_json("SELECT posted_at, author_name, is_urajima FROM x_posts ORDER BY posted_at DESC LIMIT 1;").first
@@ -1475,6 +1575,7 @@ payload = {
   generated_at: now_str,
   data_driven_mode: true,
   data_freshness: data_freshness,
+  available_months: available_months,
   unit_data_coverage: {
     total_rows: all_unit_rows.size,
     distinct_dates: all_unit_rows.map { |r| r["date"] }.uniq.size,
@@ -1497,6 +1598,8 @@ archive_payload = {
   data_freshness: data_freshness,
   closed_days: closed_days_list,
   machine_order: focus_machines,
+  available_months: available_months,
+  inline_months: inline_months_list,
   all_dates: all_eval_logs.map { |e| e[:date] }.uniq.sort.reverse,
   machines: archive_by_machine
 }

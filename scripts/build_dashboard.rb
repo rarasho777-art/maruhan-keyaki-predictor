@@ -22,7 +22,7 @@ config = JSON.parse(File.read(CONFIG_PATH, encoding: "UTF-8"))
 
 STORE_NAME = config["store_name"] || "マルハン水戸けやき台店"
 STORE_SHORT = config["store_short_name"] || STORE_NAME
-ERA_START = config["era_start_date"] || "2026-09-01"
+ERA_START = config["era_start_date"] || "2025-12-01"
 ERA_SHORT = ERA_START[5, 5].tr("-", "/").sub(/\A0/, "").gsub("/0", "/")
 CF_URL = (config["cloudflare_pages_url"] || "https://maruhan-keyaki-predictor.pages.dev").sub(%r{/\z}, "")
 X_ACCOUNTS = Array(config["x_accounts"])
@@ -613,9 +613,78 @@ html = <<~HTML
   .mt-tr { background: rgba(244,63,94,0.2); color: #fda4af; border: 1px solid rgba(244,63,94,0.45); }
   .mt-rk { background: rgba(56,189,248,0.2); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.4); }
 
+  button, .btn, .tab-btn, .sub-tab-btn, .cat-btn, .vm-card, summary, select, .sortable, .ai-quick-btn, .ai-pin-btn, .qtag-btn {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: rgba(56, 189, 248, 0.25);
+  }
+  .btn:active, .tab-btn:active, .sub-tab-btn:active, .cat-btn:active, .ai-quick-btn:active, .qtag-btn:active {
+    transform: scale(0.97);
+    opacity: 0.9;
+  }
+  .cloud-status {
+    transition: background .15s ease, border-color .15s ease, color .15s ease;
+    line-height: 1.5;
+    word-break: break-word;
+  }
+  .cloud-status.st-loading {
+    background: rgba(14, 165, 233, 0.16);
+    border-color: rgba(56, 189, 248, 0.55);
+    color: #e0f2fe;
+    font-weight: 700;
+  }
+  .cloud-status.st-ok {
+    background: rgba(16, 185, 129, 0.16);
+    border-color: rgba(16, 185, 129, 0.55);
+    color: #a7f3d0;
+    font-weight: 700;
+  }
+  .cloud-status.st-warn {
+    background: rgba(245, 158, 11, 0.16);
+    border-color: rgba(245, 158, 11, 0.55);
+    color: #fde68a;
+    font-weight: 700;
+  }
+  .cloud-status.st-err {
+    background: rgba(244, 63, 94, 0.18);
+    border-color: rgba(244, 63, 94, 0.65);
+    color: #fecdd3;
+    font-weight: 700;
+  }
+  .period-sel {
+    padding: 6px 10px; border-radius: 9px; font-size: 0.8rem; font-weight: 700;
+    background: #0f172a; color: var(--text); border: 1px solid rgba(56, 189, 248, 0.45);
+    cursor: pointer;
+  }
+  .toast-banner {
+    position: fixed;
+    left: 50%;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    transform: translate(-50%, 16px);
+    z-index: 9999;
+    max-width: min(92vw, 520px);
+    padding: 11px 16px;
+    border-radius: 12px;
+    font-size: 0.84rem;
+    font-weight: 800;
+    line-height: 1.45;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    background: rgba(15, 23, 42, 0.96);
+    border: 1px solid rgba(56, 189, 248, 0.6);
+    color: #f8fafc;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+    word-break: break-word;
+  }
+  .toast-banner.show { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+  .toast-banner.t-ok { border-color: rgba(16, 185, 129, 0.75); color: #a7f3d0; }
+  .toast-banner.t-err { border-color: rgba(244, 63, 94, 0.8); color: #fecdd3; }
+  .toast-banner.t-warn { border-color: rgba(245, 158, 11, 0.75); color: #fde68a; }
+  .btn-xs { padding: 5px 10px; font-size: 0.74rem; border-radius: 8px; }
+
   @media (max-width: 640px) {
     .prob-grid { grid-template-columns: repeat(2, 1fr); }
-    body { padding: 14px 10px 48px; }
+    body { padding: 14px 10px 64px; }
     header { gap: 10px; margin-bottom: 12px; padding-bottom: 12px; }
     .card { padding: 14px 12px; border-radius: 14px; margin-bottom: 14px; }
     .vm-card { padding: 14px; }
@@ -630,6 +699,7 @@ html = <<~HTML
     .bar-row { grid-template-columns: 132px 1fr 44px; gap: 6px; font-size: 0.75rem; }
     .table-wrap { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
     table { min-width: 440px; font-size: 0.76rem; }
+    input, textarea, select { font-size: 16px !important; }
   }
 </style>
 </head>
@@ -672,6 +742,7 @@ html = <<~HTML
         <button type="button" class="btn" id="btn-cloud-status">📡 更新状況を確認</button>
         <a class="btn" href="/_auth/logout" id="btn-logout" style="display:none;">🔒 ログアウト</a>
       </div>
+      <div class="cloud-status" id="cloud-status-box" role="status" aria-live="polite">待機中（毎日朝7:15 JSTにクラウドで自動更新されます）</div>
       <div>
         <div class="label" style="margin-bottom:5px;">💬 公式LINE配信・店舗案内を反映して再予想（専用LINEボットへの転送でも自動反映できます）</div>
         <div class="qtag-row">
@@ -703,7 +774,6 @@ html = <<~HTML
           <button type="button" class="btn btn-indigo" id="btn-closed-submit">🛌 店休日を登録</button>
         </div>
       </div>
-      <div class="cloud-status" id="cloud-status-box">待機中（毎日朝7:15 JSTにクラウドで自動更新されます）</div>
     </div>
   </details>
 
@@ -791,9 +861,13 @@ html = <<~HTML
   <section class="card">
     <h2>
       <span>📊 #{STORE_NAME} ホール実績（みんレポ #{ERA_SHORT}〜）</span>
-      <span style="font-size:0.76rem;color:var(--muted);">★＝ハナハナ／ジャグラー対象機種ピックアップ日</span>
+      <span style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+        <select class="period-sel" id="hall-period-sel" aria-label="ホール実績の表示期間"></select>
+        <button type="button" class="sub-tab-btn" id="btn-hall-focus-only">★ピックアップ日のみ</button>
+        <span style="font-size:0.74rem;color:var(--muted);" id="hall-count-badge"></span>
+      </span>
     </h2>
-    <div class="table-wrap">
+    <div class="table-wrap" style="max-height:460px;">
       <table>
         <thead>
           <tr><th>日付</th><th>総差枚</th><th>平均差枚</th><th>平均G</th><th>ピックアップ機種・末尾</th><th>詳細</th></tr>
@@ -807,6 +881,8 @@ html = <<~HTML
     ※ 本ダッシュボードは #{STORE_NAME} のみんレポ・参考X（#{X_ACCOUNT_LABEL}）・公式LINE実測データをもとにした統計的参考情報であり、勝敗を保証するものではありません。
   </footer>
 </div>
+
+<div class="toast-banner" id="toast-banner" role="status" aria-live="polite"></div>
 
 <script>
 const DATA = #{embedded_json};
@@ -856,6 +932,71 @@ let activeCategory = 'ALL';
 let activeMachine = MACHINE_ORDER[0] || '';
 let activeExpTab = MACHINE_ORDER[0] || 'ALL';
 let activeFeedTab = 'X';
+let matrixPeriod = 'recent35';
+let evalPeriod = 'recent20';
+let hallPeriod = 'recent30';
+let hallFocusOnly = false;
+
+const AVAILABLE_MONTHS = Array.isArray(UA.available_months) && UA.available_months.length
+  ? UA.available_months
+  : Array.from(new Set((DATA.recent_daily || []).map(d => String(d.date || '').slice(0, 7)).filter(Boolean)))
+      .sort()
+      .reverse()
+      .map(m => ({ month: m, days: 0 }));
+
+function fmtMonthLabel(ym) {
+  const m = String(ym || '').match(/^(\\d{4})-(\\d{2})$/);
+  return m ? `${m[1]}年${Number(m[2])}月` : String(ym || '');
+}
+
+const monthShardCache = {};
+const monthShardPending = {};
+
+let toastTimer = null;
+function showToast(msg, type = 'info', durationMs = 4500) {
+  const el = document.getElementById('toast-banner');
+  if (!el) return;
+  el.textContent = msg;
+  el.className = 'toast-banner show' + (type === 'ok' ? ' t-ok' : (type === 'err' ? ' t-err' : (type === 'warn' ? ' t-warn' : '')));
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { el.classList.remove('show'); }, durationMs);
+}
+
+async function safeReadJson(resp) {
+  const ct = (resp.headers.get('content-type') || '').toLowerCase();
+  const raw = await resp.text().catch(() => '');
+  let json = null;
+  if (raw) {
+    try { json = JSON.parse(raw); } catch {}
+  }
+  return { status: resp.status, ok: resp.ok, ct, raw, json };
+}
+
+async function loadMonthShard(ym) {
+  if (!ym) return null;
+  if (monthShardCache[ym]) return monthShardCache[ym];
+  if (monthShardPending[ym]) return monthShardPending[ym];
+  monthShardPending[ym] = (async () => {
+    const resp = await fetch(`/data/months/${encodeURIComponent(ym)}.json`, {
+      cache: 'no-store',
+      credentials: 'same-origin'
+    });
+    const parsed = await safeReadJson(resp);
+    if (parsed.status === 401) {
+      throw new Error('AUTH_EXPIRED');
+    }
+    if (!parsed.ok || !parsed.json) {
+      throw new Error(`HTTP ${parsed.status}`);
+    }
+    monthShardCache[ym] = parsed.json;
+    return parsed.json;
+  })();
+  try {
+    return await monthShardPending[ym];
+  } finally {
+    delete monthShardPending[ym];
+  }
+}
 
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -895,7 +1036,7 @@ const CLOSED_MAP = {};
 CLOSED_DAYS.forEach(c => { if (c && c.date) CLOSED_MAP[c.date] = c; });
 const DOW_JP_JS = ['日', '月', '火', '水', '木', '金', '土'];
 function dowOfDate(dateStr) {
-  if (!dateStr || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return '';
+  if (!dateStr || !/^\\d{4}-\\d{2}-\\d{2}$/.test(dateStr)) return '';
   const [y, m, d] = dateStr.split('-').map(Number);
   return DOW_JP_JS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()] || '';
 }
@@ -982,7 +1123,10 @@ function dowOfDate(dateStr) {
   document.getElementById('freshness-bar').innerHTML = `
     <div class="fresh-head">
       <span>📡 データ取得・鮮度ステータス（どの日までのデータで予想しているか）</span>
-      <span style="font-size:0.73rem;color:${headStatusColor};">${headStatusText}</span>
+      <span style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <span style="font-size:0.73rem;color:${headStatusColor};">${headStatusText}</span>
+        <button type="button" class="btn btn-primary btn-xs" id="btn-quick-update">🔄 データ更新</button>
+      </span>
     </div>
     <div class="fresh-grid">
       <div class="fresh-item ${todayClosed || yesterdayClosed ? 'closed' : 'ok'}">
@@ -1163,7 +1307,7 @@ function renderExpSection() {
   if (!expTabs.includes(activeExpTab)) activeExpTab = expTabs[0] || 'ALL';
   document.getElementById('exp-tabs').innerHTML = expTabs.map(t => {
     const lbl = t === 'ALL' ? '全対象機種総合（店舗参考）' : SHORT_NAME(t);
-    return `<button class="tab-btn ${t === activeExpTab ? 'active' : ''}" data-exp-t="${esc(t)}">${esc(lbl)}</button>`;
+    return `<button type="button" class="tab-btn ${t === activeExpTab ? 'active' : ''}" data-exp-t="${esc(t)}">${esc(lbl)}</button>`;
   }).join('');
   document.querySelectorAll('[data-exp-t]').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -1236,7 +1380,7 @@ function renderTabs() {
     const info = UA.machines[mName];
     const best = info && info.top_picks && info.top_picks[0] ? `（本命 ${info.top_picks[0].unit_no}番）` : '';
     const icon = MACHINE_CAT(mName) === 'ハナハナ系' ? '🌺 ' : (MACHINE_CAT(mName) === 'ジャグラー系' ? '🤡 ' : '');
-    return `<button class="tab-btn ${mName === activeMachine ? 'active' : ''}" data-m="${esc(mName)}">${icon}${esc(SHORT_NAME(mName))}${best}</button>`;
+    return `<button type="button" class="tab-btn ${mName === activeMachine ? 'active' : ''}" data-m="${esc(mName)}">${icon}${esc(SHORT_NAME(mName))}${best}</button>`;
   }).join('');
   document.querySelectorAll('[data-m]').forEach(btn => {
     btn.addEventListener('click', () => selectMachine(btn.dataset.m));
@@ -1485,6 +1629,7 @@ function buildPrevAllUnitsSection(info) {
     `;
   }).join('');
 
+  const histMachineUrl = `/history.html?machine=${encodeURIComponent(activeMachine)}`;
   return `
     <div class="data-sub-section">
       <div class="data-sub-head">
@@ -1493,6 +1638,7 @@ function buildPrevAllUnitsSection(info) {
           <div style="font-size:0.72rem;color:var(--muted);">予想外の台も含む全${units.length}台の総回転数・差枚・出率・合算・BB・RB・${esc(kLbl)}確率</div>
         </div>
         <div class="sub-tab-row">
+          <a class="sub-tab-btn" href="${histMachineUrl}" style="text-decoration:none;color:#fde68a;border-color:rgba(245,158,11,0.45);">📜 過去1年分を見る↗</a>
           <button type="button" class="sub-tab-btn" id="btn-sort-unit-no">台番順に戻す</button>
           <button type="button" class="sub-tab-btn" id="btn-csv-prev-all">⬇ 前日全台CSV</button>
         </div>
@@ -1521,9 +1667,12 @@ function buildPrevAllUnitsSection(info) {
   `;
 }
 
-function buildDailyMatrixSection(info) {
-  const mx = info.daily_matrix;
-  if (!mx || !mx.dates || !mx.dates.length) return '';
+let activeMatrixData = null;
+
+function renderDailyMatrixTableHtml(mx, periodLabel, sumHeaderLabel) {
+  if (!mx || !mx.dates || !mx.dates.length) {
+    return '<div class="insight-box" style="margin:8px 0 0;">選択した期間のデータはありません（途中導入機種の場合は導入日以降の月を選択してください）。</div>';
+  }
   const dateThs = mx.dates.map((d, i) => `<th>${esc(d.slice(5).replace('-', '/'))}<br><span style="font-weight:500;color:var(--muted);">(${esc((mx.dows || [])[i] || '')})</span></th>`).join('');
   const avgTds = (mx.day_avg || []).map(v => {
     if (v === null || v === undefined) return '<td>-</td>';
@@ -1555,44 +1704,158 @@ function buildDailyMatrixSection(info) {
   }).join('');
 
   return `
-    <div class="data-sub-section">
+    <div style="font-size:0.72rem;color:var(--muted);margin-bottom:6px;">
+      表示中：<b>${esc(periodLabel)}</b>（${mx.dates.length}営業日：${esc(mx.dates[mx.dates.length - 1])} 〜 ${esc(mx.dates[0])} ／ 左ほど最新日・横スクロール対応）
+    </div>
+    <div class="wide-table-wrap">
+      <table class="wide-table">
+        <thead>
+          <tr>
+            <th class="col-sticky">台番</th>
+            <th>${esc(sumHeaderLabel)}</th>
+            <th>平均</th>
+            <th>勝率</th>
+            ${dateThs}
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background:rgba(30,41,59,0.85);">
+            <td class="col-sticky"><b>機種平均</b></td>
+            <td>-</td><td>-</td><td>-</td>
+            ${avgTds}
+          </tr>
+          <tr style="background:rgba(30,41,59,0.65);">
+            <td class="col-sticky" style="color:var(--muted);">プラス台数</td>
+            <td>-</td><td>-</td><td>-</td>
+            ${posTds}
+          </tr>
+          ${bodyRows}
+        </tbody>
+      </table>
+    </div>
+  `;
+}
+
+function buildDailyMatrixSection(info) {
+  const mx = info.daily_matrix;
+  if (!mx || !mx.dates || !mx.dates.length) return '';
+  activeMatrixData = mx;
+
+  const totalEraDays = AVAILABLE_MONTHS.reduce((acc, m) => acc + Number(m.days || 0), 0);
+  const monthOpts = [
+    `<option value="recent35" ${matrixPeriod === 'recent35' ? 'selected' : ''}>直近${mx.dates.length}営業日（初期表示）</option>`,
+    ...AVAILABLE_MONTHS.map(m =>
+      `<option value="${esc(m.month)}" ${matrixPeriod === m.month ? 'selected' : ''}>${esc(fmtMonthLabel(m.month))}${m.days ? `（${m.days}日）` : ''}</option>`
+    ),
+    `<option value="all" ${matrixPeriod === 'all' ? 'selected' : ''}>全期間まとめ（${esc(ERA_SHORT)}〜${totalEraDays ? '最大' + totalEraDays + '日' : '1年分'}）</option>`
+  ].join('');
+
+  return `
+    <div class="data-sub-section" id="daily-matrix-section">
       <div class="data-sub-head">
         <div>
-          <div class="label" style="margin:0;">📊 日ごと × 台番号ごと 差枚マトリクス（直近${mx.dates.length}営業日・左ほど最新日）</div>
-          <div style="font-size:0.72rem;color:var(--muted);">金＝+1,500枚以上 ／ 緑＝プラス ／ 薄赤＝マイナス ／ 濃赤＝-1,500枚以下（横スクロール対応）</div>
+          <div class="label" style="margin:0;">📊 日ごと × 台番号ごと 差枚マトリクス（月別／1年分切替対応）</div>
+          <div style="font-size:0.72rem;color:var(--muted);">金＝+1,500枚以上 ／ 緑＝プラス ／ 薄赤＝マイナス ／ 濃赤＝-1,500枚以下</div>
         </div>
         <div class="sub-tab-row">
+          <select class="period-sel" id="matrix-period-sel" aria-label="差枚マトリクスの表示期間">${monthOpts}</select>
           <button type="button" class="sub-tab-btn" id="btn-csv-matrix">⬇ マトリクスCSV</button>
         </div>
       </div>
-      <div class="wide-table-wrap">
-        <table class="wide-table">
-          <thead>
-            <tr>
-              <th class="col-sticky">台番</th>
-              <th>${esc(ERA_SHORT)}〜累計</th>
-              <th>平均</th>
-              <th>勝率</th>
-              ${dateThs}
-            </tr>
-          </thead>
-          <tbody>
-            <tr style="background:rgba(30,41,59,0.85);">
-              <td class="col-sticky"><b>機種平均</b></td>
-              <td>-</td><td>-</td><td>-</td>
-              ${avgTds}
-            </tr>
-            <tr style="background:rgba(30,41,59,0.65);">
-              <td class="col-sticky" style="color:var(--muted);">プラス台数</td>
-              <td>-</td><td>-</td><td>-</td>
-              ${posTds}
-            </tr>
-            ${bodyRows}
-          </tbody>
-        </table>
+      <div id="daily-matrix-body">
+        ${renderDailyMatrixTableHtml(mx, `直近${mx.dates.length}営業日`, `${ERA_SHORT}〜累計`)}
       </div>
     </div>
   `;
+}
+
+function mergeMatrices(matrixList) {
+  const dates = [];
+  const dows = [];
+  const day_avg = [];
+  const day_pos = [];
+  const unitSet = new Set();
+  const cellMap = {};
+
+  matrixList.forEach(mx => {
+    if (!mx || !Array.isArray(mx.dates)) return;
+    mx.dates.forEach((d, idx) => {
+      if (dates.includes(d)) return;
+      dates.push(d);
+      dows.push((mx.dows || [])[idx] || dowOfDate(d));
+      day_avg.push((mx.day_avg || [])[idx] ?? null);
+      day_pos.push((mx.day_pos || [])[idx] || '-');
+    });
+    (mx.rows || []).forEach(r => {
+      unitSet.add(Number(r.unit_no));
+      (mx.dates || []).forEach((d, idx) => {
+        const v = (r.diffs || [])[idx];
+        if (v !== null && v !== undefined) {
+          cellMap[`${r.unit_no}|${d}`] = Number(v);
+        }
+      });
+    });
+  });
+
+  const orderIdx = dates.map((d, i) => ({ d, i })).sort((a, b) => b.d.localeCompare(a.d));
+  const sortedDates = orderIdx.map(x => dates[x.i]);
+  const sortedDows = orderIdx.map(x => dows[x.i]);
+  const sortedAvg = orderIdx.map(x => day_avg[x.i]);
+  const sortedPos = orderIdx.map(x => day_pos[x.i]);
+
+  const sortedUnits = Array.from(unitSet).sort((a, b) => a - b);
+  const rows = sortedUnits.map(u => {
+    const diffs = sortedDates.map(d => {
+      const k = `${u}|${d}`;
+      return Object.prototype.hasOwnProperty.call(cellMap, k) ? cellMap[k] : null;
+    });
+    const present = diffs.filter(v => v !== null);
+    const sum_all = present.reduce((a, b) => a + b, 0);
+    const avg_all = present.length ? Math.round(sum_all / present.length) : 0;
+    const pos_rate = present.length ? Math.round((present.filter(v => v > 0).length / present.length) * 1000) / 10 : 0;
+    return { unit_no: u, sum_all, avg_all, pos_rate, diffs };
+  });
+  return { dates: sortedDates, dows: sortedDows, day_avg: sortedAvg, day_pos: sortedPos, rows };
+}
+
+async function applyMatrixPeriod(info, period) {
+  const bodyEl = document.getElementById('daily-matrix-body');
+  if (!bodyEl || !info) return;
+  const targetMachine = activeMachine;
+  if (period === 'recent35') {
+    activeMatrixData = info.daily_matrix;
+    bodyEl.innerHTML = renderDailyMatrixTableHtml(info.daily_matrix, `直近${(info.daily_matrix?.dates || []).length}営業日`, `${ERA_SHORT}〜累計`);
+    return;
+  }
+  bodyEl.innerHTML = `<div class="cloud-status st-loading" style="margin-top:6px;">⏳ ${period === 'all' ? '全期間（全月分）' : esc(fmtMonthLabel(period))}の差枚マトリクスを読み込み中…</div>`;
+  try {
+    if (period === 'all') {
+      const shards = await Promise.all(AVAILABLE_MONTHS.map(m => loadMonthShard(m.month).catch(() => null)));
+      if (activeMachine !== targetMachine || matrixPeriod !== period) return;
+      const list = shards.map(s => s && s.machines && s.machines[targetMachine] && s.machines[targetMachine].matrix).filter(Boolean);
+      const merged = mergeMatrices(list);
+      activeMatrixData = merged;
+      bodyEl.innerHTML = renderDailyMatrixTableHtml(merged, `全期間（${ERA_SHORT}〜）`, '全期間累計');
+      showToast(`✅ ${SHORT_NAME(targetMachine)} 全期間（${merged.dates.length}営業日）を表示しました`, 'ok', 2800);
+    } else {
+      const shard = await loadMonthShard(period);
+      if (activeMachine !== targetMachine || matrixPeriod !== period) return;
+      const mObj = shard && shard.machines && shard.machines[targetMachine];
+      const mx = mObj ? mObj.matrix : null;
+      activeMatrixData = mx;
+      bodyEl.innerHTML = renderDailyMatrixTableHtml(mx, fmtMonthLabel(period), `${period.slice(5)}月累計`);
+    }
+  } catch (err) {
+    if (activeMachine !== targetMachine) return;
+    if (err && err.message === 'AUTH_EXPIRED') {
+      bodyEl.innerHTML = `<div class="cloud-status st-err">🔒 ログインの有効期限が切れました。<button type="button" class="btn btn-primary btn-xs" style="margin-left:8px;" onclick="location.reload()">再読み込みしてログイン</button></div>`;
+      showToast('🔒 ログイン有効期限切れ：再読み込みしてください', 'err');
+    } else {
+      bodyEl.innerHTML = `<div class="cloud-status st-err">⚠ 月別データの読み込みに失敗しました（${esc(err?.message || '通信エラー')}）。<button type="button" class="btn btn-xs" style="margin-left:8px;" id="btn-retry-matrix">再試行</button></div>`;
+      const retryBtn = document.getElementById('btn-retry-matrix');
+      if (retryBtn) retryBtn.addEventListener('click', () => applyMatrixPeriod(info, period));
+    }
+  }
 }
 
 function downloadCsvText(filename, rows) {
@@ -1605,7 +1868,8 @@ function downloadCsvText(filename, rows) {
   document.body.appendChild(a);
   a.click();
   a.remove();
-  URL.revokeObjectURL(url);
+  setTimeout(() => URL.revokeObjectURL(url), 1500);
+  showToast(`⬇ CSVをダウンロードしました（${filename}）`, 'ok', 3000);
 }
 
 function bindAllUnitsAndMatrixEvents(info) {
@@ -1628,6 +1892,16 @@ function bindAllUnitsAndMatrixEvents(info) {
       renderActiveMachine();
     });
   }
+  const mxSel = document.getElementById('matrix-period-sel');
+  if (mxSel) {
+    mxSel.addEventListener('change', () => {
+      matrixPeriod = mxSel.value;
+      applyMatrixPeriod(info, matrixPeriod);
+    });
+    if (matrixPeriod !== 'recent35') {
+      applyMatrixPeriod(info, matrixPeriod);
+    }
+  }
   const csvPrevBtn = document.getElementById('btn-csv-prev-all');
   if (csvPrevBtn) {
     csvPrevBtn.addEventListener('click', () => {
@@ -1648,14 +1922,19 @@ function bindAllUnitsAndMatrixEvents(info) {
     });
   }
   const csvMxBtn = document.getElementById('btn-csv-matrix');
-  if (csvMxBtn && info.daily_matrix) {
+  if (csvMxBtn) {
     csvMxBtn.addEventListener('click', () => {
-      const mx = info.daily_matrix;
-      const rows = [['台番', `${ERA_SHORT}〜累計`, `${ERA_SHORT}〜平均`, '勝率(%)', ...mx.dates]];
+      const mx = activeMatrixData || info.daily_matrix;
+      if (!mx || !mx.dates || !mx.dates.length) {
+        showToast('⚠ 出力できるマトリクスデータがありません', 'warn');
+        return;
+      }
+      const pTag = matrixPeriod === 'recent35' ? 'recent35' : matrixPeriod;
+      const rows = [['台番', '期間累計', '期間平均', '勝率(%)', ...mx.dates]];
       (mx.rows || []).forEach(r => {
         rows.push([r.unit_no, r.sum_all, r.avg_all, r.pos_rate, ...(r.diffs || []).map(v => v ?? '')]);
       });
-      downloadCsvText(`maruhan_keyaki_matrix_${SHORT_NAME(activeMachine)}_${info.latest_unit_date || 'latest'}.csv`, rows);
+      downloadCsvText(`maruhan_keyaki_matrix_${SHORT_NAME(activeMachine)}_${pTag}.csv`, rows);
     });
   }
 }
@@ -1745,13 +2024,28 @@ function renderLearning() {
       </table>
     </div>
   ` : '';
+
+  const allMachineEvals = (UA.all_evaluations || []).filter(e => e.machine_name === activeMachine);
+  const evalSource = allMachineEvals.length ? allMachineEvals : (l.recent_evaluations || []);
+  const evalMonths = Array.from(new Set(evalSource.map(e => String(e.date || '').slice(0, 7)).filter(Boolean))).sort().reverse();
+  const filteredEvals = evalPeriod === 'recent20'
+    ? evalSource.slice(0, 20)
+    : (evalPeriod === 'all' ? evalSource : evalSource.filter(e => String(e.date || '').startsWith(evalPeriod + '-')));
+
+  const evalSelOpts = [
+    `<option value="recent20" ${evalPeriod === 'recent20' ? 'selected' : ''}>直近20日</option>`,
+    `<option value="all" ${evalPeriod === 'all' ? 'selected' : ''}>全期間（${evalSource.length}日）</option>`,
+    ...evalMonths.map(ym => `<option value="${esc(ym)}" ${evalPeriod === ym ? 'selected' : ''}>${esc(fmtMonthLabel(ym))}</option>`)
+  ].join('');
+
   const evalK = l.eval_top_k || ((info.unit_count || 0) <= 4 ? 1 : 3);
   const evalKLabel = evalK === 1 ? '本命(TOP1)' : `TOP${evalK}`;
-  const evalRows = (l.recent_evaluations || []).map(ev => {
+  const evalRows = filteredEvals.map(ev => {
     const evDenom = ev.eval_top_k || (ev.top3_units || []).length || evalK;
+    const histUrl = `/history.html?date=${encodeURIComponent(ev.date)}&machine=${encodeURIComponent(activeMachine)}`;
     return `
     <tr>
-      <td>${esc(ev.date.slice(5).replace('-','/'))}(${esc(ev.dow)})</td>
+      <td style="white-space:nowrap;"><a class="inline-link" href="${histUrl}">${esc(ev.date.slice(2).replace(/-/g,'/'))}(${esc(ev.dow)})</a></td>
       <td>${(ev.top3_units || []).map(n => n + '番').join(', ')}</td>
       <td class="${ev.top3_avg_diff > 0 ? 'pos' : 'neg-red'}">${fmtSigned(ev.top3_avg_diff)}</td>
       <td class="${ev.machine_avg_diff > 0 ? 'pos' : 'neg'}">${fmtSigned(ev.machine_avg_diff)}</td>
@@ -1760,7 +2054,16 @@ function renderLearning() {
     </tr>
   `;
   }).join('');
-  el.innerHTML = `<div class="insight-box"><b>【${esc(activeMachine)} ${esc(ERA_SHORT)}〜学習レポート】</b><br>${esc(l.learned_insight)}</div>${auditHtml}<div class="label" style="margin-bottom:8px;">現在の学習済み重み（REG重視・凹み上限22%・バイアス抑制）</div>${wBars}${streakTableHtml}<div class="label" style="margin:14px 0 8px;">日別 答え合わせ検証ログ（詳細は上部の「過去予想＆検証」へ）</div><div class="table-wrap" style="max-height:220px;"><table><thead><tr><th>日付</th><th>予想${evalKLabel}台番</th><th>${evalKLabel}平均</th><th>機種平均</th><th>エッジ</th><th>勝/高設定</th></tr></thead><tbody>${evalRows || '<tr><td colspan="6" style="color:var(--muted);">検証データ蓄積中（3日以上の台番データで表示）</td></tr>'}</tbody></table></div>`;
+
+  el.innerHTML = `<div class="insight-box"><b>【${esc(activeMachine)} ${esc(ERA_SHORT)}〜学習レポート】</b><br>${esc(l.learned_insight)}</div>${auditHtml}<div class="label" style="margin-bottom:8px;">現在の学習済み重み（REG重視・凹み上限22%・バイアス抑制）</div>${wBars}${streakTableHtml}<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;margin:14px 0 8px;"><div class="label" style="margin:0;">日別 答え合わせ検証ログ（日付タップで詳細へ）</div><select class="period-sel" id="eval-period-sel" aria-label="検証ログの期間">${evalSelOpts}</select></div><div class="table-wrap" style="max-height:280px;"><table><thead><tr><th>日付</th><th>予想${evalKLabel}台番</th><th>${evalKLabel}平均</th><th>機種平均</th><th>エッジ</th><th>勝/高設定</th></tr></thead><tbody>${evalRows || '<tr><td colspan="6" style="color:var(--muted);">該当期間の検証データはありません</td></tr>'}</tbody></table></div>`;
+
+  const evalSel = document.getElementById('eval-period-sel');
+  if (evalSel) {
+    evalSel.addEventListener('change', () => {
+      evalPeriod = evalSel.value;
+      renderLearning();
+    });
+  }
 }
 
 // 6. Per-machine X & LINE Signal Correlation Table + Feed Tabs
@@ -1800,8 +2103,8 @@ function renderFeed() {
   const xCount = ((DATA.x_summary && DATA.x_summary.latest_posts) || []).length;
   const lCount = (DE.latest_line_messages || []).length;
   document.getElementById('feed-tabs').innerHTML = `
-    <button class="tab-btn ${activeFeedTab === 'X' ? 'active' : ''}" data-feed="X">𝕏 参考X最新（${xCount}件）</button>
-    <button class="tab-btn ${activeFeedTab === 'LINE' ? 'active' : ''}" data-feed="LINE">💬 公式LINE最新（${lCount}件）</button>
+    <button type="button" class="tab-btn ${activeFeedTab === 'X' ? 'active' : ''}" data-feed="X">𝕏 参考X最新（${xCount}件）</button>
+    <button type="button" class="tab-btn ${activeFeedTab === 'LINE' ? 'active' : ''}" data-feed="LINE">💬 公式LINE最新（${lCount}件）</button>
   `;
   document.querySelectorAll('[data-feed]').forEach(btn => {
     btn.addEventListener('click', () => { activeFeedTab = btn.dataset.feed; renderFeed(); });
@@ -1855,11 +2158,11 @@ function renderFeed() {
   }
 }
 
-(function renderHistoryTable() {
+const ALL_HALL_MERGED = (() => {
   const existingDates = new Set((DATA.recent_daily || []).map(d => d.date));
   const minDate = (DATA.recent_daily || []).length
     ? DATA.recent_daily[DATA.recent_daily.length - 1].date
-    : (DATA.era_start_date || '2026-09-01');
+    : (DATA.era_start_date || '2025-12-01');
   const merged = (DATA.recent_daily || []).map(d => ({ ...d, _closed: false }));
   CLOSED_DAYS.forEach(c => {
     if (!c || !c.date || existingDates.has(c.date)) return;
@@ -1873,8 +2176,50 @@ function renderFeed() {
     }
   });
   merged.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  return merged;
+})();
 
-  document.getElementById('history-tbody').innerHTML = merged.map(d => {
+const HALL_MONTHS = Array.from(new Set(ALL_HALL_MERGED.map(d => String(d.date || '').slice(0, 7)).filter(Boolean))).sort().reverse();
+
+function renderHistoryTable() {
+  const sel = document.getElementById('hall-period-sel');
+  if (sel && !sel.dataset.init) {
+    sel.innerHTML = [
+      `<option value="recent30">直近30日</option>`,
+      `<option value="all">全期間（全${ALL_HALL_MERGED.length}日）</option>`,
+      ...HALL_MONTHS.map(ym => {
+        const cnt = ALL_HALL_MERGED.filter(d => String(d.date || '').startsWith(ym + '-')).length;
+        return `<option value="${esc(ym)}">${esc(fmtMonthLabel(ym))}（${cnt}日）</option>`;
+      })
+    ].join('');
+    sel.value = hallPeriod;
+    sel.dataset.init = '1';
+    sel.addEventListener('change', () => {
+      hallPeriod = sel.value;
+      renderHistoryTable();
+    });
+  }
+  const focusBtn = document.getElementById('btn-hall-focus-only');
+  if (focusBtn && !focusBtn.dataset.init) {
+    focusBtn.dataset.init = '1';
+    focusBtn.addEventListener('click', () => {
+      hallFocusOnly = !hallFocusOnly;
+      focusBtn.classList.toggle('active', hallFocusOnly);
+      renderHistoryTable();
+    });
+  }
+
+  let list = hallPeriod === 'recent30'
+    ? ALL_HALL_MERGED.slice(0, 30)
+    : (hallPeriod === 'all' ? ALL_HALL_MERGED : ALL_HALL_MERGED.filter(d => String(d.date || '').startsWith(hallPeriod + '-')));
+  if (hallFocusOnly) {
+    list = list.filter(d => d.has_focus_hit);
+  }
+
+  const badge = document.getElementById('hall-count-badge');
+  if (badge) badge.textContent = `表示 ${list.length} / 全${ALL_HALL_MERGED.length}日`;
+
+  document.getElementById('history-tbody').innerHTML = list.length ? list.map(d => {
     if (d._closed) {
       return `
         <tr class="closed-row">
@@ -1895,9 +2240,10 @@ function renderFeed() {
         <td>${d.report_url ? `<a class="inline-link" href="${esc(d.report_url)}" target="_blank" rel="noopener">開く↗</a>` : '-'}</td>
       </tr>
     `;
-  }).join('');
-})();
+  }).join('') : '<tr><td colspan="6" style="color:var(--muted);text-align:center;padding:14px;">該当条件のホール実績はありません</td></tr>';
+}
 
+renderHistoryTable();
 renderVerdictCards();
 renderCalendar7d();
 renderExpSection();
@@ -1909,10 +2255,11 @@ renderFeed();
 
 // 7. Smartphone Cloud Update & LINE/X Submit Controls (active on HTTPS/Cloudflare Pages)
 (function initCloudControls() {
-  const isLocal = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
+  const isLocal = location.hostname === '127.0.0.1' || location.hostname === 'localhost' || location.protocol === 'file:';
   const drawer = document.getElementById('cloud-drawer');
   const statusBox = document.getElementById('cloud-status-box');
   const badge = document.getElementById('cloud-summary-badge');
+  const btnQuickUpdate = document.getElementById('btn-quick-update');
   const btnUpdate = document.getElementById('btn-cloud-update');
   const btnStatus = document.getElementById('btn-cloud-status');
   const btnLine = document.getElementById('btn-line-submit');
@@ -1924,68 +2271,203 @@ renderFeed();
   const closedDateInput = document.getElementById('closed-date-input');
   const closedReasonInput = document.getElementById('closed-reason-input');
 
-  if (!isLocal && btnLogout) btnLogout.style.display = 'inline-flex';
-  const localBanner = document.getElementById('local-alert-banner');
-  if (isLocal && localBanner) localBanner.style.display = 'flex';
-  if (isLocal && statusBox) {
-    statusBox.textContent = 'ローカル表示中。クラウド更新ボタンは公開URL（Cloudflare Pages）側で動作します。';
-  }
-
-  let pollTimer = null;
-
-  async function fetchStatus(autoReloadOnDone = false) {
-    if (isLocal) return;
-    try {
-      const r = await fetch('/api/update-status', { cache: 'no-store' });
-      const d = await r.json();
-      if (!d.configured) {
-        statusBox.textContent = 'GitHub Actions連携の設定待ちです（設定完了後、ここからワンタップ更新できます）。';
-        return;
-      }
-      const latest = (d.runs || [])[0];
-      if (!latest) {
-        statusBox.textContent = 'まだクラウド実行履歴がありません。「今すぐ最新データへ更新」を押すと開始します。';
-        return;
-      }
-      const ts = latest.updated_at ? new Date(latest.updated_at).toLocaleString('ja-JP') : '';
-      if (latest.status === 'queued' || latest.status === 'in_progress') {
-        badge.textContent = '⏳ クラウド更新中...';
-        statusBox.textContent = `⏳ クラウド更新を実行中です（状態: ${latest.status} / ${ts}）… 完了後に自動で再読み込みします。`;
-      } else if (latest.status === 'completed') {
-        badge.textContent = latest.conclusion === 'success' ? '✅ 最新反映済 ▾' : '⚠ 要確認 ▾';
-        statusBox.textContent = `直近クラウド実行: ${latest.conclusion === 'success' ? '✅ 成功' : '⚠ ' + latest.conclusion}（${ts}）`;
-        if (autoReloadOnDone && latest.conclusion === 'success') {
-          if (pollTimer) clearInterval(pollTimer);
-          statusBox.textContent = '✅ 更新が完了しました！最新画面を再読み込みします…';
-          setTimeout(() => location.reload(), 1800);
-        }
-      }
-    } catch (e) {
-      statusBox.textContent = '状況確認エラー: ' + e.message;
+  function setCloudStatus(text, state = 'idle', showReloadBtn = false) {
+    if (!statusBox) return;
+    statusBox.className = 'cloud-status' + (state === 'loading' ? ' st-loading' : (state === 'ok' ? ' st-ok' : (state === 'warn' ? ' st-warn' : (state === 'err' ? ' st-err' : ''))));
+    if (showReloadBtn) {
+      statusBox.innerHTML = `${esc(text)} <button type="button" class="btn btn-primary btn-xs" style="margin-left:6px;" onclick="location.reload()">再読み込み</button>`;
+    } else {
+      statusBox.textContent = text;
     }
   }
 
-  async function triggerCloud(mode) {
+  if (!isLocal && btnLogout) btnLogout.style.display = 'inline-flex';
+  const localBanner = document.getElementById('local-alert-banner');
+  if (isLocal && localBanner) localBanner.style.display = 'flex';
+  if (isLocal) {
+    setCloudStatus('ローカル表示中。クラウド更新ボタンは公開URL（Cloudflare Pages）側で動作します。', 'warn');
+  }
+
+  let pollTimer = null;
+  let pollStartedAt = 0;
+  let trackedPrevRunId = null;
+
+  function stopPolling() {
+    if (pollTimer) {
+      clearInterval(pollTimer);
+      pollTimer = null;
+    }
+  }
+
+  function startPolling(prevRunId = null) {
+    stopPolling();
+    pollStartedAt = Date.now();
+    trackedPrevRunId = prevRunId;
+    let ticks = 0;
+    pollTimer = setInterval(() => {
+      ticks += 1;
+      fetchStatus(true, false);
+      if (ticks >= 32) {
+        stopPolling();
+        setCloudStatus('⏳ 更新処理に時間がかかっています。「📡 更新状況を確認」または画面再読み込みで最新状態を確認してください。', 'warn', true);
+      }
+    }, 8000);
+  }
+
+  async function fetchStatus(autoReloadOnDone = false, manualTap = false) {
     if (isLocal) {
-      statusBox.textContent = 'ローカルプレビューではクラウドAPIは実行されません。Cloudflare PagesのURLからご利用ください。';
+      if (manualTap) {
+        setCloudStatus('ローカルプレビューではクラウドAPIは実行されません。Cloudflare Pages公開URLからご利用ください。', 'warn');
+        showToast('⚠ ローカル表示中はクラウドAPIを利用できません', 'warn');
+      }
+      return;
+    }
+    if (manualTap) {
+      setCloudStatus('📡 クラウド実行状況を確認中…', 'loading');
+      if (btnStatus) { btnStatus.disabled = true; btnStatus.textContent = '⏳ 確認中…'; }
+    }
+    try {
+      const r = await fetch('/api/update-status', { cache: 'no-store', credentials: 'same-origin' });
+      const parsed = await safeReadJson(r);
+
+      if (parsed.status === 401) {
+        stopPolling();
+        if (badge) badge.textContent = '🔒 要再ログイン ▾';
+        setCloudStatus('🔒 ログインの有効期限が切れました。ページを再読み込みしてパスコードを再入力してください。', 'err', true);
+        if (manualTap) showToast('🔒 ログイン期限切れ：再読み込みしてください', 'err');
+        return;
+      }
+      if (!parsed.json) {
+        stopPolling();
+        const msg = `⚠ 状況取得エラー (HTTP ${parsed.status})：Cloudflare Pages Functions が応答していません（Functions配置・デプロイ設定を確認してください）。`;
+        setCloudStatus(msg, 'err');
+        if (manualTap) showToast(`⚠ 状況取得エラー (HTTP ${parsed.status})`, 'err');
+        return;
+      }
+      const d = parsed.json;
+      if (d.configured === false) {
+        stopPolling();
+        if (badge) badge.textContent = '⚙ 環境変数未設定 ▾';
+        const msg = '⚠ ' + (d.message || 'Cloudflare Pages の環境変数 GITHUB_TOKEN が未設定です。');
+        setCloudStatus(msg, 'warn');
+        if (manualTap) showToast('⚠ Cloudflare Pages の環境変数 GITHUB_TOKEN が未設定です', 'warn', 6000);
+        return;
+      }
+      if (!parsed.ok || d.ok === false) {
+        stopPolling();
+        if (badge) badge.textContent = '⚠ APIエラー ▾';
+        const msg = `⚠ ${d.message || `状況取得エラー (HTTP ${d.status || parsed.status})`}`;
+        setCloudStatus(msg, 'err');
+        if (manualTap) showToast(msg, 'err', 6000);
+        return;
+      }
+
+      const latest = (d.runs || [])[0];
+      if (!latest) {
+        setCloudStatus('まだクラウド実行履歴がありません。「🔄 今すぐ最新データへ更新」を押すと開始します。', 'idle');
+        if (manualTap) showToast('ℹ️ まだ実行履歴がありません', 'info');
+        return;
+      }
+
+      const ts = latest.updated_at ? new Date(latest.updated_at).toLocaleString('ja-JP') : '';
+      const elapsedSec = pollStartedAt ? Math.max(1, Math.round((Date.now() - pollStartedAt) / 1000)) : 0;
+      const isNewRun = !autoReloadOnDone
+        || (trackedPrevRunId !== null && latest.id !== trackedPrevRunId)
+        || (pollStartedAt > 0 && Date.parse(latest.created_at || '') >= pollStartedAt - 15000);
+
+      if (latest.status === 'queued' || latest.status === 'in_progress') {
+        if (badge) badge.textContent = '⏳ クラウド更新中...';
+        const elTxt = elapsedSec > 0 ? `・経過${elapsedSec}秒` : '';
+        setCloudStatus(`⏳ クラウド更新を実行中です（状態: ${latest.status}${elTxt} / ${ts}）… 完了後に自動で再読み込みします。`, 'loading');
+        if (manualTap) showToast('⏳ クラウド更新を実行中です', 'info');
+      } else if (latest.status === 'completed') {
+        if (autoReloadOnDone && !isNewRun) {
+          setCloudStatus(`🚀 GitHub Actions の起動を待機中（経過${elapsedSec}秒）… まもなく実行が始まります。`, 'loading');
+          return;
+        }
+        if (badge) badge.textContent = latest.conclusion === 'success' ? '✅ 最新反映済 ▾' : '⚠ 要確認 ▾';
+        if (autoReloadOnDone && latest.conclusion === 'success') {
+          stopPolling();
+          setCloudStatus('✅ 更新が完了しました！Cloudflare Pages反映のため最新画面を再読み込みします…', 'ok', true);
+          showToast('✅ 更新完了！最新画面を再読み込みします', 'ok', 5000);
+          setTimeout(() => location.reload(), 4000);
+        } else if (autoReloadOnDone && latest.conclusion && latest.conclusion !== 'success') {
+          stopPolling();
+          const failMsg = `⚠ クラウド更新が失敗しました（結果: ${latest.conclusion} / ${ts}）。GitHub Actionsログをご確認ください。`;
+          setCloudStatus(failMsg, 'err');
+          showToast(`⚠ クラウド更新失敗 (${latest.conclusion})`, 'err', 6000);
+        } else {
+          const okFlag = latest.conclusion === 'success';
+          setCloudStatus(`直近クラウド実行: ${okFlag ? '✅ 成功' : '⚠ ' + latest.conclusion}（${ts}）`, okFlag ? 'ok' : 'warn');
+          if (manualTap) showToast(okFlag ? `✅ 直近実行は成功済み（${ts}）` : `⚠ 直近実行: ${latest.conclusion}`, okFlag ? 'ok' : 'warn');
+        }
+      }
+    } catch (e) {
+      const msg = '⚠ 状況確認の通信エラー: ' + (e?.message || String(e));
+      setCloudStatus(msg, 'err');
+      if (manualTap) showToast(msg, 'err');
+    } finally {
+      if (manualTap && btnStatus) {
+        btnStatus.disabled = false;
+        btnStatus.textContent = '📡 更新状況を確認';
+      }
+    }
+  }
+
+  const origLabels = {
+    update: btnUpdate ? btnUpdate.textContent : '🔄 今すぐ最新データへ更新',
+    line_and_update: btnLine ? btnLine.textContent : '💬 公式LINEを反映して更新',
+    x_and_update: btnX ? btnX.textContent : '𝕏 参考Xを反映して更新',
+    closed_day_only: btnClosed ? btnClosed.textContent : '🛌 店休日を登録'
+  };
+  const btnByMode = {
+    update: btnUpdate,
+    line_and_update: btnLine,
+    x_and_update: btnX,
+    closed_day_only: btnClosed
+  };
+
+  function setButtonsBusy(busy, activeMode = '') {
+    [btnUpdate, btnLine, btnX, btnClosed, btnQuickUpdate].forEach(b => { if (b) b.disabled = busy; });
+    if (busy && btnByMode[activeMode]) {
+      btnByMode[activeMode].textContent = '⏳ 送信中…';
+    } else {
+      Object.keys(btnByMode).forEach(m => {
+        if (btnByMode[m]) btnByMode[m].textContent = origLabels[m];
+      });
+    }
+    if (btnQuickUpdate) btnQuickUpdate.textContent = busy ? '⏳ 更新中…' : '🔄 データ更新';
+  }
+
+  async function triggerCloud(mode) {
+    if (drawer && !drawer.open) drawer.open = true;
+    if (isLocal) {
+      setCloudStatus('⚠ ローカルプレビューではクラウドAPIは実行されません。Cloudflare Pagesの公開URLからご利用ください。', 'warn');
+      showToast('⚠ ローカル表示中は更新できません（公開URLで実行してください）', 'warn', 5000);
       return;
     }
     const lineText = mode === 'line_and_update' ? (lineInput.value || '').trim() : '';
     const xText = mode === 'x_and_update' ? (xInput.value || '').trim() : '';
     let closedDaysPayload = '';
     if (mode === 'line_and_update' && !lineText) {
-      statusBox.textContent = '⚠ 反映したい公式LINEの文面を入力してください。';
+      setCloudStatus('⚠ 反映したい公式LINEの文面を入力してください。', 'warn');
+      showToast('⚠ 公式LINEの文面を入力してください', 'warn');
+      if (lineInput) lineInput.focus();
       return;
     }
     if (mode === 'x_and_update' && !xText) {
-      statusBox.textContent = '⚠ 反映したい参考X（@bugten_maruhan / @nasp_kyk）の投稿文面を入力してください。';
+      setCloudStatus('⚠ 反映したい参考X（@bugten_maruhan / @nasp_kyk）の投稿文面を入力してください。', 'warn');
+      showToast('⚠ 参考Xの投稿文面を入力してください', 'warn');
+      if (xInput) xInput.focus();
       return;
     }
     if (mode === 'closed_day_only') {
       const cDate = closedDateInput ? (closedDateInput.value || '').trim() : '';
       const cReason = closedReasonInput ? (closedReasonInput.value || '').trim() : '';
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(cDate)) {
-        statusBox.textContent = '⚠ 登録する店休日の日付を選択してください。';
+      if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(cDate)) {
+        setCloudStatus('⚠ 登録する店休日の日付を選択してください。', 'warn');
+        showToast('⚠ 店休日の日付を選択してください', 'warn');
+        if (closedDateInput) closedDateInput.focus();
         return;
       }
       closedDaysPayload = JSON.stringify({
@@ -1993,56 +2475,86 @@ renderFeed();
         items: [{ date: cDate, reason: cReason ? `手動登録（${cReason}）` : '手動登録', source: 'manual' }]
       });
     }
-    btnUpdate.disabled = true;
-    btnLine.disabled = true;
-    if (btnX) btnX.disabled = true;
-    if (btnClosed) btnClosed.disabled = true;
-    statusBox.textContent = '📡 クラウド更新をリクエスト中…';
+
+    setButtonsBusy(true, mode);
+    setCloudStatus('📡 クラウド更新をリクエスト中…（応答をお待ちください）', 'loading');
+    showToast('📡 クラウド更新をリクエスト中…', 'info', 3000);
+    if (statusBox) statusBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
     try {
       const r = await fetch('/api/trigger-update', {
         method: 'POST',
+        credentials: 'same-origin',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ mode, line_text: lineText, x_text: xText, closed_days: closedDaysPayload })
       });
-      const d = await r.json();
-      statusBox.textContent = (d.ok ? '🚀 ' : '⚠ ') + (d.message || '応答エラー');
-      if (d.ok) {
-        if (mode === 'line_and_update') lineInput.value = '';
+      const parsed = await safeReadJson(r);
+
+      if (parsed.status === 401) {
+        if (badge) badge.textContent = '🔒 要再ログイン ▾';
+        setCloudStatus('🔒 ログインの有効期限が切れました。ページを再読み込みしてパスコードを再入力してください。', 'err', true);
+        showToast('🔒 ログイン期限切れ：ページを再読み込みしてください', 'err', 6000);
+        return;
+      }
+      if (!parsed.json) {
+        const msg = `⚠ サーバー応答エラー (HTTP ${parsed.status})：/api/trigger-update が JSON を返しませんでした（Cloudflare Pages Functions のデプロイ状態を確認してください）。`;
+        setCloudStatus(msg, 'err');
+        showToast(`⚠ 更新APIエラー (HTTP ${parsed.status})`, 'err', 6000);
+        return;
+      }
+
+      const d = parsed.json;
+      if (parsed.ok && d.ok) {
+        setCloudStatus('🚀 ' + (d.message || 'クラウド更新を開始しました（約60〜120秒後に反映されます）。'), 'loading');
+        showToast('🚀 クラウド更新を開始しました！（約60〜120秒後に自動反映）', 'ok', 5000);
+        if (mode === 'line_and_update' && lineInput) lineInput.value = '';
         if (mode === 'x_and_update' && xInput) xInput.value = '';
         if (mode === 'closed_day_only') {
           if (closedDateInput) closedDateInput.value = '';
           if (closedReasonInput) closedReasonInput.value = '';
         }
-        badge.textContent = '⏳ クラウド更新中...';
-        if (pollTimer) clearInterval(pollTimer);
-        let ticks = 0;
-        pollTimer = setInterval(() => {
-          ticks += 1;
-          fetchStatus(ticks >= 2);
-          if (ticks > 20) clearInterval(pollTimer);
-        }, 8000);
+        if (badge) badge.textContent = '⏳ クラウド更新中...';
+        startPolling(typeof d.prev_run_id === 'number' ? d.prev_run_id : null);
+      } else if (parsed.status === 429 && d.already_running) {
+        setCloudStatus('⏳ ' + (d.message || '現在クラウド更新を実行中です。完了までお待ちください。'), 'loading');
+        showToast('⏳ 現在クラウド更新を実行中です（完了監視中）', 'warn', 4500);
+        if (badge) badge.textContent = '⏳ クラウド更新中...';
+        startPolling(null);
+      } else {
+        const missingHint = Array.isArray(d.missing_env) && d.missing_env.length ? ` [未設定: ${d.missing_env.join(', ')}]` : '';
+        const errMsg = `⚠ ${d.message || `更新エラー (HTTP ${parsed.status})`}${missingHint}`;
+        setCloudStatus(errMsg, parsed.status === 429 ? 'warn' : 'err');
+        showToast(errMsg, parsed.status === 429 ? 'warn' : 'err', 6500);
       }
     } catch (e) {
-      statusBox.textContent = '通信エラー: ' + e.message;
+      const msg = '⚠ 通信エラー（オフラインまたは接続タイムアウト）: ' + (e?.message || String(e));
+      setCloudStatus(msg, 'err');
+      showToast(msg, 'err', 6000);
     } finally {
-      btnUpdate.disabled = false;
-      btnLine.disabled = false;
-      if (btnX) btnX.disabled = false;
-      if (btnClosed) btnClosed.disabled = false;
+      setButtonsBusy(false);
     }
   }
 
+  if (btnQuickUpdate) {
+    btnQuickUpdate.addEventListener('click', () => {
+      if (drawer) {
+        drawer.open = true;
+        drawer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      triggerCloud('update');
+    });
+  }
   if (btnUpdate) btnUpdate.addEventListener('click', () => triggerCloud('update'));
   if (btnLine) btnLine.addEventListener('click', () => triggerCloud('line_and_update'));
   if (btnX) btnX.addEventListener('click', () => triggerCloud('x_and_update'));
   if (btnClosed) btnClosed.addEventListener('click', () => triggerCloud('closed_day_only'));
-  if (btnStatus) btnStatus.addEventListener('click', () => fetchStatus(false));
-  if (drawer) drawer.addEventListener('toggle', () => { if (drawer.open) fetchStatus(false); });
+  if (btnStatus) btnStatus.addEventListener('click', () => fetchStatus(false, true));
+  if (drawer) drawer.addEventListener('toggle', () => { if (drawer.open) fetchStatus(false, false); });
   document.querySelectorAll('[data-qtag]').forEach(btn => {
     btn.addEventListener('click', () => {
       if (!lineInput) return;
       const cur = lineInput.value.trim();
-      lineInput.value = cur ? `${cur}\n${btn.dataset.qtag}` : btn.dataset.qtag;
+      lineInput.value = cur ? `${cur}\\n${btn.dataset.qtag}` : btn.dataset.qtag;
       lineInput.focus();
     });
   });
@@ -2050,7 +2562,7 @@ renderFeed();
 
 // 8. AI Strategy Meeting Chat & Cloud Strategy Note Saver
 (function initAiStrategyChat() {
-  const isLocal = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
+  const isLocal = location.hostname === '127.0.0.1' || location.hostname === 'localhost' || location.protocol === 'file:';
   const STORAGE_KEY = 'maruhan_keyaki_ai_strategy_chat_v1';
   const logEl = document.getElementById('ai-chat-log');
   const inputEl = document.getElementById('ai-chat-input');
@@ -2062,6 +2574,16 @@ renderFeed();
   const directNoteInput = document.getElementById('direct-note-input');
   const directNoteBtn = document.getElementById('btn-direct-note-save');
   if (!logEl || !inputEl || !sendBtn) return;
+
+  function setAiStatus(text, state = 'idle', showReload = false) {
+    if (!statusEl) return;
+    statusEl.className = 'cloud-status' + (state === 'loading' ? ' st-loading' : (state === 'ok' ? ' st-ok' : (state === 'warn' ? ' st-warn' : (state === 'err' ? ' st-err' : ''))));
+    if (showReload) {
+      statusEl.innerHTML = `${esc(text)} <button type="button" class="btn btn-primary btn-xs" style="margin-left:6px;" onclick="location.reload()">再読み込み</button>`;
+    } else {
+      statusEl.textContent = text;
+    }
+  }
 
   function loadMessages() {
     try {
@@ -2088,7 +2610,7 @@ renderFeed();
       notesListEl.innerHTML = '<div style="font-size:0.75rem;color:var(--muted);">まだクラウド保存された考察メモはありません。AI回答の「📌 参考メモとしてクラウド保存」または上の入力欄・LINE（メモ：〜）から追加できます。</div>';
       return;
     }
-    notesListEl.innerHTML = notes.slice(0, 8).map(n => `
+    notesListEl.innerHTML = notes.slice(0, 12).map(n => `
       <div class="ai-note-item">
         <div class="ai-note-meta">${esc(n.created_at || '-')} ／ ${n.source === 'line' ? '💬 LINE' : '🖥️ ダッシュボード'}</div>
         <div>${esc(n.text)}</div>
@@ -2099,35 +2621,55 @@ renderFeed();
   async function saveNoteToCloud(noteText, triggerBtn) {
     const clean = String(noteText || '').trim();
     if (!clean) {
-      statusEl.textContent = '⚠ 保存する考察メモを入力してください。';
-      return;
+      setAiStatus('⚠ 保存する考察メモを入力してください。', 'warn');
+      showToast('⚠ 保存する考察メモを入力してください', 'warn');
+      return false;
     }
     if (isLocal) {
-      statusEl.textContent = '⚠ ローカル表示中はクラウド保存APIが動きません。Cloudflare Pages 公開URLからお試しください。';
-      return;
+      setAiStatus('⚠ ローカル表示中はクラウド保存APIが動きません。Cloudflare Pages 公開URLからお試しください。', 'warn');
+      showToast('⚠ ローカル表示中は保存できません', 'warn');
+      return false;
     }
-    if (triggerBtn) triggerBtn.disabled = true;
-    statusEl.textContent = '📌 考察メモをクラウドへ保存リクエスト中…';
+    const origTxt = triggerBtn ? triggerBtn.textContent : '';
+    if (triggerBtn) { triggerBtn.disabled = true; triggerBtn.textContent = '⏳ 保存中…'; }
+    setAiStatus('📌 考察メモをクラウドへ保存リクエスト中…', 'loading');
+    showToast('📌 考察メモを保存中…', 'info', 2500);
     try {
       const r = await fetch('/api/trigger-update', {
         method: 'POST',
+        credentials: 'same-origin',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ mode: 'save_note', note_text: clean.slice(0, 900) })
       });
-      const d = await r.json().catch(() => ({}));
-      if (r.ok && d.ok) {
-        statusEl.textContent = '✅ ' + (d.message || '考察メモをクラウド保存しました（約30〜60秒後に反映されます）。');
+      const parsed = await safeReadJson(r);
+      if (parsed.status === 401) {
+        setAiStatus('🔒 ログインの有効期限が切れました。再読み込みしてログインしてください。', 'err', true);
+        showToast('🔒 ログイン期限切れ：再読み込みしてください', 'err');
+        if (triggerBtn) { triggerBtn.disabled = false; triggerBtn.textContent = origTxt; }
+        return false;
+      }
+      const d = parsed.json || {};
+      if (parsed.ok && d.ok) {
+        setAiStatus('✅ ' + (d.message || '考察メモをクラウド保存しました（約30〜60秒後に反映されます）。'), 'ok');
+        showToast('✅ 考察メモをクラウド保存しました', 'ok');
         if (triggerBtn && triggerBtn.classList.contains('ai-pin-btn')) {
           triggerBtn.textContent = '✅ クラウド保存済';
+        } else if (triggerBtn) {
+          triggerBtn.textContent = origTxt;
+          triggerBtn.disabled = false;
         }
         return true;
       }
-      statusEl.textContent = '⚠ メモ保存エラー: ' + (d.message || `HTTP ${r.status}`);
-      if (triggerBtn) triggerBtn.disabled = false;
+      const errMsg = `⚠ メモ保存エラー (HTTP ${parsed.status}): ${d.message || '保存に失敗しました'}`;
+      setAiStatus(errMsg, 'err');
+      showToast(errMsg, 'err', 6000);
+      if (triggerBtn) { triggerBtn.disabled = false; triggerBtn.textContent = origTxt; }
       return false;
     } catch (e) {
-      statusEl.textContent = '⚠ 通信エラー: ' + e.message;
-      if (triggerBtn) triggerBtn.disabled = false;
+      const errMsg = '⚠ 通信エラー: ' + (e?.message || String(e));
+      setAiStatus(errMsg, 'err');
+      showToast(errMsg, 'err');
+      if (triggerBtn) { triggerBtn.disabled = false; triggerBtn.textContent = origTxt; }
       return false;
     }
   }
@@ -2161,8 +2703,8 @@ renderFeed();
         if (!aiMsg) return;
         const prevUser = i > 0 && messages[i - 1].role === 'user' ? messages[i - 1].text : '';
         const summary = prevUser
-          ? `Q:${prevUser.slice(0, 120)} => 要点:${aiMsg.text.replace(/\s+/g, ' ').slice(0, 500)}`
-          : aiMsg.text.replace(/\s+/g, ' ').slice(0, 600);
+          ? `Q:${prevUser.slice(0, 120)} => 要点:${aiMsg.text.replace(/\\s+/g, ' ').slice(0, 500)}`
+          : aiMsg.text.replace(/\\s+/g, ' ').slice(0, 600);
         const ok = await saveNoteToCloud(summary, btn);
         if (ok) {
           messages[i].pinned = true;
@@ -2174,9 +2716,15 @@ renderFeed();
 
   async function sendQuestion(qText) {
     const q = String(qText || '').trim();
-    if (!q) return;
+    if (!q) {
+      setAiStatus('⚠ 質問または仮説を入力してください。', 'warn');
+      showToast('⚠ 質問を入力してください', 'warn');
+      inputEl.focus();
+      return;
+    }
     if (isLocal) {
-      statusEl.textContent = `⚠ ローカル表示中は /api/discuss が動作しません。Cloudflare Pages 公開URL（${DATA.cloudflare_pages_url}/）からご利用ください。`;
+      setAiStatus(`⚠ ローカル表示中は /api/discuss が動作しません。Cloudflare Pages 公開URL（${DATA.cloudflare_pages_url}/）からご利用ください。`, 'warn');
+      showToast('⚠ ローカル表示中はAIチャットを利用できません', 'warn');
       return;
     }
     const nowStr = new Date().toLocaleTimeString('ja-JP', { hour: '2-digit', minute: '2-digit' });
@@ -2186,30 +2734,43 @@ renderFeed();
     renderChat();
     inputEl.value = '';
     sendBtn.disabled = true;
-    statusEl.textContent = '🤖 最新データ（みんレポ・参考X/LINE・店休日・考察メモ）を参照して分析中…';
+    sendBtn.textContent = '⏳ 分析中…';
+    setAiStatus('🤖 最新データ（みんレポ・参考X/LINE・店休日・考察メモ）を参照して分析中…', 'loading');
 
     try {
       const r = await fetch('/api/discuss', {
         method: 'POST',
+        credentials: 'same-origin',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ question: q, history: historyForApi })
       });
-      const d = await r.json().catch(() => ({}));
-      if (r.ok && d.ok && d.answer) {
+      const parsed = await safeReadJson(r);
+      if (parsed.status === 401) {
+        setAiStatus('🔒 ログインの有効期限が切れました。再読み込みしてログインしてください。', 'err', true);
+        showToast('🔒 ログイン期限切れ：再読み込みしてください', 'err');
+        return;
+      }
+      const d = parsed.json || {};
+      if (parsed.ok && d.ok && d.answer) {
         const ansTs = new Date().toLocaleTimeString('ja-JP', { hour: '2-digit', minute: '2-digit' });
         messages.push({ role: 'assistant', text: d.answer, model: d.model || '', ts: ansTs, pinned: false });
         saveMessages(messages);
         renderChat();
         const cs = d.context_summary || {};
-        statusEl.textContent = `✅ 回答完了（モデル: ${d.model || '-'} ／ 実績:${cs.hall_latest_date || '-'} ／ 保存メモ:${cs.notes_count ?? 0}件参照）`;
+        setAiStatus(`✅ 回答完了（モデル: ${d.model || '-'} ／ 実績:${cs.hall_latest_date || '-'} ／ 保存メモ:${cs.notes_count ?? 0}件参照）`, 'ok');
       } else {
         const errDetail = d.detail ? `（${d.detail}）` : '';
-        statusEl.textContent = `⚠ AI回答エラー (HTTP ${r.status}): ${d.message || '応答に失敗しました'}${errDetail}`;
+        const errMsg = `⚠ AI回答エラー (HTTP ${parsed.status}): ${d.message || '応答に失敗しました'}${errDetail}`;
+        setAiStatus(errMsg, 'err');
+        showToast(errMsg, 'err', 6000);
       }
     } catch (e) {
-      statusEl.textContent = '⚠ 通信エラー: ' + e.message;
+      const errMsg = '⚠ 通信エラー: ' + (e?.message || String(e));
+      setAiStatus(errMsg, 'err');
+      showToast(errMsg, 'err');
     } finally {
       sendBtn.disabled = false;
+      sendBtn.textContent = '送信 ▶';
     }
   }
 
@@ -2228,7 +2789,8 @@ renderFeed();
       messages = [];
       saveMessages(messages);
       renderChat();
-      statusEl.textContent = '会話履歴をクリアしました。';
+      setAiStatus('会話履歴をクリアしました。', 'idle');
+      showToast('🗑️ 会話履歴をクリアしました', 'info', 2500);
     });
   }
   if (directNoteBtn && directNoteInput) {

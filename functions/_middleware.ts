@@ -148,7 +148,9 @@ function loginHtml(errorMsg = ""): string {
     font-size: 0.95rem;
     font-weight: 800;
     cursor: pointer;
+    touch-action: manipulation;
   }
+  button:active { transform: scale(0.98); opacity: 0.92; }
   .err {
     background: rgba(244, 63, 94, 0.16);
     border: 1px solid rgba(244, 63, 94, 0.45);
@@ -259,9 +261,9 @@ export async function onRequest(context: PagesContext): Promise<Response> {
     return next();
   }
 
-  if (url.pathname.startsWith("/api/")) {
+  if (url.pathname.startsWith("/api/") || url.pathname.startsWith("/data/")) {
     return Response.json(
-      { ok: false, error: "unauthorized", message: "認証が必要です。ページを再読み込みしてログインしてください。" },
+      { ok: false, error: "unauthorized", message: "ログインの有効期限が切れました。ページを再読み込みして再ログインしてください。" },
       { status: 401, headers: { "cache-control": "no-store" } }
     );
   }

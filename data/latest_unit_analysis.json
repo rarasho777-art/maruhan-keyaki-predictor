@@ -3,12 +3,12 @@
   "era_start_date": "2025-12-01",
   "target_date": "2026-12-18",
   "target_dow": "金",
-  "generated_at": "2026-12-18 08:43:09",
+  "generated_at": "2026-12-18 05:40:11",
   "data_driven_mode": true,
   "data_freshness": {
     "target_date": "2026-12-18",
     "target_dow": "金",
-    "generated_at": "2026-12-18 08:43:09",
+    "generated_at": "2026-12-18 05:40:11",
     "hall_latest_date": "2026-12-15",
     "hall_latest_dow": "火",
     "expected_latest_operating_date": "2026-12-17",
@@ -55,6 +55,86 @@
     "line_latest_sent_at": null,
     "line_latest_target_date": null
   },
+  "available_months": [
+    {
+      "month": "2026-12",
+      "days": 14,
+      "first_date": "2026-12-01",
+      "last_date": "2026-12-15"
+    },
+    {
+      "month": "2026-11",
+      "days": 29,
+      "first_date": "2026-11-01",
+      "last_date": "2026-11-30"
+    },
+    {
+      "month": "2026-10",
+      "days": 29,
+      "first_date": "2026-10-01",
+      "last_date": "2026-10-31"
+    },
+    {
+      "month": "2026-09",
+      "days": 28,
+      "first_date": "2026-09-01",
+      "last_date": "2026-09-30"
+    },
+    {
+      "month": "2026-08",
+      "days": 29,
+      "first_date": "2026-08-01",
+      "last_date": "2026-08-31"
+    },
+    {
+      "month": "2026-07",
+      "days": 30,
+      "first_date": "2026-07-01",
+      "last_date": "2026-07-31"
+    },
+    {
+      "month": "2026-06",
+      "days": 29,
+      "first_date": "2026-06-01",
+      "last_date": "2026-06-30"
+    },
+    {
+      "month": "2026-05",
+      "days": 30,
+      "first_date": "2026-05-01",
+      "last_date": "2026-05-31"
+    },
+    {
+      "month": "2026-04",
+      "days": 28,
+      "first_date": "2026-04-01",
+      "last_date": "2026-04-30"
+    },
+    {
+      "month": "2026-03",
+      "days": 29,
+      "first_date": "2026-03-01",
+      "last_date": "2026-03-31"
+    },
+    {
+      "month": "2026-02",
+      "days": 28,
+      "first_date": "2026-02-01",
+      "last_date": "2026-02-28"
+    },
+    {
+      "month": "2026-01",
+      "days": 30,
+      "first_date": "2026-01-01",
+      "last_date": "2026-01-31"
+    },
+    {
+      "month": "2025-12",
+      "days": 28,
+      "first_date": "2025-12-01",
+      "last_date": "2025-12-31"
+    }
+  ],
   "unit_data_coverage": {
     "total_rows": 47592,
     "distinct_dates": 361,
@@ -40435,7 +40515,7 @@
             "category": "台クセ",
             "status": "🔥 今効いている（直近上昇）",
             "all_n": 1795,
-            "all_edge": 51.9,
+            "all_edge": 54.0,
             "all_high_rate": 13.4,
             "r14_n": 70,
             "r14_edge": 173.2,
@@ -40602,7 +40682,7 @@
           {
             "priority": "最優先",
             "title": "【台クセ】12/1〜台番実績上位(ベース高め/推し台)",
-            "detail": "🔥 今効いている（直近上昇）（直近14日 +173.2枚 ／ 全期間 +51.9枚）。該当候補を朝イチ〜昼の挙動で最優先チェック。"
+            "detail": "🔥 今効いている（直近上昇）（直近14日 +173.2枚 ／ 全期間 +54.0枚）。該当候補を朝イチ〜昼の挙動で最優先チェック。"
           },
           {
             "priority": "最優先",
@@ -108672,7 +108752,7 @@
             "category": "台クセ",
             "status": "🔥 今効いている（直近上昇）",
             "all_n": 1736,
-            "all_edge": 48.3,
+            "all_edge": 51.3,
             "all_high_rate": 14.3,
             "r14_n": 43,
             "r14_edge": 254.1,
@@ -108830,7 +108910,7 @@
           {
             "priority": "最優先",
             "title": "【台クセ】12/1〜台番実績上位(ベース高め/推し台)",
-            "detail": "🔥 今効いている（直近上昇）（直近14日 +254.1枚 ／ 全期間 +48.3枚）。該当候補を朝イチ〜昼の挙動で最優先チェック。"
+            "detail": "🔥 今効いている（直近上昇）（直近14日 +254.1枚 ／ 全期間 +51.3枚）。該当候補を朝イチ〜昼の挙動で最優先チェック。"
           },
           {
             "priority": "最優先",

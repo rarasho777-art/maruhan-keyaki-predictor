@@ -71,6 +71,25 @@ loop do
 
       if path == "/favicon.ico"
         sock.write("HTTP/1.1 204 No Content\r\nConnection: close\r\n\r\n")
+      elsif path =~ %r{\A/data/months/([0-9]{4}-[0-9]{2}|index)\.json\z} || path == "/ai_context.json"
+        rel = path.sub(%r{\A/}, "")
+        json_file = File.join(WEB_DIR, rel)
+        if File.exist?(json_file)
+          body = File.binread(json_file)
+          header = [
+            "HTTP/1.1 200 OK",
+            "Content-Type: application/json; charset=utf-8",
+            "Content-Length: #{body.bytesize}",
+            "Cache-Control: no-store",
+            "Connection: close",
+            "",
+            ""
+          ].join("\r\n")
+          sock.write(header)
+          sock.write(body)
+        else
+          sock.write("HTTP/1.1 404 Not Found\r\nContent-Type: application/json\r\nContent-Length: 2\r\nConnection: close\r\n\r\n{}")
+        end
       elsif !force_local
         dest_path = (path == "/history.html" || path == "/history") ? "/history.html" : "/"
         dest_url = "#{PUBLIC_BASE}#{dest_path}"

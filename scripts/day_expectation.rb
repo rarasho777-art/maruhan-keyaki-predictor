@@ -628,7 +628,7 @@ payload = {
   x_signal_stats_era: (x_signal_stats_era + line_signal_stats_era).sort_by { |b| -b[:strength_score] },
   special_stats_era: special_buckets,
   by_machine: by_machine_payload,
-  latest_line_messages: line_msgs.first(10).map do |l|
+  latest_line_messages: line_msgs.first(30).map do |l|
     { sent_date: l["sent_date"], sent_time: l["sent_time"], target_date: l["target_date"], is_morning: l["is_morning"].to_i == 1, content: l["content"] }
   end,
   closed_days: CLOSED_DAYS_LIST,

@@ -20,7 +20,7 @@ archive = JSON.parse(File.read(ARCHIVE_PATH, encoding: "UTF-8"))
 
 STORE_NAME = archive["store_name"] || config["store_name"] || "マルハン水戸けやき台店"
 STORE_SHORT = archive["store_short_name"] || config["store_short_name"] || STORE_NAME
-ERA_START = archive["era_start_date"] || config["era_start_date"] || "2026-09-01"
+ERA_START = archive["era_start_date"] || config["era_start_date"] || "2025-12-01"
 ERA_SHORT = ERA_START[5, 5].tr("-", "/").sub(/\A0/, "").gsub("/0", "/")
 
 embedded_json = JSON.generate(archive).gsub("</", "<\\/")
@@ -185,11 +185,34 @@ html = <<~HTML
   tbody tr:hover { background: rgba(56, 189, 248, 0.1); }
   tbody tr.active-row { background: rgba(245, 158, 11, 0.14); }
 
+  button, .btn, .tab-btn, .sub-tab-btn, select, tbody tr[data-jump-date] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: rgba(56, 189, 248, 0.25);
+  }
+  .btn:active, .tab-btn:active, .sub-tab-btn:active {
+    transform: scale(0.97);
+    opacity: 0.9;
+  }
+  .period-bar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 10px; padding: 12px 15px; border-radius: 14px; margin-bottom: 16px;
+    background: rgba(15, 23, 42, 0.88); border: 1px solid rgba(56, 189, 248, 0.35);
+  }
+  .period-bar-left { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .status-box {
+    padding: 12px 14px; border-radius: 11px; font-size: 0.84rem; font-weight: 700;
+    background: rgba(14, 165, 233, 0.14); border: 1px solid rgba(56, 189, 248, 0.45); color: #e0f2fe;
+  }
+  .status-box.err {
+    background: rgba(244, 63, 94, 0.16); border-color: rgba(244, 63, 94, 0.55); color: #fecdd3;
+  }
+
   @media (max-width: 640px) {
     body { padding: 14px 10px 44px; }
     .card { padding: 14px 12px; }
     .pick-list { grid-template-columns: 1fr; }
     .prob-grid { grid-template-columns: repeat(2, 1fr); }
+    select, input { font-size: 16px !important; }
   }
 </style>
 </head>
@@ -197,7 +220,7 @@ html = <<~HTML
 <div class="container">
   <header>
     <div>
-      <h1>📜 #{STORE_NAME} 過去予想＆検証アーカイブ <span class="pill">#{ERA_SHORT}〜全日収録</span></h1>
+      <h1>📜 #{STORE_NAME} 過去予想＆検証アーカイブ <span class="pill">#{ERA_SHORT}〜1年分全日収録</span></h1>
       <div class="meta" id="meta-info"></div>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -205,12 +228,21 @@ html = <<~HTML
     </div>
   </header>
 
+  <section class="period-bar">
+    <div class="period-bar-left">
+      <span style="font-size:0.84rem;font-weight:800;color:#e0f2fe;">🗓️ 表示期間・月切替：</span>
+      <select class="date-sel" id="period-select" aria-label="表示期間または月を選択"></select>
+      <span class="pill" id="period-days-pill"></span>
+    </div>
+    <div style="font-size:0.74rem;color:var(--muted);">月を切り替えると過去1年分（2025-12〜）の全機種・全台詳細を自動読み込みします</div>
+  </section>
+
   <section class="sum-grid" id="summary-grid"></section>
 
   <section class="card">
     <h2>
       <span>📈 累積エッジ推移（予想TOP3平均 − 当日機種平均）</span>
-      <span style="font-size:0.75rem;color:var(--muted);">右肩上がり＝機種平均を上回り続けている状態</span>
+      <span style="font-size:0.75rem;color:var(--muted);" id="chart-period-label">右肩上がり＝機種平均を上回り続けている状態</span>
     </h2>
     <div class="legend" id="chart-legend"></div>
     <div class="chart-wrap" id="chart-box"></div>
@@ -223,7 +255,7 @@ html = <<~HTML
     </h2>
     <div class="controls">
       <button type="button" class="btn" id="btn-prev-day">◀ 古い日</button>
-      <select class="date-sel" id="date-select"></select>
+      <select class="date-sel" id="date-select" aria-label="日付を選択"></select>
       <button type="button" class="btn" id="btn-next-day">新しい日 ▶</button>
       <div class="tabs" id="machine-filter"></div>
     </div>
@@ -232,7 +264,7 @@ html = <<~HTML
 
   <section class="card">
     <h2>
-      <span>📋 全日程 検証ログ一覧（タップすると上の詳細へ移動）</span>
+      <span>📋 検証ログ一覧（タップすると上の詳細へ移動）</span>
       <span style="font-size:0.75rem;color:var(--muted);" id="log-count-label"></span>
     </h2>
     <div class="table-wrap">
@@ -253,6 +285,15 @@ const PALETTE = ['#f59e0b', '#38bdf8', '#a78bfa', '#10b981', '#fb7185', '#f97316
 const COLORS = {};
 M_ORDER.forEach((m, idx) => { COLORS[m] = PALETTE[idx % PALETTE.length]; });
 
+const AVAILABLE_MONTHS = Array.isArray(ARCH.available_months) && ARCH.available_months.length
+  ? ARCH.available_months
+  : Array.from(new Set((ARCH.all_dates || []).map(d => String(d || '').slice(0, 7)).filter(Boolean)))
+      .sort()
+      .reverse()
+      .map(m => ({ month: m, days: 0 }));
+
+const INLINE_MONTHS = new Set(Array.isArray(ARCH.inline_months) ? ARCH.inline_months : []);
+
 function SHORT(m) {
   return (ARCH.machines[m] && ARCH.machines[m].short_name) || m;
 }
@@ -266,10 +307,10 @@ function RB_GOOD_TH(m) {
   if (v !== null && v !== undefined) return Number(v);
   return String(m).includes('ジャグラー') ? 285 : 370;
 }
-
-let selectedDate = (ARCH.all_dates || [])[0] || '';
-let selectedMachine = 'ALL';
-
+function fmtMonthLabel(ym) {
+  const m = String(ym || '').match(/^(\\d{4})-(\\d{2})$/);
+  return m ? `${m[1]}年${Number(m[2])}月` : String(ym || '');
+}
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
@@ -284,84 +325,233 @@ const f = ARCH.data_freshness || {};
 const CLOSED_DAYS = Array.isArray(ARCH.closed_days) ? ARCH.closed_days : ((f && f.closed_days) || []);
 const CLOSED_MAP = {};
 CLOSED_DAYS.forEach(c => { if (c && c.date) CLOSED_MAP[c.date] = c; });
+
+const ALL_DATES_DESC = Array.from(new Set([
+  ...(ARCH.all_dates || []),
+  ...CLOSED_DAYS.map(c => c.date).filter(d => d && d >= (ARCH.era_start_date || '2025-12-01') && d <= (ARCH.target_date || '9999-12-31'))
+])).sort().reverse();
+
+const urlParams = new URLSearchParams(location.search);
+const paramDate = urlParams.get('date') || '';
+const paramMachine = urlParams.get('machine') || '';
+const paramMonth = urlParams.get('month') || '';
+
+let selectedPeriod = 'all';
+if (paramMonth && AVAILABLE_MONTHS.some(m => m.month === paramMonth)) {
+  selectedPeriod = paramMonth;
+}
+let selectedMachine = (paramMachine && M_ORDER.includes(paramMachine)) ? paramMachine : 'ALL';
+let selectedDate = (paramDate && ALL_DATES_DESC.includes(paramDate)) ? paramDate : (ALL_DATES_DESC[0] || '');
+
 document.getElementById('meta-info').textContent =
   `生成: ${ARCH.generated_at} ／ 対象${M_ORDER.length}機種 ／ 収録検証日: ${(ARCH.all_dates || []).length}日分（ホール最新: ${f.hall_latest_date || '-'} ／ 台番最新: ${f.units_max_date || '-'} ／ 登録済み店休日: ${CLOSED_DAYS.length}日）`;
 
-// 1. Summary Cards
-document.getElementById('summary-grid').innerHTML = M_ORDER.map(m => {
+// Monthly shard lazy loader (transparently loads /data/months/YYYY-MM.json for any older month)
+const loadedMonths = new Set(INLINE_MONTHS);
+const pendingMonths = {};
+const monthShardMap = {};
+
+// Pre-seed inline month data from ARCH.machines
+INLINE_MONTHS.forEach(ym => {
+  monthShardMap[ym] = { month: ym, machines: {} };
+  M_ORDER.forEach(m => {
+    const info = ARCH.machines[m];
+    if (!info) return;
+    monthShardMap[ym].machines[m] = {
+      days: info.days || [],
+      units_by_date: info.units_by_date || {}
+    };
+  });
+});
+
+async function ensureMonthLoaded(ym) {
+  if (!ym || loadedMonths.has(ym)) return monthShardMap[ym] || null;
+  if (pendingMonths[ym]) return pendingMonths[ym];
+  pendingMonths[ym] = (async () => {
+    const resp = await fetch(`/data/months/${encodeURIComponent(ym)}.json`, {
+      cache: 'no-store',
+      credentials: 'same-origin'
+    });
+    if (resp.status === 401) throw new Error('AUTH_EXPIRED');
+    const raw = await resp.text().catch(() => '');
+    let json = null;
+    try { json = raw ? JSON.parse(raw) : null; } catch {}
+    if (!resp.ok || !json) throw new Error(`HTTP ${resp.status}`);
+    monthShardMap[ym] = json;
+    loadedMonths.add(ym);
+    return json;
+  })();
+  try {
+    return await pendingMonths[ym];
+  } finally {
+    delete pendingMonths[ym];
+  }
+}
+
+function getEvalLogsForMachine(m) {
   const info = ARCH.machines[m];
-  if (!info) {
+  if (!info) return [];
+  if (Array.isArray(info.eval_logs) && info.eval_logs.length) return info.eval_logs;
+  return info.days || [];
+}
+
+function getFilteredDatesDesc() {
+  if (selectedPeriod === 'all') return ALL_DATES_DESC;
+  if (selectedPeriod === 'last90') return ALL_DATES_DESC.slice(0, 90);
+  if (selectedPeriod === 'last30') return ALL_DATES_DESC.slice(0, 30);
+  return ALL_DATES_DESC.filter(d => String(d).startsWith(selectedPeriod + '-'));
+}
+
+function getPeriodLabel() {
+  if (selectedPeriod === 'all') return `全期間（${ARCH.era_start_date || '2025-12-01'}〜）`;
+  if (selectedPeriod === 'last90') return '直近90営業日';
+  if (selectedPeriod === 'last30') return '直近30営業日';
+  return fmtMonthLabel(selectedPeriod);
+}
+
+// 0. Populate Period / Month Selector
+const periodSel = document.getElementById('period-select');
+periodSel.innerHTML = [
+  `<option value="all">全期間（全${(ARCH.all_dates || []).length}日）</option>`,
+  `<option value="last90">直近90営業日</option>`,
+  `<option value="last30">直近30営業日</option>`,
+  ...AVAILABLE_MONTHS.map(m =>
+    `<option value="${esc(m.month)}">${esc(fmtMonthLabel(m.month))}${m.days ? `（${m.days}日）` : ''}</option>`
+  )
+].join('');
+periodSel.value = selectedPeriod;
+
+const dateSel = document.getElementById('date-select');
+
+function syncDateSelect(keepCurrentIfValid = true) {
+  const datesDesc = getFilteredDatesDesc();
+  const pill = document.getElementById('period-days-pill');
+  if (pill) pill.textContent = `${getPeriodLabel()}：${datesDesc.length}日`;
+
+  dateSel.innerHTML = datesDesc.map(d => {
+    const c = CLOSED_MAP[d];
+    return `<option value="${esc(d)}">${esc(d)}${c ? ' 🛌 店休日' : ''}</option>`;
+  }).join('');
+
+  if (!datesDesc.length) {
+    selectedDate = '';
+  } else if (!keepCurrentIfValid || !datesDesc.includes(selectedDate)) {
+    selectedDate = datesDesc[0];
+  }
+  dateSel.value = selectedDate;
+}
+
+// 1. Summary Cards (dynamically computed for selected period/month!)
+function renderSummaryCards() {
+  const datesSet = new Set(getFilteredDatesDesc());
+  const isAll = selectedPeriod === 'all';
+  const pLbl = isAll ? '通算' : (selectedPeriod === 'last90' ? '直近90日' : (selectedPeriod === 'last30' ? '直近30日' : fmtMonthLabel(selectedPeriod)));
+
+  document.getElementById('summary-grid').innerHTML = M_ORDER.map(m => {
+    const info = ARCH.machines[m];
+    if (!info) {
+      return `
+        <div class="sum-card">
+          <div class="sum-title">
+            <span>${esc(SHORT(m))}</span>
+            <span class="pill" style="background:rgba(148,163,184,0.14);color:#cbd5e1;border-color:rgba(148,163,184,0.3);">収集中</span>
+          </div>
+          <div style="font-size:0.75rem;color:var(--muted);">みんレポ台番データ蓄積後に自動集計されます。</div>
+        </div>
+      `;
+    }
+    const s = info.summary || {};
+    const logs = getEvalLogsForMachine(m).filter(ev => datesSet.has(ev.date));
+    const evalDays = isAll ? (s.eval_days || logs.length) : logs.length;
+    let avgEdge = s.avg_edge_medals;
+    let winRate = s.top3_win_rate;
+    let highRate = s.top3_high_rate;
+    let cumEdge = s.cum_edge_medals;
+    if (!isAll) {
+      if (logs.length > 0) {
+        const sumEdge = logs.reduce((a, e) => a + Number(e.edge_medals || 0), 0);
+        const totalPicks = logs.reduce((a, e) => a + Math.max(1, (e.top3_units || []).length), 0);
+        const totalWins = logs.reduce((a, e) => a + Number(e.top3_win_count || 0), 0);
+        const totalHigh = logs.reduce((a, e) => a + Number(e.top3_high_count || 0), 0);
+        avgEdge = Math.round((sumEdge / logs.length) * 10) / 10;
+        cumEdge = Math.round(sumEdge * 10) / 10;
+        winRate = totalPicks > 0 ? Math.round((totalWins / totalPicks) * 1000) / 10 : 0;
+        highRate = totalPicks > 0 ? Math.round((totalHigh / totalPicks) * 1000) / 10 : 0;
+      } else {
+        avgEdge = null; cumEdge = null; winRate = null; highRate = null;
+      }
+    }
     return `
       <div class="sum-card">
         <div class="sum-title">
-          <span>${esc(SHORT(m))}</span>
-          <span class="pill" style="background:rgba(148,163,184,0.14);color:#cbd5e1;border-color:rgba(148,163,184,0.3);">収集中</span>
+          <span><span class="leg-dot" style="background:${COLORS[m]}"></span>${esc(SHORT(m))}</span>
+          <span class="pill" style="background:rgba(148,163,184,0.14);color:#cbd5e1;border-color:rgba(148,163,184,0.3);">${evalDays}日検証</span>
         </div>
-        <div style="font-size:0.75rem;color:var(--muted);">みんレポ台番データ蓄積後に自動集計されます。</div>
+        <div style="font-size:0.75rem;color:var(--muted);">最終台番データ: <b>${esc(info.latest_unit_date || '-')}</b></div>
+        <div class="kpi-row">
+          <div class="kpi">
+            <div class="kpi-lbl">${esc(pLbl)}エッジ/日</div>
+            <div class="kpi-val ${(avgEdge || 0) >= 0 ? 'pos' : 'neg'}">${avgEdge !== null ? fmt(avgEdge) + '枚' : '-'}</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">${(s.eval_top_k || 3) === 1 ? '本命勝率' : 'TOP3勝率'}</div>
+            <div class="kpi-val">${winRate !== null && winRate !== undefined ? winRate + '%' : '-'}</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">高設定率</div>
+            <div class="kpi-val" style="color:#fbbf24;">${highRate !== null && highRate !== undefined ? highRate + '%' : '-'}</div>
+          </div>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:0.74rem;color:var(--muted);margin-top:8px;padding-top:7px;border-top:1px solid var(--border);">
+          <span>${isAll ? `直近7日: <b class="${(s.last7_edge || 0) >= 0 ? 'pos' : 'neg'}">${fmt(s.last7_edge)}枚</b> (${s.last7_win_rate}%)` : `期間累計: <b class="${(cumEdge || 0) >= 0 ? 'pos' : 'neg'}">${cumEdge !== null ? fmt(cumEdge) + '枚' : '-'}</b>`}</span>
+          <span>${isAll ? `直近30日: <b class="${(s.last30_edge || 0) >= 0 ? 'pos' : 'neg'}">${fmt(s.last30_edge)}枚</b>` : `通算平均: <b class="${(s.avg_edge_medals || 0) >= 0 ? 'pos' : 'neg'}">${fmt(s.avg_edge_medals)}枚</b>`}</span>
+        </div>
       </div>
     `;
-  }
-  const s = info.summary || {};
-  return `
-    <div class="sum-card">
-      <div class="sum-title">
-        <span><span class="leg-dot" style="background:${COLORS[m]}"></span>${esc(SHORT(m))}</span>
-        <span class="pill" style="background:rgba(148,163,184,0.14);color:#cbd5e1;border-color:rgba(148,163,184,0.3);">${s.eval_days || 0}日検証</span>
-      </div>
-      <div style="font-size:0.75rem;color:var(--muted);">最終台番データ: <b>${esc(info.latest_unit_date || '-')}</b></div>
-      <div class="kpi-row">
-        <div class="kpi">
-          <div class="kpi-lbl">通算エッジ/日</div>
-          <div class="kpi-val ${(s.avg_edge_medals || 0) >= 0 ? 'pos' : 'neg'}">${fmt(s.avg_edge_medals)}枚</div>
-        </div>
-        <div class="kpi">
-          <div class="kpi-lbl">${(s.eval_top_k || 3) === 1 ? '本命(TOP1)勝率' : 'TOP3勝率'}</div>
-          <div class="kpi-val">${s.top3_win_rate ?? '-'}%</div>
-        </div>
-        <div class="kpi">
-          <div class="kpi-lbl">高設定率</div>
-          <div class="kpi-val" style="color:#fbbf24;">${s.top3_high_rate ?? '-'}%</div>
-        </div>
-      </div>
-      <div style="display:flex;justify-content:space-between;font-size:0.74rem;color:var(--muted);margin-top:8px;padding-top:7px;border-top:1px solid var(--border);">
-        <span>直近7日: <b class="${(s.last7_edge || 0) >= 0 ? 'pos' : 'neg'}">${fmt(s.last7_edge)}枚</b> (${s.last7_win_rate}%)</span>
-        <span>直近30日: <b class="${(s.last30_edge || 0) >= 0 ? 'pos' : 'neg'}">${fmt(s.last30_edge)}枚</b></span>
-      </div>
-    </div>
-  `;
-}).join('');
+  }).join('');
+}
 
-// 2. Cumulative Edge SVG Chart
-(function renderChart() {
-  const allDatesAsc = [...(ARCH.all_dates || [])].reverse();
-  if (!allDatesAsc.length) {
-    document.getElementById('chart-box').innerHTML = '<div class="muted" style="font-size:0.82rem;padding:12px;">検証データが蓄積され次第（3営業日分〜）累積エッジグラフが表示されます。</div>';
+// 2. Cumulative Edge SVG Chart (period-aware!)
+function renderChart() {
+  const datesDesc = getFilteredDatesDesc().filter(d => !CLOSED_MAP[d]);
+  const datesAsc = [...datesDesc].reverse();
+  const lblEl = document.getElementById('chart-period-label');
+  if (lblEl) lblEl.textContent = `表示中：${getPeriodLabel()}（${datesAsc.length}営業日）`;
+
+  if (!datesAsc.length) {
+    document.getElementById('chart-legend').innerHTML = '';
+    document.getElementById('chart-box').innerHTML = '<div class="muted" style="font-size:0.82rem;padding:12px;">選択期間の検証データがありません。</div>';
     return;
   }
+  const datesSet = new Set(datesAsc);
   const W = 740, H = 230, PAD_L = 56, PAD_R = 16, PAD_T = 16, PAD_B = 28;
   const plotW = W - PAD_L - PAD_R, plotH = H - PAD_T - PAD_B;
 
   let minY = 0, maxY = 0;
   const series = M_ORDER.map(m => {
-    const curve = (ARCH.machines[m] && ARCH.machines[m].cum_edge_curve) || [];
+    const rawCurve = (ARCH.machines[m] && ARCH.machines[m].cum_edge_curve) || [];
+    const sub = rawCurve.filter(pt => datesSet.has(pt.date));
+    let runCum = 0;
     const byDate = {};
-    curve.forEach(pt => {
-      byDate[pt.date] = pt.cum_edge;
-      if (pt.cum_edge < minY) minY = pt.cum_edge;
-      if (pt.cum_edge > maxY) maxY = pt.cum_edge;
+    const periodCurve = sub.map(pt => {
+      runCum = Math.round((runCum + Number(pt.edge || 0)) * 10) / 10;
+      byDate[pt.date] = runCum;
+      if (runCum < minY) minY = runCum;
+      if (runCum > maxY) maxY = runCum;
+      return { date: pt.date, cum_edge: runCum };
     });
-    return { name: m, color: COLORS[m] || '#38bdf8', curve, byDate };
+    return { name: m, color: COLORS[m] || '#38bdf8', curve: periodCurve, byDate };
   });
   const padY = Math.max(500, (maxY - minY) * 0.12);
   minY -= padY; maxY += padY;
 
-  const xOf = idx => PAD_L + (allDatesAsc.length <= 1 ? plotW / 2 : (idx / (allDatesAsc.length - 1)) * plotW);
+  const xOf = idx => PAD_L + (datesAsc.length <= 1 ? plotW / 2 : (idx / (datesAsc.length - 1)) * plotW);
   const yOf = val => PAD_T + (1 - (val - minY) / (maxY - minY)) * plotH;
   const zeroY = yOf(0);
 
   const linesSvg = series.map(s => {
     const pts = [];
-    allDatesAsc.forEach((d, idx) => {
+    datesAsc.forEach((d, idx) => {
       if (s.byDate[d] !== undefined) pts.push(`${xOf(idx).toFixed(1)},${yOf(s.byDate[d]).toFixed(1)}`);
     });
     if (pts.length === 1) {
@@ -371,12 +561,12 @@ document.getElementById('summary-grid').innerHTML = M_ORDER.map(m => {
     return pts.length ? `<polyline fill="none" stroke="${s.color}" stroke-width="2.4" stroke-linejoin="round" points="${pts.join(' ')}" />` : '';
   }).join('');
 
-  const tickIdxs = [0, Math.floor(allDatesAsc.length / 2), allDatesAsc.length - 1].filter((v, i, a) => a.indexOf(v) === i);
-  const xLabels = tickIdxs.map(i => `<text x="${xOf(i).toFixed(1)}" y="${H - 6}" fill="#94a3b8" font-size="11" text-anchor="middle">${allDatesAsc[i].slice(5).replace('-','/')}</text>`).join('');
+  const tickIdxs = [0, Math.floor(datesAsc.length / 2), datesAsc.length - 1].filter((v, i, a) => a.indexOf(v) === i);
+  const xLabels = tickIdxs.map(i => `<text x="${xOf(i).toFixed(1)}" y="${H - 6}" fill="#94a3b8" font-size="11" text-anchor="middle">${datesAsc[i].slice(2).replace(/-/g,'/')}</text>`).join('');
 
   document.getElementById('chart-legend').innerHTML = series.map(s => {
     const last = s.curve[s.curve.length - 1];
-    return `<span><span class="leg-dot" style="background:${s.color}"></span><b>${esc(SHORT(s.name))}</b>: 累計 <b class="${(last?.cum_edge || 0) >= 0 ? 'pos' : 'neg'}">${fmt(last?.cum_edge || 0)}枚</b></span>`;
+    return `<span><span class="leg-dot" style="background:${s.color}"></span><b>${esc(SHORT(s.name))}</b>: 期間累計 <b class="${(last?.cum_edge || 0) >= 0 ? 'pos' : 'neg'}">${last ? fmt(last.cum_edge) + '枚' : '-'}</b></span>`;
   }).join('');
 
   document.getElementById('chart-box').innerHTML = `
@@ -389,21 +579,9 @@ document.getElementById('summary-grid').innerHTML = M_ORDER.map(m => {
       ${xLabels}
     </svg>
   `;
-})();
+}
 
-// 3. Date Selector & Machine Filter
-const datesDesc = Array.from(new Set([
-  ...(ARCH.all_dates || []),
-  ...CLOSED_DAYS.map(c => c.date).filter(d => d && d <= (ARCH.target_date || '9999-12-31'))
-])).sort().reverse();
-const dateSel = document.getElementById('date-select');
-dateSel.innerHTML = datesDesc.map(d => {
-  const c = CLOSED_MAP[d];
-  return `<option value="${esc(d)}">${esc(d)}${c ? ' 🛌 店休日' : ''}</option>`;
-}).join('');
-if (datesDesc.length && !datesDesc.includes(selectedDate)) selectedDate = datesDesc[0];
-dateSel.value = selectedDate;
-
+// 3. Machine Filter Tabs
 function renderFilterTabs() {
   const opts = ['ALL', ...M_ORDER];
   document.getElementById('machine-filter').innerHTML = opts.map(opt => {
@@ -538,14 +716,18 @@ function renderTop10Table(rows, kLabel, rbGoodTh, kGoodTh) {
   `;
 }
 
-function renderDayDetail() {
+let renderDetailSeq = 0;
+
+async function renderDayDetail() {
+  const seq = ++renderDetailSeq;
+  const container = document.getElementById('day-detail-container');
   if (!selectedDate) {
-    document.getElementById('day-detail-container').innerHTML = '<div class="day-box muted" style="font-size:0.84rem;">検証データが蓄積され次第（3営業日分〜）日別答え合わせが表示されます。</div>';
+    container.innerHTML = '<div class="day-box muted" style="font-size:0.84rem;">検証データが蓄積され次第（3営業日分〜）日別答え合わせが表示されます。</div>';
     return;
   }
   if (CLOSED_MAP[selectedDate]) {
     const ci = CLOSED_MAP[selectedDate];
-    document.getElementById('day-detail-container').innerHTML = `
+    container.innerHTML = `
       <div class="day-box" style="border-color:rgba(129,140,248,0.55);background:rgba(99,102,241,0.12);">
         <div class="day-title" style="color:#e0e7ff;">🛌 ${esc(selectedDate)} — 店休日（営業なし）</div>
         <div style="font-size:0.84rem;color:#c7d2fe;margin-top:6px;">
@@ -556,15 +738,38 @@ function renderDayDetail() {
     `;
     return;
   }
+
+  const ym = selectedDate.slice(0, 7);
+  if (!loadedMonths.has(ym)) {
+    container.innerHTML = `<div class="status-box">⏳ ${esc(fmtMonthLabel(ym))}（${esc(selectedDate)}）の詳細データを読み込み中…</div>`;
+    try {
+      await ensureMonthLoaded(ym);
+    } catch (err) {
+      if (seq !== renderDetailSeq) return;
+      if (err && err.message === 'AUTH_EXPIRED') {
+        container.innerHTML = `<div class="status-box err">🔒 ログインの有効期限が切れました。<button type="button" class="btn btn-primary" style="margin-left:8px;padding:6px 10px;" onclick="location.reload()">再読み込みしてログイン</button></div>`;
+      } else {
+        container.innerHTML = `<div class="status-box err">⚠ ${esc(fmtMonthLabel(ym))}のデータ読み込みに失敗しました（${esc(err?.message || '通信エラー')}）。<button type="button" class="btn" style="margin-left:8px;padding:6px 10px;" id="btn-retry-detail">再試行</button></div>`;
+        const rbtn = document.getElementById('btn-retry-detail');
+        if (rbtn) rbtn.addEventListener('click', () => renderDayDetail());
+      }
+      return;
+    }
+    if (seq !== renderDetailSeq) return;
+  }
+
+  const shard = monthShardMap[ym] || { machines: {} };
   const targetMachines = selectedMachine === 'ALL' ? M_ORDER : [selectedMachine];
   const blocks = targetMachines.map(m => {
     const info = ARCH.machines[m];
     if (!info) {
       return `<div class="day-box"><div class="day-title">${esc(SHORT(m))}</div><div class="muted" style="font-size:0.8rem;margin-top:4px;">みんレポ台番データ蓄積後に検証ログが表示されます</div></div>`;
     }
-    const dayObj = (info.days || []).find(d => d.date === selectedDate);
+    const shardM = (shard.machines && shard.machines[m]) || null;
+    const daysList = (shardM && Array.isArray(shardM.days)) ? shardM.days : (info.days || []);
+    const dayObj = daysList.find(d => d.date === selectedDate);
     if (!dayObj) {
-      return `<div class="day-box"><div class="day-title">${esc(SHORT(m))}</div><div class="muted" style="font-size:0.8rem;margin-top:4px;">${esc(selectedDate)} の検証データはありません</div></div>`;
+      return `<div class="day-box"><div class="day-title">${esc(SHORT(m))}</div><div class="muted" style="font-size:0.8rem;margin-top:4px;">${esc(selectedDate)} の検証データはありません（未導入期間またはデータなし日）</div></div>`;
     }
     const rbGoodTh = RB_GOOD_TH(m);
     const kGoodTh = K_GOOD_TH(m);
@@ -616,7 +821,7 @@ function renderDayDetail() {
     }).join('');
 
     const tMode = top10ModeByMachine[m] || 'prev_all';
-    const unitsByDate = info.units_by_date || {};
+    const unitsByDate = (shardM && shardM.units_by_date) ? shardM.units_by_date : (info.units_by_date || {});
     let tableTitle = '';
     let tableHtml = '';
     if (tMode === 'prev_all') {
@@ -664,7 +869,7 @@ function renderDayDetail() {
       </div>
     `;
   }).join('');
-  document.getElementById('day-detail-container').innerHTML = blocks;
+  container.innerHTML = blocks;
   document.querySelectorAll('[data-t10-m]').forEach(btn => {
     btn.addEventListener('click', () => {
       top10ModeByMachine[btn.dataset.t10M] = btn.dataset.t10Mode;
@@ -677,6 +882,16 @@ function renderAllLogs() {
   const rows = [];
   const targetMachines = selectedMachine === 'ALL' ? M_ORDER : [selectedMachine];
   const dowJp = ['日', '月', '火', '水', '木', '金', '土'];
+  const datesDesc = getFilteredDatesDesc();
+
+  // Build quick lookup map per machine from full eval_logs (covers ALL 360+ days!)
+  const logMapByMachine = {};
+  targetMachines.forEach(m => {
+    const map = {};
+    getEvalLogsForMachine(m).forEach(ev => { map[ev.date] = ev; });
+    logMapByMachine[m] = map;
+  });
+
   datesDesc.forEach(d => {
     if (CLOSED_MAP[d]) {
       const [y, mo, da] = d.split('-').map(Number);
@@ -689,17 +904,17 @@ function renderAllLogs() {
       return;
     }
     targetMachines.forEach(m => {
-      const info = ARCH.machines[m];
-      const dayObj = info && (info.days || []).find(x => x.date === d);
-      if (dayObj) rows.push(dayObj);
+      const ev = logMapByMachine[m] && logMapByMachine[m][d];
+      if (ev) rows.push(ev);
     });
   });
-  document.getElementById('log-count-label').textContent = `全 ${rows.length} 件`;
+
+  document.getElementById('log-count-label').textContent = `${getPeriodLabel()}：全 ${rows.length} 件`;
   document.getElementById('all-logs-tbody').innerHTML = rows.map(ev => {
     if (ev._closed) {
       return `
         <tr class="${ev.date === selectedDate ? 'active-row' : ''}" style="background:rgba(99,102,241,0.11);color:#c7d2fe;" data-jump-date="${esc(ev.date)}">
-          <td style="white-space:nowrap;"><b>🛌 ${esc(ev.date.slice(5).replace('-','/'))}(${esc(ev.dow)})</b></td>
+          <td style="white-space:nowrap;"><b>🛌 ${esc(ev.date.slice(2).replace(/-/g,'/'))}(${esc(ev.dow)})</b></td>
           <td colspan="6"><span class="badge" style="background:rgba(99,102,241,0.24);color:#c7d2fe;border:1px solid rgba(129,140,248,0.5);">店休日</span> ${esc(ev.reason)}（営業なし・正常スキップ）</td>
         </tr>
       `;
@@ -707,7 +922,7 @@ function renderAllLogs() {
     const evDenom = ev.eval_top_k || (ev.top3_units || []).length || 3;
     return `
       <tr class="${ev.date === selectedDate ? 'active-row' : ''}" data-jump-date="${esc(ev.date)}">
-        <td style="white-space:nowrap;"><b>${esc(ev.date.slice(5).replace('-','/'))}(${esc(ev.dow)})</b></td>
+        <td style="white-space:nowrap;"><b>${esc(ev.date.slice(2).replace(/-/g,'/'))}(${esc(ev.dow)})</b></td>
         <td style="white-space:nowrap;">${esc(SHORT(ev.machine_name))}</td>
         <td>${(ev.top3_units || []).map(u => u + '番').join(', ')}</td>
         <td class="${ev.top3_avg_diff > 0 ? 'pos' : 'neg'}">${fmt(ev.top3_avg_diff)}</td>
@@ -728,12 +943,22 @@ function renderAllLogs() {
   });
 }
 
+periodSel.addEventListener('change', () => {
+  selectedPeriod = periodSel.value;
+  syncDateSelect(false);
+  renderSummaryCards();
+  renderChart();
+  renderDayDetail();
+  renderAllLogs();
+});
+
 dateSel.addEventListener('change', () => {
   selectedDate = dateSel.value;
   renderDayDetail();
   renderAllLogs();
 });
 document.getElementById('btn-prev-day').addEventListener('click', () => {
+  const datesDesc = getFilteredDatesDesc();
   const idx = datesDesc.indexOf(selectedDate);
   if (idx >= 0 && idx < datesDesc.length - 1) {
     selectedDate = datesDesc[idx + 1];
@@ -743,6 +968,7 @@ document.getElementById('btn-prev-day').addEventListener('click', () => {
   }
 });
 document.getElementById('btn-next-day').addEventListener('click', () => {
+  const datesDesc = getFilteredDatesDesc();
   const idx = datesDesc.indexOf(selectedDate);
   if (idx > 0) {
     selectedDate = datesDesc[idx - 1];
@@ -752,6 +978,9 @@ document.getElementById('btn-next-day').addEventListener('click', () => {
   }
 });
 
+syncDateSelect(true);
+renderSummaryCards();
+renderChart();
 renderFilterTabs();
 renderDayDetail();
 renderAllLogs();

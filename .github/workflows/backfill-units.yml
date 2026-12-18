@@ -113,6 +113,9 @@ jobs:
               git add "$f"
             fi
           done
+          if [ -d "web/data/months" ]; then
+            git add -A web/data/months
+          fi
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else

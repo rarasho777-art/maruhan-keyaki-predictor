@@ -904,12 +904,16 @@ async function dispatchGithubUpdate(
   userNote = ""
 ): Promise<DispatchResult> {
   const ghToken = (env.GITHUB_TOKEN || "").trim();
-  const ghRepo = (env.GITHUB_REPO || "").trim();
+  const ghRepo =
+    (env.GITHUB_REPO || "")
+      .trim()
+      .replace(/^https?:\/\/github\.com\//i, "")
+      .replace(/\.git$/i, "")
+      .replace(/^\/+|\/+$/g, "") || "rarasho777-art/maruhan-keyaki-predictor";
   const ghBranch = (env.GITHUB_BRANCH || "main").trim() || "main";
 
   const missingEnv: string[] = [];
   if (!ghToken) missingEnv.push("GITHUB_TOKEN");
-  if (!ghRepo) missingEnv.push("GITHUB_REPO");
   if (missingEnv.length > 0) {
     return {
       ok: false,

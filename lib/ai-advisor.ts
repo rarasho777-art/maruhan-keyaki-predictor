@@ -82,9 +82,14 @@ function decodeBase64Utf8(b64: string): string {
 
 async function fetchGithubFileText(path: string, env: AdvisorEnv, timeoutMs = CONTEXT_FETCH_TIMEOUT_MS): Promise<string | null> {
   const ghToken = (env.GITHUB_TOKEN || "").trim();
-  const ghRepo = (env.GITHUB_REPO || "").trim();
+  const ghRepo =
+    (env.GITHUB_REPO || "")
+      .trim()
+      .replace(/^https?:\/\/github\.com\//i, "")
+      .replace(/\.git$/i, "")
+      .replace(/^\/+|\/+$/g, "") || "rarasho777-art/maruhan-keyaki-predictor";
   const ghBranch = (env.GITHUB_BRANCH || "main").trim() || "main";
-  if (!ghToken || !ghRepo) return null;
+  if (!ghToken) return null;
 
   try {
     const url = `https://api.github.com/repos/${ghRepo}/contents/${path}?ref=${encodeURIComponent(ghBranch)}`;
@@ -206,7 +211,7 @@ async function loadAdvisorContext(
   }
 
   // Always try to overlay freshest data/user_notes.txt from GitHub if available (fast 2s timeout)
-  if (contextObj && env.GITHUB_TOKEN && env.GITHUB_REPO) {
+  if (contextObj && env.GITHUB_TOKEN) {
     const freshNotesRaw = await fetchGithubFileText("data/user_notes.txt", env, 2000);
     if (freshNotesRaw) {
       const parsedNotes = parseUserNotesText(freshNotesRaw);

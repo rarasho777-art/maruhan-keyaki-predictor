@@ -188,7 +188,7 @@ day_grade = case day_score
             end
 
 # 3. Parse recent X hints (@bugten_maruhan & @nasp_kyk)
-recent_x = x_posts.first(12)
+recent_x = x_posts.first(30)
 x_machine_hints = Hash.new { |h, k| h[k] = [] }
 x_matsu_hints = Hash.new { |h, k| h[k] = [] }
 manager_posts = []
@@ -515,7 +515,7 @@ result = {
     total_tracked_posts: x_posts.size,
     manager_posts_count: manager_posts.size,
     urajima_posts_count: manager_posts.size,
-    latest_posts: recent_x.first(10).map do |xp|
+    latest_posts: recent_x.first(30).map do |xp|
       {
         posted_at: xp["posted_at"],
         author_name: xp["author_name"],
@@ -534,7 +534,7 @@ result = {
   ending_stats: ending_stats,
   dow_stats: dow_stats,
   user_notes: USER_NOTES,
-  recent_daily: daily.first(60).map do |d|
+  recent_daily: daily.map do |d|
     day_picks = picks_by_date[d["date"]] || []
     has_focus = day_picks.any? { |p| focus_set[MachineHelper.normalize_machine_name(p["machine_name"])] || MachineHelper.focus_machine?(p["machine_name"], CONFIG) }
     {
